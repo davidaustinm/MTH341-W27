@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="18-circle-diameter">
-  <diagram dimensions="(437,413)" margins="5">
+  <diagram dimensions="(270,255)" margins="5">
     <coordinates bbox="(0,0,4.37,4.13)">
       <definition>O=(2.21,2.08)</definition>
       <definition>r=1.82</definition>

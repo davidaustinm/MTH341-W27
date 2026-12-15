@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="05-ASA-copy">
-  <diagram dimensions="(704,250)" margins="5">
+  <diagram dimensions="(360,128)" margins="5">
     <coordinates bbox="(0,0,7.04,2.50)">
       <definition>A=(0.87,0.53)</definition>
       <definition>B=(0.33,2.07)</definition>

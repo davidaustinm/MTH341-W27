@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="19-circle-inscribed-angle">
-  <diagram dimensions="(457,426)" margins="5">
+  <diagram dimensions="(270,252)" margins="5">
     <coordinates bbox="(0,0,9.14,8.52)">
       <definition>O=(4.59,4.26)</definition>
       <definition>r=3.64</definition>

@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="23-pyth-1-copy">
-  <diagram dimensions="(567,513)" margins="5">
+  <diagram dimensions="(360,326)" margins="5">
     <coordinates bbox="(0,0,11.34,10.26)">
       <!-- right angle at C, with BC = a and AC = b -->
       <definition>C=(1.06,1.13)</definition>

@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="20-orthocenter-1">
-  <diagram dimensions="(608,557)" margins="5">
+  <diagram dimensions="(300,275)" margins="5">
     <coordinates bbox="(0,0,6.08,5.57)">
       <definition>A=(2.21,3.96)</definition>
       <definition>B=(1.77,2.21)</definition>

@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="22-9-pt-circle-step-1">
-  <diagram dimensions="(448,427)" margins="5">
+  <diagram dimensions="(360,343)" margins="5">
     <coordinates bbox="(0,0,4.48,4.27)">
       <definition>A=(1.46,3.86)</definition>
       <definition>B=(0.57,0.48)</definition>

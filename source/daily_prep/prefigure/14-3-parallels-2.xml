@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="14-3-parallels-2">
-  <diagram dimensions="(560,498)" margins="5">
+  <diagram dimensions="(270,240)" margins="5">
     <coordinates bbox="(0,0,5.60,4.98)">
       <!-- parallel lines l, m, n, equally spaced -->
       <definition>yl=4.00</definition>

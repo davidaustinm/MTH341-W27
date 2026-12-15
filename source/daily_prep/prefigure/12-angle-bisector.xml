@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="12-angle-bisector">
-  <diagram dimensions="(477,336)" margins="5">
+  <diagram dimensions="(270,190)" margins="5">
     <coordinates bbox="(0,0,4.77,3.36)">
       <definition>B=(0.81,0.50)</definition>
       <definition>A=(3.80,0.50)</definition>

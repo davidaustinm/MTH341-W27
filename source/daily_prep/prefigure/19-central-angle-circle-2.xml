@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="19-central-angle-circle-2">
-  <diagram dimensions="(440,412)" margins="5">
+  <diagram dimensions="(270,253)" margins="5">
     <coordinates bbox="(0,0,4.40,4.12)">
       <definition>O=(2.21,2.06)</definition>
       <definition>r=1.82</definition>

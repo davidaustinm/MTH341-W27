@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="14-transitivity-of-parallels">
-  <diagram dimensions="(583,392)" margins="5">
+  <diagram dimensions="(300,202)" margins="5">
     <coordinates bbox="(0,0,5.83,3.92)">
       <repeat parameter="y in (3.54,2.05,0.54)">
         <line endpoints="((0.33,y),(5.47,y))" arrows="2"

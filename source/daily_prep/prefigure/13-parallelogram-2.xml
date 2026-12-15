@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="13-parallelogram-2">
-  <diagram dimensions="(456,242)" margins="5">
+  <diagram dimensions="(330,175)" margins="5">
     <coordinates bbox="(0,0,4.56,2.42)">
       <definition>A=(0.45,0.54)</definition>
       <definition>B=(3.02,0.54)</definition>

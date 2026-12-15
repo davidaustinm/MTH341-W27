@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="22-rectangle-diags">
-  <diagram dimensions="(443,287)" margins="5">
+  <diagram dimensions="(270,175)" margins="5">
     <coordinates bbox="(0,0,4.43,2.87)">
       <definition>A=(0.70,0.46)</definition>
       <definition>B=(3.96,0.92)</definition>

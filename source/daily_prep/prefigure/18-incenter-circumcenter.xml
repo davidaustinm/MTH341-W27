@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="18-incenter-circumcenter">
-  <diagram dimensions="(529,406)" margins="5">
+  <diagram dimensions="(270,207)" margins="5">
     <coordinates bbox="(0,0,5.29,4.06)">
       <definition>C=(1.15,3.50)</definition>
       <definition>B=(0.54,0.67)</definition>

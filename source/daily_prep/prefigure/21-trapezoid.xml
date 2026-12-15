@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="21-trapezoid">
-  <diagram dimensions="(450,240)" margins="5">
+  <diagram dimensions="(330,176)" margins="5">
     <coordinates bbox="(0,0,4.50,2.40)">
       <definition>A=(0.31,0.42)</definition>
       <definition>B=(4.15,0.42)</definition>

@@ -1,6 +1,6 @@
 <prefigure xmlns="https://prefigure.org"
            label="08-EPP">
-  <diagram dimensions="(566,373)" margins="5">
+  <diagram dimensions="(270,178)" margins="5">
     <coordinates bbox="(0,0,5.66,3.73)">
       <!-- transversal t crossing lines l and m -->
       <definition>T1=(1.27,0.26)</definition>
