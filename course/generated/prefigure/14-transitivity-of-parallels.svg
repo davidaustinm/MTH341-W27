@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="14-transitivity-of-parallels-figure" width="593" height="402" viewBox="0 0 593 402">
+  <defs>
+    <clipPath id="14-transitivity-of-parallels-__clipPath-0">
+      <rect x="5.0" y="5.0" width="583.0" height="392.0"/>
+    </clipPath>
+    <clipPath id="14-transitivity-of-parallels-__clipPath-1">
+      <rect x="5.0" y="5.0" width="583.0" height="392.0"/>
+    </clipPath>
+    <marker id="14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="darkslategray" stroke="none"/>
+    </marker>
+    <marker id="14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+  </defs>
+  <g id="14-transitivity-of-parallels-__group-0">
+    <line id="14-transitivity-of-parallels-__line-0-y_0" x1="40.4" y1="43.0" x2="549.6" y2="43.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+    <line id="14-transitivity-of-parallels-__line-1-y_1" x1="40.4" y1="192.0" x2="549.6" y2="192.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+    <line id="14-transitivity-of-parallels-__line-2-y_2" x1="40.4" y1="343.0" x2="549.6" y2="343.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+  </g>
+  <g id="14-transitivity-of-parallels-__label-0" transform="translate(223.0,61.0) translate(-2.7,-6.4)">
+    <g id="14-transitivity-of-parallels-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="5.392px" height="12.760px" role="img" focusable="false" viewBox="0 -694 298 705" x="0.0" y="0.0">
+        <defs>
+          <path id="14-transitivity-of-parallels-MJX-2-NCM-I-1D459" d="M173 632L49 119C46 105 44 93 44 84C44 31 83-11 136-11C185-11 220 41 241 145C241 154 236 159 225 159C217 159 211 152 208 138C188 59 165 19 138 19C121 19 113 33 113 60C113 75 115 91 119 107L258 679L258 683C255 690 249 694 242 694C210 694 136 685 124 684C109 682 102 674 102 659C102 650 111 645 130 645C147 645 173 645 173 632Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:l" data-semantic-speech="l">
+              <use data-c="1D459" xlink:href="#14-transitivity-of-parallels-MJX-2-NCM-I-1D459"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="14-transitivity-of-parallels-__label-1" transform="translate(223.0,210.0) translate(-7.9,-4.1)">
+    <g id="14-transitivity-of-parallels-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="15.888px" height="8.200px" role="img" focusable="false" viewBox="0 -442 878 453" x="0.0" y="0.0">
+        <defs>
+          <path id="14-transitivity-of-parallels-MJX-3-NCM-I-1D45A" d="M657 442C596 442 543 412 498 353C489 412 451 442 383 442C324 442 273 416 231 363C223 407 188 442 137 442C96 442 66 409 45 344C34 312 29 293 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 66 299C84 375 107 413 134 413C152 413 161 399 161 371C161 358 156 331 145 290L88 63C84 51 79 25 79 19C79-1 90-11 111-11C131-11 145-1 152 19C153 24 160 49 171 92L192 181L222 295C233 318 250 341 272 365C301 397 337 413 380 413C413 413 429 391 429 348C429 335 424 308 414 267L387 153C380 124 364 64 356 32C355 25 354 21 354 19C354-1 365-11 387-11C398-11 406-8 413-1C428 14 429 21 435 48L494 285C497 298 511 321 535 353C565 393 605 413 654 413C687 413 703 391 703 348C703 309 683 236 642 129C633 106 629 87 629 74C629 25 666-11 714-11C759-11 793 14 818 64C838 104 848 131 848 144C848 153 843 158 832 158C825 157 818 148 813 137C791 58 759 18 716 18C703 18 696 28 696 47C696 62 702 84 714 115C755 222 775 295 775 333C775 404 728 442 657 442Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:m" data-semantic-speech="m">
+              <use data-c="1D45A" xlink:href="#14-transitivity-of-parallels-MJX-3-NCM-I-1D45A"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="14-transitivity-of-parallels-__label-2" transform="translate(223.0,361.0) translate(-5.4,-4.1)">
+    <g id="14-transitivity-of-parallels-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.856px" height="8.200px" role="img" focusable="false" viewBox="0 -442 600 453" x="0.0" y="0.0">
+        <defs>
+          <path id="14-transitivity-of-parallels-MJX-4-NCM-I-1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:n" data-semantic-speech="n">
+              <use data-c="1D45B" xlink:href="#14-transitivity-of-parallels-MJX-4-NCM-I-1D45B"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

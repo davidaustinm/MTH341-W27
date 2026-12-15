@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-22-euler-line-2-figure" width="564" height="444" viewBox="0 0 564 444">
+  <defs>
+    <clipPath id="activity-22-euler-line-2-__clipPath-0">
+      <rect x="5.0" y="5.0" width="554.0" height="434.0"/>
+    </clipPath>
+    <clipPath id="activity-22-euler-line-2-__clipPath-1">
+      <rect x="5.0" y="5.0" width="554.0" height="434.0"/>
+    </clipPath>
+  </defs>
+  <line id="activity-22-euler-line-2-__line-0" x1="5.0" y1="178.8" x2="559.0" y2="364.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="activity-22-euler-line-2-__path-0" d="M 48.0 371.0 L 181.0 38.0 L 515.0 371.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-22-euler-line-2-__clipPath-1)"/>
+  <line id="activity-22-euler-line-2-__line-1" x1="48.0" y1="371.0" x2="280.8" y2="137.5" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-22-euler-line-2-__line-2" x1="48.0" y1="371.0" x2="348.0" y2="204.5" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-22-euler-line-2-__line-3" x1="132.1" y1="421.0" x2="410.3" y2="142.0" stroke="black" stroke-width="3" fill="none"/>
+  <g id="activity-22-euler-line-2-__g-0">
+    <g id="activity-22-euler-line-2-__label-0" transform="translate(43.0,376.0) translate(-13.6,-0.0)">
+      <g id="activity-22-euler-line-2-__g-7">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-2-NCM-I-1D434" d="M137 3C155 3 217 0 236 0C251 0 258 8 258 23C258 32 252 38 239 39C210 40 196 50 196 69C196 78 205 98 224 128C251 173 270 206 283 228L526 228C526 221 527 207 530 185C537 112 541 72 541 67C541 48 519 39 474 39C455 39 446 31 446 15C446 5 452 0 464 0C488 0 564 3 588 3C608 3 679 0 699 0C714 0 721 8 721 24C721 34 712 39 694 39C666 39 649 41 644 44C639 47 635 56 634 71L574 689C571 708 572 716 551 716C539 716 529 710 522 697L178 120C148 70 108 43 59 39C43 38 35 30 35 15C35 5 41 0 52 0C68 0 121 3 137 3M492 577L522 267L307 267Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:A" data-semantic-speech="upper A">
+                <use data-c="1D434" xlink:href="#activity-22-euler-line-2-MJX-2-NCM-I-1D434"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="48.0" cy="371.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-1">
+    <g id="activity-22-euler-line-2-__label-1" transform="translate(181.0,30.0) translate(-6.9,-12.4)">
+      <g id="activity-22-euler-line-2-__g-8">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-3-NCM-I-1D435" d="M756 543C756 634 666 683 568 683L236 683C213 683 203 682 203 659C203 643 223 644 235 644C265 643 283 641 288 640C293 639 295 636 295 631C295 629 294 623 291 613L159 82C154 60 144 47 129 42C122 40 104 39 73 39C52 39 42 31 42 15C42 5 52 0 73 0L426 0C491 0 551 20 608 59C671 102 703 155 703 217C703 296 638 344 567 358C655 379 756 446 756 543M554 644C623 644 658 612 658 547C658 496 638 454 596 420C554 386 507 370 456 370L317 370L377 610C385 644 385 644 427 644M582 299C596 276 603 253 603 228C603 176 583 131 542 94C501 57 455 39 402 39L267 39C257 39 250 39 246 40C240 40 237 42 237 45C237 46 237 49 238 53C269 180 293 276 309 340L493 340C536 340 565 326 582 299Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:B" data-semantic-speech="upper B">
+                <use data-c="1D435" xlink:href="#activity-22-euler-line-2-MJX-3-NCM-I-1D435"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="181.0" cy="38.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-2">
+    <g id="activity-22-euler-line-2-__label-2" transform="translate(520.0,376.0) translate(0.0,-0.0)">
+      <g id="activity-22-euler-line-2-__g-9">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-4-NCM-I-1D436" d="M148 218C148 346 204 476 267 548C318 607 406 666 505 666C609 666 660 587 660 479C660 470 657 438 657 429C657 420 663 415 676 415C681 415 685 416 688 417C693 424 696 431 698 438L760 691C760 700 755 705 745 705C741 705 735 701 727 692L662 619C623 676 568 705 497 705C442 705 388 692 333 667C222 615 141 533 89 421C63 366 50 310 50 253C50 173 75 108 126 56C177 4 242-22 322-22C401-22 473 7 538 64C565 87 588 115 607 146C634 191 648 222 648 241C648 250 643 255 632 255C623 255 618 251 616 242C595 177 562 125 517 88C460 41 400 17 338 17C218 17 148 98 148 218Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:C" data-semantic-speech="upper C">
+                <use data-c="1D436" xlink:href="#activity-22-euler-line-2-MJX-4-NCM-I-1D436"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="515.0" cy="371.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-3">
+    <g id="activity-22-euler-line-2-__label-3" transform="translate(356.0,204.5) translate(0.0,-6.2)">
+      <g id="activity-22-euler-line-2-__g-10">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.016px" width="13.792px" height="12.384px" role="img" focusable="false" viewBox="0 -683 762 684" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-5-NCM-I-1D44C" d="M664 680C646 680 584 683 565 683C550 683 542 675 542 660C542 649 548 644 561 644C582 644 593 638 593 626C593 615 584 600 567 581L342 322L236 609C233 617 231 622 230 625C230 638 248 644 284 644C303 644 312 652 312 668C312 678 306 683 293 683L168 680C146 680 76 683 58 683C43 683 35 675 35 659C35 649 44 644 62 644C80 644 95 642 104 640C123 635 124 632 130 613L252 288C255 281 256 276 256 273L235 190C223 139 215 107 211 94C204 67 197 51 190 46C183 41 160 39 122 39C100 38 91 37 91 15C91 5 97 0 109 0L234 3L360 0C375-1 383 7 383 24C383 31 380 36 375 37C365 38 357 39 352 39C319 40 299 42 294 45C292 46 291 48 291 52C291 56 296 77 305 114L340 253C343 266 347 276 353 282L598 564L611 577C637 603 661 621 682 630C699 638 718 643 739 644C757 646 762 651 762 667C762 678 756 683 745 683C730 683 679 680 664 680Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:Y" data-semantic-speech="upper Y">
+                <use data-c="1D44C" xlink:href="#activity-22-euler-line-2-MJX-5-NCM-I-1D44C"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="348.0" cy="204.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-4">
+    <g id="activity-22-euler-line-2-__label-4" transform="translate(181.0,229.6) translate(-7.2,-16.3)">
+      <g id="activity-22-euler-line-2-__g-11">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-6-NCM-I-1D444" d="M306-24C335-24 366-19 399-10C396-48 395-72 395-81C395-156 424-194 481-194C542-194 589-145 612-100C637-48 650-14 650 2C650 11 645 16 635 16C628 16 623 12 620 3C605-43 564-90 508-90C457-90 450-49 442 6C526 39 597 96 654 178C711 260 740 345 740 434C740 513 717 577 670 628C623 679 561 705 484 705C431 705 378 692 325 665C217 612 138 528 87 415C62 358 49 302 49 245C49 88 151-24 306-24M645 466C645 405 630 335 600 254C565 161 511 92 436 48C432 70 426 90 418 108C405 138 381 153 346 153C291 153 241 103 241 48C241 39 242 30 244 23C177 54 144 117 144 213C144 255 152 306 169 366C204 493 267 583 358 636C401 660 441 672 478 672C588 672 645 581 645 466M346 123C383 123 402 96 402 43C402 34 399 29 393 27C365 15 338 9 312 9C284 9 270 22 270 48C270 86 308 123 346 123Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:Q" data-semantic-speech="upper Q">
+                <use data-c="1D444" xlink:href="#activity-22-euler-line-2-MJX-6-NCM-I-1D444"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="181.0" cy="237.6" r="4" stroke="black" stroke-width="2" fill="#777"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-5">
+    <g id="activity-22-euler-line-2-__label-5" transform="translate(248.0,252.0) translate(-9.4,-12.4)">
+      <g id="activity-22-euler-line-2-__g-12">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="18.896px" height="12.360px" role="img" focusable="false" viewBox="0 -683 1044 683" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-7-NCM-I-1D440" d="M594 16C594 5 600 0 613 0L736 3C759 4 840 0 859 0C874 0 882 8 882 24C882 34 872 39 851 39C810 39 790 43 790 52C790 55 792 62 795 75L927 602C932 623 942 636 955 641C961 643 979 644 1008 644C1033 644 1044 645 1044 668C1044 678 1034 683 1013 683L882 683C853 683 853 681 840 662L484 108L408 657C404 682 402 683 373 683L237 683C215 683 204 682 204 660C204 649 215 644 236 644C256 644 297 647 297 631C297 629 296 623 293 613L167 110C158 72 135 49 100 42C75 39 42 43 42 16C42 5 48 0 60 0C78 0 141 3 159 3C178 3 242 0 261 0C276 0 283 8 283 24C283 33 276 38 261 39C219 39 198 52 198 78C198 82 199 89 202 100L332 621L415 26C418 9 424 0 434 0C442 0 450 7 459 20L848 627L712 82C706 60 696 47 681 42C675 40 656 39 625 39C604 39 594 37 594 16Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:M" data-semantic-speech="upper M">
+                <use data-c="1D440" xlink:href="#activity-22-euler-line-2-MJX-7-NCM-I-1D440"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="248.0" cy="260.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+  </g>
+  <g id="activity-22-euler-line-2-__g-6">
+    <g id="activity-22-euler-line-2-__label-6" transform="translate(281.5,279.2) translate(-5.8,-0.0)">
+      <g id="activity-22-euler-line-2-__g-13">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="11.672px" height="13.160px" role="img" focusable="false" viewBox="0 -705 645 727" x="0.0" y="0.0">
+          <defs>
+            <path id="activity-22-euler-line-2-MJX-8-NCM-I-1D446" d="M133 157C133 181 136 201 141 217C141 227 136 232 125 232C120 232 116 230 114 228C109 223 52 8 52-8C52-17 57-22 67-22C72-22 79-17 88-6L133 47C168 1 224-22 300-22C366-22 424 5 476 58C528 111 554 170 554 236C554 283 538 323 505 355C490 368 470 379 445 388C422 393 400 399 378 405L312 423C279 432 254 469 254 509C254 552 271 589 306 621C341 653 380 669 423 669C515 669 561 619 561 520C561 502 557 482 557 465L557 462C560 455 565 451 573 451C582 451 588 459 592 474L645 691C645 700 640 705 630 705C625 705 618 700 609 689L566 637C538 682 491 705 424 705C361 705 304 681 254 634C202 586 176 531 176 468C176 396 223 339 282 323L387 296C441 281 475 262 475 195C475 149 457 108 422 72C387 36 347 17 302 17C204 17 133 60 133 157Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:S" data-semantic-speech="upper S">
+                <use data-c="1D446" xlink:href="#activity-22-euler-line-2-MJX-8-NCM-I-1D446"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <circle cx="281.5" cy="271.2" r="4" stroke="black" stroke-width="2" fill="red"/>
+  </g>
+</svg>

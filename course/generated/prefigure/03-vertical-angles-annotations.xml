@@ -1,0 +1,88 @@
+<diagram>
+  <annotations language="en">
+    <annotation id="03-vertical-angles-figure" speech2="Two lines, AB and CD, crossing at point E, forming four angles: alpha, beta, gamma, and delta">
+      <grouped>03-vertical-angles-figure</grouped>
+      <position>1</position>
+      <children>
+        <active>03-vertical-angles-line-AB</active>
+        <active>03-vertical-angles-line-CD</active>
+        <active>03-vertical-angles-angles</active>
+        <active>03-vertical-angles-points</active>
+      </children>
+      <components>
+        <active>03-vertical-angles-line-AB</active>
+        <active>03-vertical-angles-line-CD</active>
+        <active>03-vertical-angles-angles</active>
+        <active>03-vertical-angles-points</active>
+      </components>
+    </annotation>
+    <annotation id="03-vertical-angles-line-AB" speech2="Line segment from A at the lower left to B at the upper right">
+      <active>03-vertical-angles-line-AB</active>
+      <position>1</position>
+      <parents>
+        <grouped>03-vertical-angles-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-line-CD" speech2="Line segment from C at the upper left to D at the lower right">
+      <active>03-vertical-angles-line-CD</active>
+      <position>2</position>
+      <parents>
+        <grouped>03-vertical-angles-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-angles" speech2="The four angles at E, shaded. Alpha, on the left, and gamma, on the right, are vertical angles shaded gray. Beta, on top, and delta, on the bottom, are vertical angles shaded pink.">
+      <grouped>03-vertical-angles-angles</grouped>
+      <position>3</position>
+      <children>
+        <active>03-vertical-angles-alpha</active>
+        <active>03-vertical-angles-beta</active>
+        <active>03-vertical-angles-gamma</active>
+        <active>03-vertical-angles-delta</active>
+      </children>
+      <components>
+        <active>03-vertical-angles-alpha</active>
+        <active>03-vertical-angles-beta</active>
+        <active>03-vertical-angles-gamma</active>
+        <active>03-vertical-angles-delta</active>
+      </components>
+      <parents>
+        <grouped>03-vertical-angles-figure</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-alpha" speech2="Angle alpha, between rays EC and EA, on the left">
+      <active>03-vertical-angles-alpha</active>
+      <position>1</position>
+      <parents>
+        <grouped>03-vertical-angles-angles</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-beta" speech2="Angle beta, between rays EB and EC, on top">
+      <active>03-vertical-angles-beta</active>
+      <position>2</position>
+      <parents>
+        <grouped>03-vertical-angles-angles</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-gamma" speech2="Angle gamma, between rays ED and EB, on the right">
+      <active>03-vertical-angles-gamma</active>
+      <position>3</position>
+      <parents>
+        <grouped>03-vertical-angles-angles</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-delta" speech2="Angle delta, between rays EA and ED, on the bottom">
+      <active>03-vertical-angles-delta</active>
+      <position>4</position>
+      <parents>
+        <grouped>03-vertical-angles-angles</grouped>
+      </parents>
+    </annotation>
+    <annotation id="03-vertical-angles-points" speech2="The labeled points A, B, C, D, and the intersection point E">
+      <active>03-vertical-angles-points</active>
+      <position>4</position>
+      <parents>
+        <grouped>03-vertical-angles-figure</grouped>
+      </parents>
+    </annotation>
+  </annotations>
+</diagram>
