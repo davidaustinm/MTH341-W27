@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="handout-theorem-list">
+  <title>Theorem List</title>
+
+  <p>
+    <dl width="narrow">
+      <li>
+        <title>N1.</title>
+        <p>
+          (3.2.1) The relations of line segment congruence, angle
+          congruence, and triangle congruence are equivalence
+          relations.
+        </p>
+      </li>
+      <li>
+        <title>N2.</title>
+        <p>
+          (3.2.2) (i) Every line segment has a unique midpoint. (ii)
+          Every angle has a unique bisector. (iii) Every line segment
+          has a unique perpendicular bisector.
+        </p>
+      </li>
+      <li>
+        <title>N3*.</title>
+        <p>
+          (3.2.3) Complements of congruent angles are congruent.
+          Supplements of congruent angles are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N4.</title>
+        <p>
+          (VAT, 3.2.4) If two lines meet at a point <m>E</m>, then the
+          resulting vertical angles have equal measures.
+        </p>
+      </li>
+      <li>
+        <title>N5.</title>
+        <p>
+          (Pasch, 3.2.5) If a line <m>l</m> intersects <m>\triangle
+          PQR</m> at a point <m>S</m> such that <m>P-S-Q</m>, then
+          <m>l</m> intersects <m>\overline{PR}</m> or
+          <m>\overline{RQ}</m>.
+        </p>
+      </li>
+      <li>
+        <title>N6*.</title>
+        <p>
+          (Crossbar, 3.2.6) If <m>X</m> is a point in the interior of
+          <m>\triangle UVW</m>, then <m>\overrightarrow{UX}</m>
+          intersects <m>\overline{WV}</m> at a point <m>Y</m> such
+          that <m>W-Y-V</m>.
+        </p>
+      </li>
+      <li>
+        <title>N7.</title>
+        <p>
+          (ITT, 3.2.7) If two sides of a triangle are congruent, then
+          the angles opposite those sides are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N8.</title>
+        <p>
+          (PBET, 3.2.8) A point <m>P</m> lies on the perpendicular
+          bisector of <m>\overline{AB}</m> if and only if <m>PA =
+          PB</m>.
+        </p>
+      </li>
+      <li>
+        <title>N9.</title>
+        <p>
+          (EAT, 3.2.9) In a triangle, an exterior angle has a larger
+          measure than any of the two nonadjacent interior angles.
+        </p>
+      </li>
+      <li>
+        <title>N10.</title>
+        <p>
+          For any line <m>l</m> and any point <m>P</m> not on
+          <m>l</m>, there exists a unique line through <m>P</m>
+          perpendicular to <m>l</m>.
+        </p>
+      </li>
+      <li>
+        <title>N11.</title>
+        <p>
+          (ASA, 3.3.1) If, under some correspondence among vertices,
+          two angles and the included side of one triangle are
+          congruent, respectively, to the corresponding angles and
+          included side of another, then the triangles are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N12.</title>
+        <p>
+          (AAS, 3.3.3) If the vertices of two triangles are in
+          one-to-one correspondence such that two angles and the side
+          opposite one of them in one triangle are congruent to the
+          corresponding parts of the second triangle, then the two
+          triangles are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N13.</title>
+        <p>
+          (CITT, 3.3.2) If two angles of a triangle are congruent,
+          then the sides opposite those angles are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N14.</title>
+        <p>
+          (IITT, 3.3.5) If two sides of a triangle are not congruent,
+          then the angles opposite those sides are not congruent.
+          Moreover, the larger angle is opposite the larger side.
+        </p>
+      </li>
+      <li>
+        <title>N15.</title>
+        <p>
+          (3.3.6) If two angles of a triangle are not congruent, then
+          the sides opposite them are not congruent. Moreover, the
+          larger side is opposite the larger angle.
+        </p>
+      </li>
+      <li>
+        <title>N16.</title>
+        <p>
+          (<m>\triangle</m> Ineq, 3.3.7) In any triangle, the sum of
+          the lengths of any two sides is greater than the length of
+          the third side.
+        </p>
+      </li>
+      <li>
+        <title>N17.</title>
+        <p>
+          (Hinge, 3.3.8) If two sides of one triangle are congruent to
+          two sides of a second triangle, but the included angle of
+          the first triangle is larger than the included angle of the
+          second triangle, then the measure of the third side of the
+          first triangle is larger than the measure of the third side
+          of the second.
+        </p>
+      </li>
+      <li>
+        <title>N18.</title>
+        <p>
+          (SSS, 3.3.9) If the vertices of two triangles are in
+          one-to-one correspondence such that all three sides of one
+          triangle are congruent, respectively, to all three sides of
+          the second triangle, then the two triangles are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N19.</title>
+        <p>
+          (SASAS, 3.3.4) If the vertices of two convex quadrilaterals
+          are in one-to-one correspondence in such a way that three
+          sides and two included angles of one are congruent to the
+          corresponding parts of a second quadrilateral, then the two
+          quadrilaterals are congruent.
+        </p>
+      </li>
+      <li>
+        <title>N20.</title>
+        <p>
+          (Hypotenuse-Leg) If the hypotenuse and one leg of a right
+          triangle are congruent, respectively, to the hypotenuse and
+          leg of another right triangle, then the two triangles are
+          congruent.
+        </p>
+      </li>
+      <li>
+        <title>N21.</title>
+        <p>
+          In neutral geometry, there exists a quadrilateral with four
+          congruent angles.
+        </p>
+      </li>
+      <li>
+        <title>N22.</title>
+        <p>
+          (AIAT, 3.4.1) If two lines are intersected by a transversal
+          in such a way that a pair of resulting alternate interior
+          angles are congruent, then the two lines are parallel.
+        </p>
+      </li>
+      <li>
+        <title>N23.</title>
+        <p>
+          (3.4.2) Two lines perpendicular to the same line are
+          parallel.
+        </p>
+      </li>
+      <li>
+        <title>N24.</title>
+        <p>
+          (3.4.3) If two lines are intersected by a transversal such
+          that a pair of corresponding angles is congruent, then the
+          lines are parallel.
+        </p>
+      </li>
+      <li>
+        <title>N25.</title>
+        <p>
+          (3.4.4) If two lines are intersected by a transversal such
+          that a pair of interior angles on the same side of the
+          transversal is supplementary, then the lines are parallel.
+        </p>
+      </li>
+      <li>
+        <title>N26.</title>
+        <p>
+          In Neutral Geometry, for any line <m>l</m> and any point
+          <m>P</m> not on <m>l</m>, there exists at least one line
+          through <m>P</m> that is parallel to <m>l</m>.
+        </p>
+      </li>
+      <li>
+        <title>EE1.</title>
+        <p>
+          (3.4.5) Euclid's Fifth Postulate is equivalent to the
+          Euclidean Parallel Postulate.
+        </p>
+      </li>
+      <li>
+        <title>EE2.</title>
+        <p>
+          (3.4.6) The Euclidean parallel postulate is equivalent to
+          CAIAT.
+        </p>
+      </li>
+      <li>
+        <title>EE3.</title>
+        <p>
+          (3.4.7) The Euclidean parallel postulate is equivalent to
+          the statement <q>If a line intersects one of two parallel
+          lines, then it must intersect the other.</q>
+        </p>
+      </li>
+      <li>
+        <title>EE4.</title>
+        <p>
+          (3.4.8) The Euclidean parallel postulate is equivalent to
+          the statement <q>If a line is perpendicular to one of two
+          parallel lines, then it must be perpendicular to the
+          other.</q>
+        </p>
+      </li>
+      <li>
+        <title>N27.</title>
+        <p>
+          (3.5.2) The sum of the measures of any two angles in any
+          neutral triangle is less than <m>180^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>N28.</title>
+        <p>
+          (3.5.3) Given any neutral triangle <m>ABC</m>, there exists
+          a triangle <m>A'B'C'</m> having the same angle sum as
+          <m>\triangle ABC</m> but such that <m>m\angle A' \leq
+          \frac{1}{2} m\angle A</m>.
+        </p>
+      </li>
+      <li>
+        <title>N29.</title>
+        <p>
+          (The Saccheri-Legendre Theorem) The angle sum of any neutral
+          triangle is less than or equal to <m>180^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>N30.</title>
+        <p>
+          The angle sum of any neutral quadrilateral is less than or
+          equal to <m>360^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>N31.</title>
+        <p>
+          (3.6.13) If one rectangle exists, then every right triangle
+          has an angle sum of <m>180^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>N32.</title>
+        <p>
+          (3.6.14) If one rectangle exists, then every triangle has an
+          angle sum of <m>180^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>EE5.</title>
+        <p>
+          The Euclidean parallel postulate is equivalent to <q>the sum
+          of the measures of the angles of any triangle is
+          <m>180^\circ</m></q> and <q>the measure of an exterior angle
+          of a triangle is equal to the sum of the measures of the two
+          remote interior angles.</q>
+        </p>
+      </li>
+      <li>
+        <title>EE6.</title>
+        <p>
+          The Euclidean parallel postulate is equivalent to <q>through
+          any three noncollinear points, there exists a circle.</q>
+        </p>
+      </li>
+      <li>
+        <title>EE7.</title>
+        <p>
+          The Euclidean parallel postulate is equivalent to <q>through
+          any point <m>P</m> in the interior of an angle <m>ABC</m>
+          there exists a line that intersects both
+          <m>\overleftrightarrow{AB}</m> and
+          <m>\overleftrightarrow{BC}</m>.</q>
+        </p>
+      </li>
+      <li>
+        <title>EE8.</title>
+        <p>
+          The Euclidean parallel postulate is equivalent to <q>there
+          exists a pair of similar, noncongruent triangles.</q>
+        </p>
+      </li>
+      <li>
+        <title>EE9.</title>
+        <p>
+          The Euclidean parallel postulate is equivalent to <q>there
+          exists a quadrilateral with four right angles.</q>
+        </p>
+      </li>
+      <li>
+        <title>E1.</title>
+        <p>
+          A line <m>t</m> that intersects one of two parallel lines
+          <m>l</m> and <m>m</m> must also intersect the other.
+        </p>
+      </li>
+      <li>
+        <title>E2.</title>
+        <p>
+          (CAIAT, 4.2.1) If two lines <m>l</m> and <m>m</m> are
+          parallel, and these two lines are each met by a transversal
+          <m>t</m>, then the resulting alternate interior angles are
+          congruent.
+        </p>
+      </li>
+      <li>
+        <title>E3.</title>
+        <p>
+          In any Euclidean triangle, the sum of the measures of the
+          interior angles of the triangle is <m>180^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>E4.</title>
+        <p>
+          In any Euclidean quadrilateral, the sum of the interior
+          angle measures is <m>360^\circ</m>.
+        </p>
+      </li>
+      <li>
+        <title>E5.</title>
+        <p>
+          (Euclidean Exterior Angle Theorem, 4.2.3) In any triangle,
+          the measure of any exterior angle equals the sum of the
+          measures of the two remote interior angles.
+        </p>
+      </li>
+      <li>
+        <title>E6.</title>
+        <p>
+          (Transitivity of Parallels) If line <m>l</m> is parallel to
+          line <m>m</m>, and <m>m</m> is parallel to <m>n</m>, then
+          <m>l</m> is parallel to <m>n</m>.
+        </p>
+      </li>
+      <li>
+        <title>E7.</title>
+        <p>
+          (Parallelograms) Let <m>ABCD</m> be a quadrilateral in
+          Euclidean geometry. The following are equivalent:
+          <ol marker="a.">
+            <li>
+              <p>
+                The lines formed by extending opposite sides of
+                quadrilateral <m>ABCD</m> form parallel lines.
+              </p>
+            </li>
+            <li>
+              <p>
+                The opposite sides of quadrilateral <m>ABCD</m> are
+                congruent.
+              </p>
+            </li>
+            <li>
+              <p>
+                The opposite angles of quadrilateral <m>ABCD</m> are
+                congruent.
+              </p>
+            </li>
+            <li>
+              <p>
+                The diagonals <m>\overline{AC}</m> and
+                <m>\overline{BD}</m> of quadrilateral <m>ABCD</m>
+                bisect one another.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </li>
+      <li>
+        <title>E8.</title>
+        <p>
+          (Rhombi) Let <m>ABCD</m> be a quadrilateral in Euclidean
+          geometry. Quadrilateral <m>ABCD</m> has four congruent sides
+          if and only if its diagonals are perpendicular bisectors of
+          one another.
+        </p>
+      </li>
+      <li>
+        <title>E9.</title>
+        <p>
+          There exists a quadrilateral with four right angles.
+        </p>
+      </li>
+      <li>
+        <title>E10.</title>
+        <p>
+          (Rectangles) A quadrilateral <m>ABCD</m> has four congruent
+          angles if and only if its diagonals are congruent and bisect
+          one another.
+        </p>
+      </li>
+      <li>
+        <title>E11.</title>
+        <p>
+          (Squares) A quadrilateral <m>ABCD</m> has four congruent
+          sides and four congruent angles if and only if its diagonals
+          are congruent and perpendicularly bisect one another.
+        </p>
+      </li>
+      <li>
+        <title>E12.</title>
+        <p>
+          (Three Parallels Theorem, 4.2.5) If three parallel lines
+          intersect a given transversal in such a way that the
+          transversal is cut into two congruent segments, then the
+          three parallel lines will cut any transversal into two
+          congruent segments.
+        </p>
+      </li>
+      <li>
+        <title>E13.</title>
+        <p>
+          (<m>n</m> Parallels) If <m>n</m> parallel lines intersect a
+          given transversal in such a way that the transversal is cut
+          into <m>n-1</m> congruent segments, then the <m>n</m>
+          parallel lines will cut any transversal into <m>n-1</m>
+          congruent segments.
+        </p>
+      </li>
+      <li>
+        <title>E14.</title>
+        <p>
+          (Midpoint Triangle Theorem) For any triangle <m>ABC</m>, a
+          line <m>l</m> passes through the midpoint of one side and is
+          parallel to the opposite side if and only if the line
+          <m>l</m> passes through the midpoints of two sides of the
+          triangle. Moreover, the length of the segment connecting the
+          two midpoints is half the length of the third side.
+        </p>
+      </li>
+      <li>
+        <title>E15.</title>
+        <p>
+          (Concurrency of Perpendicular Bisectors) For any triangle
+          <m>ABC</m>, its perpendicular bisectors are concurrent (at a
+          point called the <q>circumcenter</q>).
+        </p>
+        <p>
+          (A consequence of Theorem E15 is that in Euclidean geometry,
+          any three noncollinear points determine a unique circle.)
+        </p>
+      </li>
+      <li>
+        <title>E16.</title>
+        <p>
+          (Circumcenter of Right Triangles) The circumcenter of a
+          triangle is the midpoint of one of its sides if and only if
+          the triangle is a right triangle.
+        </p>
+      </li>
+      <li>
+        <title>E17.</title>
+        <p>
+          (Concurrency of Medians, 4.2.7, 4.2.8) In any triangle
+          <m>ABC</m>, the medians are concurrent (at a point called
+          the <em>centroid</em>). Moreover, the centroid lies
+          <m>2/3</m> the way along any median from the vertex to the
+          opposite midpoint.
+        </p>
+      </li>
+      <li>
+        <title>E18.</title>
+        <p>
+          (4.3.1) If two parallelograms share a base and their
+          opposite sides lie on the same line, then the two
+          parallelograms have the same area.
+        </p>
+      </li>
+      <li>
+        <title>E19.</title>
+        <p>
+          (Parallelogram Area, 4.3.2) The area of any parallelogram is
+          equal to the area of the rectangle that shares the same base
+          and height. In particular, the area of a parallelogram is
+          the product of its base and height.
+        </p>
+      </li>
+      <li>
+        <title>E20.</title>
+        <p>
+          (Triangle Area, 4.3.4) The area of any triangle is equal to
+          half the product of its base and height.
+        </p>
+      </li>
+      <li>
+        <title>N33.</title>
+        <p>
+          A point <m>P</m> lies on the bisector of an angle if and
+          only if the point is equidistant from the sides of the
+          angle.
+        </p>
+      </li>
+      <li>
+        <title>N34.</title>
+        <p>
+          (Concurrency of Angle Bisectors) In any triangle <m>ABC</m>,
+          the angle bisectors are concurrent (at a point called the
+          <em>incenter</em>).
+        </p>
+      </li>
+      <li>
+        <title>E21.</title>
+        <p>
+          (Concurrency of Altitudes) In any triangle <m>ABC</m>, the
+          altitudes are concurrent (at a point called the
+          <em>orthocenter</em>).
+        </p>
+      </li>
+      <li>
+        <title>E22.</title>
+        <p>
+          (Basic Proportionality Theorem, 4.4.2) If a line parallel to
+          one side of a triangle intersects the other two sides in two
+          different points, then it divides these sides into segments
+          that are proportional. That is, in triangle <m>ABC</m>, if
+          line <m>l</m> is parallel to <m>\overline{AC}</m> and meets
+          <m>\overline{AB}</m> at <m>D</m> and <m>\overline{BC}</m> at
+          <m>E</m>, then
+          <md>
+            \frac{BD}{DA} = \frac{BE}{EC}
+          </md>.
+        </p>
+      </li>
+      <li>
+        <title>E23.</title>
+        <p>
+          (The Basic Proportionality Theorem II, 4.4.3) If a line
+          parallel to one side of a triangle intersects the other two
+          sides in two different points, then it cuts off segments
+          that are proportional to the sides of the triangle. That is,
+          in triangle <m>ABC</m>, if line <m>l</m> is parallel to
+          <m>\overline{AC}</m> and meets <m>\overline{AB}</m> at
+          <m>D</m> and <m>\overline{BC}</m> at <m>E</m>, then
+          <md>
+            \frac{BD}{BA} = \frac{BE}{BC}
+          </md>.
+        </p>
+      </li>
+      <li>
+        <title>E24.</title>
+        <p>
+          (The Converse of the Basic Proportionality Theorem, 4.4.4)
+          If a line <m>l</m> intersects two sides of a triangle in
+          different points so that it cuts off segments that are
+          proportional to the sides, then the line is parallel to the
+          third side.
+        </p>
+      </li>
+      <li>
+        <title>E25.</title>
+        <p>
+          (The AAA Similarity Condition for Triangles, 4.4.5) If,
+          under a correspondence, the three interior angles of one
+          triangle are congruent to the corresponding interior angles
+          of a second triangle, then the triangles are similar.
+        </p>
+      </li>
+      <li>
+        <title>E26.</title>
+        <p>
+          (The SAS Similarity Condition for Triangles, 4.4.6) If,
+          under a correspondence, two sides of one triangle are in
+          constant proportion to two corresponding sides of another,
+          and the included angle is congruent, then the triangles are
+          similar.
+        </p>
+      </li>
+      <li>
+        <title>E27.</title>
+        <p>
+          (The SSS Similarity Condition for Triangles, 4.4.7) If,
+          under a correspondence, all three sides of one triangle are
+          in constant proportion to the three corresponding sides of
+          another, then the triangles are similar.
+        </p>
+      </li>
+      <li>
+        <title>E28.</title>
+        <p>
+          (4.5.3) If <m>\overline{AB}</m> is a diameter of a circle
+          and <m>\overline{CD}</m> is a chord of the same circle that
+          is not a diameter, then <m>AB \gt CD</m>.
+        </p>
+      </li>
+      <li>
+        <title>E29.</title>
+        <p>
+          (4.5.4) If a diameter <m>\overline{AB}</m> of a circle is
+          perpendicular to a chord <m>\overline{CD}</m> of the same
+          circle, then <m>\overline{AB}</m> bisects
+          <m>\overline{CD}</m>.
+        </p>
+      </li>
+      <li>
+        <title>E30.</title>
+        <p>
+          (4.5.5) If a diameter <m>\overline{AB}</m> of a circle
+          bisects a chord <m>\overline{CD}</m> of the same circle that
+          is not a diameter, then <m>\overline{AB} \perp
+          \overline{CD}</m>.
+        </p>
+      </li>
+      <li>
+        <title>E31.</title>
+        <p>
+          In any circle, the measure of an inscribed angle is one-half
+          the measure of the corresponding central angle.
+        </p>
+      </li>
+      <li>
+        <title>E32.</title>
+        <p>
+          In any circle, if <m>\overline{AB}</m> and
+          <m>\overline{CD}</m> are chords, and <m>P</m> is the point
+          where these chords intersect (possibly needing to extend the
+          chords to meet), then <m>PA \cdot PB = PC \cdot PD</m>.
+        </p>
+      </li>
+      <li>
+        <title>E33.</title>
+        <p>
+          A quadrilateral can be circumscribed if and only if both
+          pairs of its opposite angles are supplementary.
+        </p>
+      </li>
+      <li>
+        <title>E34.</title>
+        <p>
+          (Euler line) In any triangle <m>ABC</m>, the circumcenter
+          (<m>S</m>), centroid (<m>M</m>), and orthocenter (<m>H</m>),
+          are collinear such that <m>S-M-H</m>, and <m>HM = 2MS</m>.
+        </p>
+      </li>
+      <li>
+        <title>E35.</title>
+        <p>
+          (9-pt circle) Given any triangle <m>ABC</m>, the three
+          midpoints of its respective sides, the three feet of its
+          respective altitudes, and the three midpoints of the
+          segments that join the respective vertices to the
+          orthocenter, all lie on a single circle.
+        </p>
+      </li>
+      <li>
+        <title>E36.</title>
+        <p>
+          (Pythagoras) In any right triangle, if its legs have lengths
+          <m>a</m> and <m>b</m> and the hypotenuse has length
+          <m>c</m>, then <m>a^2 + b^2 = c^2</m>.
+        </p>
+      </li>
+    </dl>
+  </p>
+</handout>

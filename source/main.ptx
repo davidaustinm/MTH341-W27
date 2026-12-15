@@ -32,6 +32,7 @@
       </introduction>
 
       <xi:include href="./handouts/smsg-axioms.ptx"/>
+      <xi:include href="./handouts/theorem-list.ptx"/>
 
     </chapter>
 
