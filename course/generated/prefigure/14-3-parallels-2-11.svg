@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="14-3-parallels-2-figure" width="570" height="508" viewBox="0 0 570 508">
+<svg xmlns="http://www.w3.org/2000/svg" id="14-3-parallels-2-figure" width="280" height="250" viewBox="0 0 280 250">
   <defs>
     <clipPath id="14-3-parallels-2-__clipPath-0">
-      <rect x="5.0" y="5.0" width="560.0" height="498.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="240.0"/>
     </clipPath>
     <clipPath id="14-3-parallels-2-__clipPath-1">
-      <rect x="5.0" y="5.0" width="560.0" height="498.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="240.0"/>
     </clipPath>
     <marker id="14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
       <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="darkslategray" stroke="none"/>
@@ -24,20 +24,20 @@
     </marker>
   </defs>
   <g id="14-3-parallels-2-__group-0">
-    <line id="14-3-parallels-2-__line-0-y_0" x1="19.4" y1="103.0" x2="537.6" y2="103.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
-    <line id="14-3-parallels-2-__line-1-y_1" x1="19.4" y1="253.0" x2="537.6" y2="253.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
-    <line id="14-3-parallels-2-__line-2-y_2" x1="19.4" y1="403.0" x2="537.6" y2="403.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
+    <line id="14-3-parallels-2-__line-0-y_0" x1="13.2" y1="52.2" x2="260.5" y2="52.2" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
+    <line id="14-3-parallels-2-__line-1-y_1" x1="13.2" y1="124.5" x2="260.5" y2="124.5" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
+    <line id="14-3-parallels-2-__line-2-y_2" x1="13.2" y1="196.8" x2="260.5" y2="196.8" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-3-parallels-2-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-3-parallels-2-arrow-head-start-2_None_24_60-darkslategray)"/>
   </g>
-  <line id="14-3-parallels-2-__line-3" x1="68.4" y1="13.0" x2="165.1" y2="481.0" stroke="dimgray" stroke-width="2" fill="none"/>
-  <line id="14-3-parallels-2-__line-4" x1="87.0" y1="103.0" x2="149.0" y2="403.0" stroke="black" stroke-width="2" fill="none"/>
+  <line id="14-3-parallels-2-__line-3" x1="35.6" y1="8.9" x2="82.2" y2="234.4" stroke="dimgray" stroke-width="2" fill="none"/>
+  <line id="14-3-parallels-2-__line-4" x1="44.5" y1="52.2" x2="74.4" y2="196.8" stroke="black" stroke-width="2" fill="none"/>
   <g id="14-3-parallels-2-__group-1">
-    <line id="14-3-parallels-2-__line-5-d_0" x1="94.8" y1="175.5" x2="108.5" y2="172.7" stroke="black" stroke-width="2" fill="none"/>
-    <line id="14-3-parallels-2-__line-6-d_0" x1="125.8" y1="325.5" x2="139.5" y2="322.7" stroke="black" stroke-width="2" fill="none"/>
-    <line id="14-3-parallels-2-__line-7-d_1" x1="96.5" y1="183.3" x2="110.2" y2="180.5" stroke="black" stroke-width="2" fill="none"/>
-    <line id="14-3-parallels-2-__line-8-d_1" x1="127.5" y1="333.3" x2="141.2" y2="330.5" stroke="black" stroke-width="2" fill="none"/>
+    <line id="14-3-parallels-2-__line-5-d_0" x1="48.3" y1="87.2" x2="54.9" y2="85.8" stroke="black" stroke-width="2" fill="none"/>
+    <line id="14-3-parallels-2-__line-6-d_0" x1="63.3" y1="159.5" x2="69.9" y2="158.1" stroke="black" stroke-width="2" fill="none"/>
+    <line id="14-3-parallels-2-__line-7-d_1" x1="49.1" y1="90.9" x2="55.7" y2="89.6" stroke="black" stroke-width="2" fill="none"/>
+    <line id="14-3-parallels-2-__line-8-d_1" x1="64.0" y1="163.2" x2="70.7" y2="161.9" stroke="black" stroke-width="2" fill="none"/>
   </g>
-  <line id="14-3-parallels-2-__line-9" x1="185.0" y1="13.0" x2="543.8" y2="481.0" stroke="dimgray" stroke-width="2" fill="none"/>
-  <g id="14-3-parallels-2-__label-0" transform="translate(204.0,121.0) translate(-2.7,-6.4)">
+  <line id="14-3-parallels-2-__line-9" x1="91.8" y1="8.9" x2="264.8" y2="234.4" stroke="dimgray" stroke-width="2" fill="none"/>
+  <g id="14-3-parallels-2-__label-0" transform="translate(100.9,60.9) translate(-2.7,-6.4)">
     <g id="14-3-parallels-2-__g-6">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="5.392px" height="12.760px" role="img" focusable="false" viewBox="0 -694 298 705" x="0.0" y="0.0">
         <defs>
@@ -53,7 +53,7 @@
       </svg>
     </g>
   </g>
-  <g id="14-3-parallels-2-__label-1" transform="translate(204.0,271.0) translate(-7.9,-4.1)">
+  <g id="14-3-parallels-2-__label-1" transform="translate(100.9,133.2) translate(-7.9,-4.1)">
     <g id="14-3-parallels-2-__g-7">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="15.888px" height="8.200px" role="img" focusable="false" viewBox="0 -442 878 453" x="0.0" y="0.0">
         <defs>
@@ -69,7 +69,7 @@
       </svg>
     </g>
   </g>
-  <g id="14-3-parallels-2-__label-2" transform="translate(204.0,421.0) translate(-5.4,-4.1)">
+  <g id="14-3-parallels-2-__label-2" transform="translate(100.9,205.5) translate(-5.4,-4.1)">
     <g id="14-3-parallels-2-__g-8">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.856px" height="8.200px" role="img" focusable="false" viewBox="0 -442 600 453" x="0.0" y="0.0">
         <defs>
@@ -86,7 +86,7 @@
     </g>
   </g>
   <g id="14-3-parallels-2-__g-0">
-    <g id="14-3-parallels-2-__label-3" transform="translate(92.0,98.0) translate(0.0,-13.0)">
+    <g id="14-3-parallels-2-__label-3" transform="translate(49.5,47.2) translate(0.0,-13.0)">
       <g id="14-3-parallels-2-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -102,10 +102,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="87.0" cy="103.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="44.5" cy="52.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="14-3-parallels-2-__g-1">
-    <g id="14-3-parallels-2-__label-4" transform="translate(123.0,248.0) translate(0.0,-12.4)">
+    <g id="14-3-parallels-2-__label-4" transform="translate(64.5,119.5) translate(0.0,-12.4)">
       <g id="14-3-parallels-2-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -121,10 +121,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="118.0" cy="253.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="59.5" cy="124.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="14-3-parallels-2-__g-2">
-    <g id="14-3-parallels-2-__label-5" transform="translate(154.0,398.0) translate(0.0,-13.2)">
+    <g id="14-3-parallels-2-__label-5" transform="translate(79.4,191.8) translate(0.0,-13.2)">
       <g id="14-3-parallels-2-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -140,10 +140,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="149.0" cy="403.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="74.4" cy="196.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="14-3-parallels-2-__g-3">
-    <g id="14-3-parallels-2-__label-6" transform="translate(249.0,98.0) translate(-13.6,-12.4)">
+    <g id="14-3-parallels-2-__label-6" transform="translate(120.1,47.2) translate(-13.6,-12.4)">
       <g id="14-3-parallels-2-__g-12">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -159,10 +159,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="254.0" cy="103.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="125.1" cy="52.2" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="14-3-parallels-2-__g-4">
-    <g id="14-3-parallels-2-__label-7" transform="translate(364.0,248.0) translate(-14.3,-16.3)">
+    <g id="14-3-parallels-2-__label-7" transform="translate(175.5,119.5) translate(-14.3,-16.3)">
       <g id="14-3-parallels-2-__g-13">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
           <defs>
@@ -178,10 +178,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="369.0" cy="253.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="180.5" cy="124.5" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="14-3-parallels-2-__g-5">
-    <g id="14-3-parallels-2-__label-8" transform="translate(479.0,398.0) translate(-13.7,-12.8)">
+    <g id="14-3-parallels-2-__label-8" transform="translate(230.9,191.8) translate(-13.7,-12.8)">
       <g id="14-3-parallels-2-__g-14">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.736px" height="12.760px" role="img" focusable="false" viewBox="0 -683 759 705" x="0.0" y="0.0">
           <defs>
@@ -197,6 +197,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="484.0" cy="403.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="235.9" cy="196.8" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
 </svg>

@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="12-angle-bisector-figure" width="487" height="346" viewBox="0 0 487 346">
+<svg xmlns="http://www.w3.org/2000/svg" id="12-angle-bisector-figure" width="280" height="200" viewBox="0 0 280 200">
   <defs>
     <clipPath id="12-angle-bisector-__clipPath-0">
-      <rect x="5.0" y="5.0" width="477.0" height="336.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="190.0"/>
     </clipPath>
     <clipPath id="12-angle-bisector-__clipPath-1">
-      <rect x="5.0" y="5.0" width="477.0" height="336.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="190.0"/>
     </clipPath>
   </defs>
-  <path id="12-angle-bisector-__path-0" d="M 156.0 291.0 L 156.0 290.4 L 156.0 289.7 L 156.0 289.1 L 156.0 288.5 L 155.9 287.9 L 155.9 287.2 L 155.9 286.6 L 155.8 286.0 L 155.8 285.4 L 155.7 284.7 L 155.7 284.1 L 155.6 283.5 L 155.5 282.9 L 155.5 282.3 L 155.4 281.6 L 155.3 281.0 L 155.2 280.4 L 155.1 279.8 L 155.0 279.2 L 154.9 278.5 L 154.8 277.9 L 154.7 277.3 L 154.5 276.7 L 154.4 276.1 L 154.3 275.5 L 154.1 274.9 L 154.0 274.3 L 153.8 273.7 L 153.7 273.1 L 153.5 272.4 L 153.3 271.8 L 153.2 271.2 L 153.0 270.6 L 152.8 270.0 L 152.6 269.5 L 152.4 268.9 L 152.2 268.3 L 152.0 267.7 L 151.8 267.1 L 151.6 266.5 L 151.3 265.9 L 151.1 265.3 L 150.9 264.7 L 150.7 264.2 L 150.4 263.6 L 150.2 263.0 L 149.9 262.4 L 149.7 261.9 L 149.4 261.3 L 149.1 260.7 L 148.8 260.2 L 148.6 259.6 L 148.3 259.1 L 148.0 258.5 L 147.7 257.9 L 147.4 257.4 L 147.1 256.8 L 146.8 256.3 L 146.5 255.8 L 146.2 255.2 L 145.8 254.7 L 145.5 254.2 L 145.2 253.6 L 144.8 253.1 L 144.5 252.6 L 144.2 252.0 L 143.8 251.5 L 143.5 251.0 L 143.1 250.5 L 142.7 250.0 L 142.4 249.5 L 142.0 249.0 L 141.6 248.5 L 141.2 248.0 L 140.8 247.5 L 140.5 247.0 L 140.1 246.5 L 139.7 246.0 L 139.3 245.6 L 138.8 245.1 L 138.4 244.6 L 138.0 244.2 L 137.6 243.7 L 137.2 243.2 L 136.7 242.8 L 136.3 242.3 L 135.9 241.9 L 135.4 241.4 L 135.0 241.0 L 134.5 240.6 L 134.1 240.1 L 133.6 239.7 L 133.2 239.3 L 132.7 238.9 L 132.2 238.4 L 131.8 238.0 L 131.3 237.6 L 130.8 237.2 L 130.3 236.8 L 129.8 236.4 L 86.0 291.0 Z" stroke="dimgray" stroke-width="2" fill="gainsboro"/>
-  <line id="12-angle-bisector-__line-0" x1="86.0" y1="291.0" x2="410.6" y2="135.4" stroke="dimgray" stroke-width="1" fill="none"/>
-  <line id="12-angle-bisector-__line-1" x1="86.0" y1="291.0" x2="385.0" y2="291.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="12-angle-bisector-__line-2" x1="86.0" y1="291.0" x2="286.0" y2="42.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="12-angle-bisector-__line-3" x1="297.0" y1="189.8" x2="218.1" y2="126.5" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="12-angle-bisector-__path-0" d="M 90.5 166.7 L 90.5 166.4 L 90.5 166.0 L 90.5 165.7 L 90.4 165.3 L 90.4 165.0 L 90.4 164.6 L 90.4 164.3 L 90.4 163.9 L 90.3 163.5 L 90.3 163.2 L 90.3 162.8 L 90.2 162.5 L 90.2 162.1 L 90.2 161.8 L 90.1 161.4 L 90.1 161.1 L 90.0 160.7 L 90.0 160.4 L 89.9 160.0 L 89.8 159.7 L 89.8 159.3 L 89.7 159.0 L 89.6 158.6 L 89.6 158.3 L 89.5 158.0 L 89.4 157.6 L 89.3 157.3 L 89.2 156.9 L 89.1 156.6 L 89.1 156.2 L 89.0 155.9 L 88.9 155.6 L 88.8 155.2 L 88.7 154.9 L 88.5 154.5 L 88.4 154.2 L 88.3 153.9 L 88.2 153.5 L 88.1 153.2 L 88.0 152.9 L 87.8 152.5 L 87.7 152.2 L 87.6 151.9 L 87.4 151.6 L 87.3 151.2 L 87.2 150.9 L 87.0 150.6 L 86.9 150.3 L 86.7 149.9 L 86.6 149.6 L 86.4 149.3 L 86.3 149.0 L 86.1 148.7 L 85.9 148.3 L 85.8 148.0 L 85.6 147.7 L 85.4 147.4 L 85.3 147.1 L 85.1 146.8 L 84.9 146.5 L 84.7 146.2 L 84.5 145.9 L 84.4 145.6 L 84.2 145.3 L 84.0 145.0 L 83.8 144.7 L 83.6 144.4 L 83.4 144.1 L 83.2 143.8 L 83.0 143.5 L 82.8 143.3 L 82.5 143.0 L 82.3 142.7 L 82.1 142.4 L 81.9 142.1 L 81.7 141.9 L 81.4 141.6 L 81.2 141.3 L 81.0 141.0 L 80.8 140.8 L 80.5 140.5 L 80.3 140.2 L 80.1 140.0 L 79.8 139.7 L 79.6 139.5 L 79.3 139.2 L 79.1 138.9 L 78.8 138.7 L 78.6 138.4 L 78.3 138.2 L 78.1 138.0 L 77.8 137.7 L 77.5 137.5 L 77.3 137.2 L 77.0 137.0 L 76.8 136.8 L 76.5 136.5 L 76.2 136.3 L 75.9 136.1 L 75.7 135.9 L 50.8 166.7 Z" stroke="dimgray" stroke-width="2" fill="gainsboro"/>
+  <line id="12-angle-bisector-__line-0" x1="50.8" y1="166.7" x2="234.6" y2="78.7" stroke="dimgray" stroke-width="1" fill="none"/>
+  <line id="12-angle-bisector-__line-1" x1="50.8" y1="166.7" x2="220.1" y2="166.7" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="12-angle-bisector-__line-2" x1="50.8" y1="166.7" x2="164.1" y2="25.9" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="12-angle-bisector-__line-3" x1="170.3" y1="109.5" x2="125.6" y2="73.7" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="12-angle-bisector-__g-0">
-    <g id="12-angle-bisector-__label-0" transform="translate(390.0,296.0) translate(0.0,-0.0)">
+    <g id="12-angle-bisector-__label-0" transform="translate(225.1,171.7) translate(0.0,-0.0)">
       <g id="12-angle-bisector-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -29,10 +29,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="385.0" cy="291.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="220.1" cy="166.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-angle-bisector-__g-1">
-    <g id="12-angle-bisector-__label-1" transform="translate(81.0,296.0) translate(-13.7,-0.0)">
+    <g id="12-angle-bisector-__label-1" transform="translate(45.8,171.7) translate(-13.7,-0.0)">
       <g id="12-angle-bisector-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -48,10 +48,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="86.0" cy="291.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="50.8" cy="166.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-angle-bisector-__g-2">
-    <g id="12-angle-bisector-__label-2" transform="translate(281.0,37.0) translate(-13.8,-13.2)">
+    <g id="12-angle-bisector-__label-2" transform="translate(159.1,20.9) translate(-13.8,-13.2)">
       <g id="12-angle-bisector-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -67,10 +67,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="286.0" cy="42.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="164.1" cy="25.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-angle-bisector-__g-3">
-    <g id="12-angle-bisector-__label-3" transform="translate(297.0,181.8) translate(-6.8,-12.4)">
+    <g id="12-angle-bisector-__label-3" transform="translate(170.3,101.5) translate(-6.8,-12.4)">
       <g id="12-angle-bisector-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -86,10 +86,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="297.0" cy="189.8" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="170.3" cy="109.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="12-angle-bisector-__g-4">
-    <g id="12-angle-bisector-__label-4" transform="translate(213.1,121.5) translate(-15.4,-12.4)">
+    <g id="12-angle-bisector-__label-4" transform="translate(120.6,68.7) translate(-15.4,-12.4)">
       <g id="12-angle-bisector-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.400px" height="12.360px" role="img" focusable="false" viewBox="0 -683 851 683" x="0.0" y="0.0">
           <defs>
@@ -105,6 +105,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="218.1" cy="126.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="125.6" cy="73.7" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
 </svg>

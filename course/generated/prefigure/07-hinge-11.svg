@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="07-hinge-figure" width="384" height="234" viewBox="0 0 384 234">
+<svg xmlns="http://www.w3.org/2000/svg" id="07-hinge-figure" width="250" height="154" viewBox="0 0 250 154">
   <defs>
     <clipPath id="07-hinge-__clipPath-0">
-      <rect x="5.0" y="5.0" width="374.0" height="224.0"/>
+      <rect x="5.0" y="5.0" width="240.0" height="144.0"/>
     </clipPath>
     <clipPath id="07-hinge-__clipPath-1">
-      <rect x="5.0" y="5.0" width="374.0" height="224.0"/>
+      <rect x="5.0" y="5.0" width="240.0" height="144.0"/>
     </clipPath>
   </defs>
-  <line id="07-hinge-__line-0" x1="40.0" y1="185.0" x2="166.0" y2="55.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="07-hinge-__line-1" x1="40.0" y1="185.0" x2="341.0" y2="185.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="07-hinge-__line-2" x1="166.0" y1="55.0" x2="341.0" y2="185.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <line id="07-hinge-__line-0" x1="27.5" y1="120.7" x2="108.3" y2="37.1" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="07-hinge-__line-1" x1="27.5" y1="120.7" x2="220.6" y2="120.7" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="07-hinge-__line-2" x1="108.3" y1="37.1" x2="220.6" y2="120.7" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
   <g id="07-hinge-__g-0">
-    <g id="07-hinge-__label-0" transform="translate(171.0,50.0) translate(0.0,-13.0)">
+    <g id="07-hinge-__label-0" transform="translate(113.3,32.1) translate(0.0,-13.0)">
       <g id="07-hinge-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="166.0" cy="55.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="108.3" cy="37.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="07-hinge-__g-1">
-    <g id="07-hinge-__label-1" transform="translate(35.0,190.0) translate(-13.7,-0.0)">
+    <g id="07-hinge-__label-1" transform="translate(22.5,125.7) translate(-13.7,-0.0)">
       <g id="07-hinge-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="40.0" cy="185.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="27.5" cy="120.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="07-hinge-__g-2">
-    <g id="07-hinge-__label-2" transform="translate(346.0,190.0) translate(0.0,-0.0)">
+    <g id="07-hinge-__label-2" transform="translate(225.6,125.7) translate(0.0,-0.0)">
       <g id="07-hinge-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,6 +65,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="341.0" cy="185.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="220.6" cy="120.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

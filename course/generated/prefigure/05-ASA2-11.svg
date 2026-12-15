@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="05-ASA2-figure" width="724" height="247" viewBox="0 0 724 247">
+<svg xmlns="http://www.w3.org/2000/svg" id="05-ASA2-figure" width="370" height="129" viewBox="0 0 370 129">
   <defs>
     <clipPath id="05-ASA2-__clipPath-0">
-      <rect x="5.0" y="5.0" width="714.0" height="237.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="119.0"/>
     </clipPath>
     <clipPath id="05-ASA2-__clipPath-1">
-      <rect x="5.0" y="5.0" width="714.0" height="237.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="119.0"/>
     </clipPath>
   </defs>
-  <path id="05-ASA2-__path-0" d="M 94.0 199.0 L 40.0 46.0 L 288.0 199.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#05-ASA2-__clipPath-1)"/>
-  <line id="05-ASA2-__line-0" x1="40.0" y1="46.0" x2="255.0" y2="199.0" stroke="indianred" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
-  <path id="05-ASA2-__path-1" d="M 474.0 199.0 L 420.0 46.0 L 635.0 199.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#05-ASA2-__clipPath-1)"/>
+  <path id="05-ASA2-__path-0" d="M 49.9 102.4 L 22.6 25.6 L 147.7 102.4 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#05-ASA2-__clipPath-1)"/>
+  <line id="05-ASA2-__line-0" x1="22.6" y1="25.6" x2="131.1" y2="102.4" stroke="indianred" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <path id="05-ASA2-__path-1" d="M 241.5 102.4 L 214.2 25.6 L 322.7 102.4 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#05-ASA2-__clipPath-1)"/>
   <g id="05-ASA2-__g-0">
-    <g id="05-ASA2-__label-0" transform="translate(89.0,204.0) translate(-13.6,-0.0)">
+    <g id="05-ASA2-__label-0" transform="translate(44.9,107.4) translate(-13.6,-0.0)">
       <g id="05-ASA2-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="94.0" cy="199.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="49.9" cy="102.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="05-ASA2-__g-1">
-    <g id="05-ASA2-__label-1" transform="translate(45.0,41.0) translate(0.0,-12.4)">
+    <g id="05-ASA2-__label-1" transform="translate(27.6,20.6) translate(0.0,-12.4)">
       <g id="05-ASA2-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="40.0" cy="46.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="22.6" cy="25.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="05-ASA2-__g-2">
-    <g id="05-ASA2-__label-2" transform="translate(293.0,194.0) translate(0.0,-13.2)">
+    <g id="05-ASA2-__label-2" transform="translate(152.7,97.4) translate(0.0,-13.2)">
       <g id="05-ASA2-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="288.0" cy="199.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="147.7" cy="102.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="05-ASA2-__g-3">
-    <g id="05-ASA2-__label-3" transform="translate(255.0,207.0) translate(-7.7,-0.0)">
+    <g id="05-ASA2-__label-3" transform="translate(131.1,110.4) translate(-7.7,-0.0)">
       <g id="05-ASA2-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.400px" height="12.360px" role="img" focusable="false" viewBox="0 -683 851 683" x="0.0" y="0.0">
           <defs>
@@ -84,10 +84,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="255.0" cy="199.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="131.1" cy="102.4" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="05-ASA2-__g-4">
-    <g id="05-ASA2-__label-4" transform="translate(469.0,204.0) translate(-15.0,-0.0)">
+    <g id="05-ASA2-__label-4" transform="translate(236.5,107.4) translate(-15.0,-0.0)">
       <g id="05-ASA2-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -103,10 +103,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="474.0" cy="199.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="241.5" cy="102.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="05-ASA2-__g-5">
-    <g id="05-ASA2-__label-5" transform="translate(425.0,41.0) translate(0.0,-12.3)">
+    <g id="05-ASA2-__label-5" transform="translate(219.2,20.6) translate(0.0,-12.3)">
       <g id="05-ASA2-__g-12">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -122,10 +122,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="420.0" cy="46.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="214.2" cy="25.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="05-ASA2-__g-6">
-    <g id="05-ASA2-__label-6" transform="translate(640.0,194.0) translate(0.0,-12.3)">
+    <g id="05-ASA2-__label-6" transform="translate(327.7,97.4) translate(0.0,-12.3)">
       <g id="05-ASA2-__g-13">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -141,6 +141,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="635.0" cy="199.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="322.7" cy="102.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

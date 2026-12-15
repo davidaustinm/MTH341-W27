@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-hinge-pair-figure" width="809" height="279" viewBox="0 0 809 279">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-hinge-pair-figure" width="490" height="172" viewBox="0 0 490 172">
   <defs>
     <clipPath id="activity-08-hinge-pair-__clipPath-0">
-      <rect x="5.0" y="5.0" width="799.0" height="269.0"/>
+      <rect x="5.0" y="5.0" width="480.0" height="162.0"/>
     </clipPath>
     <clipPath id="activity-08-hinge-pair-__clipPath-1">
-      <rect x="5.0" y="5.0" width="799.0" height="269.0"/>
+      <rect x="5.0" y="5.0" width="480.0" height="162.0"/>
     </clipPath>
   </defs>
-  <path id="activity-08-hinge-pair-__path-0" d="M 74.0 50.0 L 36.0 226.0 L 384.0 225.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-hinge-pair-__clipPath-1)"/>
-  <path id="activity-08-hinge-pair-__path-1" d="M 568.9 109.4 L 430.0 224.0 L 778.0 223.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-hinge-pair-__clipPath-1)"/>
+  <path id="activity-08-hinge-pair-__path-0" d="M 46.5 32.1 L 23.6 138.1 L 232.7 137.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-hinge-pair-__clipPath-1)"/>
+  <path id="activity-08-hinge-pair-__path-1" d="M 343.7 67.9 L 260.3 136.9 L 469.4 136.3 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-hinge-pair-__clipPath-1)"/>
   <g id="activity-08-hinge-pair-__g-0">
-    <g id="activity-08-hinge-pair-__label-0" transform="translate(74.0,42.0) translate(-6.8,-13.0)">
+    <g id="activity-08-hinge-pair-__label-0" transform="translate(46.5,24.1) translate(-6.8,-13.0)">
       <g id="activity-08-hinge-pair-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -26,10 +26,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="74.0" cy="50.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="46.5" cy="32.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-hinge-pair-__g-1">
-    <g id="activity-08-hinge-pair-__label-1" transform="translate(31.0,231.0) translate(-13.7,-0.0)">
+    <g id="activity-08-hinge-pair-__label-1" transform="translate(18.6,143.1) translate(-13.7,-0.0)">
       <g id="activity-08-hinge-pair-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -45,10 +45,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="36.0" cy="226.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="23.6" cy="138.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-hinge-pair-__g-2">
-    <g id="activity-08-hinge-pair-__label-2" transform="translate(389.0,230.0) translate(0.0,-0.0)">
+    <g id="activity-08-hinge-pair-__label-2" transform="translate(237.7,142.5) translate(0.0,-0.0)">
       <g id="activity-08-hinge-pair-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -64,10 +64,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="384.0" cy="225.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="232.7" cy="137.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-hinge-pair-__g-3">
-    <g id="activity-08-hinge-pair-__label-3" transform="translate(568.9,101.4) translate(-7.5,-12.4)">
+    <g id="activity-08-hinge-pair-__label-3" transform="translate(343.7,59.9) translate(-7.5,-12.4)">
       <g id="activity-08-hinge-pair-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -83,10 +83,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="568.9" cy="109.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="343.7" cy="67.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-hinge-pair-__g-4">
-    <g id="activity-08-hinge-pair-__label-4" transform="translate(425.0,229.0) translate(-13.9,-0.0)">
+    <g id="activity-08-hinge-pair-__label-4" transform="translate(255.3,141.9) translate(-13.9,-0.0)">
       <g id="activity-08-hinge-pair-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -102,10 +102,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="430.0" cy="224.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="260.3" cy="136.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-hinge-pair-__g-5">
-    <g id="activity-08-hinge-pair-__label-5" transform="translate(783.0,228.0) translate(0.0,-0.0)">
+    <g id="activity-08-hinge-pair-__label-5" transform="translate(474.4,141.3) translate(0.0,-0.0)">
       <g id="activity-08-hinge-pair-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -121,6 +121,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="778.0" cy="223.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="469.4" cy="136.3" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

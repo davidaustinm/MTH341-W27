@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-20-circle-diameter-figure" width="447" height="423" viewBox="0 0 447 423">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-20-circle-diameter-figure" width="250" height="237" viewBox="0 0 250 237">
   <defs>
     <clipPath id="activity-20-circle-diameter-__clipPath-0">
-      <rect x="5.0" y="5.0" width="437.0" height="413.0"/>
+      <rect x="5.0" y="5.0" width="240.0" height="227.0"/>
     </clipPath>
     <clipPath id="activity-20-circle-diameter-__clipPath-1">
-      <rect x="5.0" y="5.0" width="437.0" height="413.0"/>
+      <rect x="5.0" y="5.0" width="240.0" height="227.0"/>
     </clipPath>
   </defs>
-  <path id="activity-20-circle-diameter-__path-0" d="M 408.0 210.0 L 407.6 198.6 L 406.6 187.2 L 404.8 175.9 L 402.3 164.7 L 399.1 153.8 L 395.2 143.0 L 390.7 132.5 L 385.5 122.3 L 379.7 112.5 L 373.2 103.0 L 366.2 94.0 L 358.7 85.4 L 350.6 77.3 L 342.0 69.8 L 333.0 62.8 L 323.5 56.3 L 313.7 50.5 L 303.5 45.3 L 293.0 40.8 L 282.2 36.9 L 271.3 33.7 L 260.1 31.2 L 248.8 29.4 L 237.4 28.4 L 226.0 28.0 L 214.6 28.4 L 203.2 29.4 L 191.9 31.2 L 180.7 33.7 L 169.8 36.9 L 159.0 40.8 L 148.5 45.3 L 138.3 50.5 L 128.5 56.3 L 119.0 62.8 L 110.0 69.8 L 101.4 77.3 L 93.3 85.4 L 85.8 94.0 L 78.8 103.0 L 72.3 112.5 L 66.5 122.3 L 61.3 132.5 L 56.8 143.0 L 52.9 153.8 L 49.7 164.7 L 47.2 175.9 L 45.4 187.2 L 44.4 198.6 L 44.0 210.0 L 44.4 221.4 L 45.4 232.8 L 47.2 244.1 L 49.7 255.3 L 52.9 266.2 L 56.8 277.0 L 61.3 287.5 L 66.5 297.7 L 72.3 307.5 L 78.8 317.0 L 85.8 326.0 L 93.3 334.6 L 101.4 342.7 L 110.0 350.2 L 119.0 357.2 L 128.5 363.7 L 138.3 369.5 L 148.5 374.7 L 159.0 379.2 L 169.8 383.1 L 180.7 386.3 L 191.9 388.8 L 203.2 390.6 L 214.6 391.6 L 226.0 392.0 L 237.4 391.6 L 248.8 390.6 L 260.1 388.8 L 271.3 386.3 L 282.2 383.1 L 293.0 379.2 L 303.5 374.7 L 313.7 369.5 L 323.5 363.7 L 333.0 357.2 L 342.0 350.2 L 350.6 342.7 L 358.7 334.6 L 366.2 326.0 L 373.2 317.0 L 379.7 307.5 L 385.5 297.7 L 390.7 287.5 L 395.2 277.0 L 399.1 266.2 L 402.3 255.3 L 404.8 244.1 L 406.6 232.8 L 407.6 221.4 L 408.0 210.0 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-20-circle-diameter-__line-0" x1="54.8" y1="271.9" x2="397.2" y2="148.1" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="activity-20-circle-diameter-__path-0" d="M 226.3 117.7 L 226.1 111.4 L 225.5 105.1 L 224.6 98.9 L 223.2 92.8 L 221.4 86.8 L 219.3 80.9 L 216.8 75.1 L 214.0 69.5 L 210.8 64.1 L 207.2 58.9 L 203.4 53.9 L 199.2 49.2 L 194.8 44.8 L 190.1 40.6 L 185.1 36.7 L 179.9 33.2 L 174.5 30.0 L 168.9 27.2 L 163.2 24.7 L 157.3 22.5 L 151.2 20.8 L 145.1 19.4 L 138.9 18.4 L 132.6 17.8 L 126.4 17.6 L 120.1 17.8 L 113.8 18.4 L 107.6 19.4 L 101.5 20.8 L 95.5 22.5 L 89.6 24.7 L 83.8 27.2 L 78.2 30.0 L 72.8 33.2 L 67.6 36.7 L 62.7 40.6 L 57.9 44.8 L 53.5 49.2 L 49.4 53.9 L 45.5 58.9 L 42.0 64.1 L 38.8 69.5 L 35.9 75.1 L 33.4 80.9 L 31.3 86.8 L 29.6 92.8 L 28.2 98.9 L 27.2 105.1 L 26.6 111.4 L 26.4 117.7 L 26.6 124.0 L 27.2 130.2 L 28.2 136.4 L 29.6 142.6 L 31.3 148.6 L 33.4 154.5 L 35.9 160.3 L 38.8 165.9 L 42.0 171.3 L 45.5 176.5 L 49.4 181.4 L 53.5 186.2 L 57.9 190.6 L 62.7 194.8 L 67.6 198.6 L 72.8 202.1 L 78.2 205.3 L 83.8 208.2 L 89.6 210.7 L 95.5 212.8 L 101.5 214.6 L 107.6 215.9 L 113.8 216.9 L 120.1 217.5 L 126.4 217.7 L 132.6 217.5 L 138.9 216.9 L 145.1 215.9 L 151.2 214.6 L 157.3 212.8 L 163.2 210.7 L 168.9 208.2 L 174.5 205.3 L 179.9 202.1 L 185.1 198.6 L 190.1 194.8 L 194.8 190.6 L 199.2 186.2 L 203.4 181.4 L 207.2 176.5 L 210.8 171.3 L 214.0 165.9 L 216.8 160.3 L 219.3 154.5 L 221.4 148.6 L 223.2 142.6 L 224.6 136.4 L 225.5 130.2 L 226.1 124.0 L 226.3 117.7 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-20-circle-diameter-__line-0" x1="32.4" y1="151.7" x2="220.4" y2="83.7" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="activity-20-circle-diameter-__g-0">
-    <g id="activity-20-circle-diameter-__label-0" transform="translate(49.9,266.9) translate(-13.6,-13.0)">
+    <g id="activity-20-circle-diameter-__label-0" transform="translate(27.4,146.7) translate(-13.6,-13.0)">
       <g id="activity-20-circle-diameter-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -26,10 +26,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="54.8" cy="271.9" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
+    <circle cx="32.4" cy="151.7" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
   </g>
   <g id="activity-20-circle-diameter-__g-1">
-    <g id="activity-20-circle-diameter-__label-1" transform="translate(402.1,143.1) translate(0.0,-12.4)">
+    <g id="activity-20-circle-diameter-__label-1" transform="translate(225.4,78.7) translate(0.0,-12.4)">
       <g id="activity-20-circle-diameter-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -45,10 +45,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="397.2" cy="148.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="220.4" cy="83.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-20-circle-diameter-__g-2">
-    <g id="activity-20-circle-diameter-__label-2" transform="translate(226.0,202.0) translate(-6.9,-13.2)">
+    <g id="activity-20-circle-diameter-__label-2" transform="translate(126.4,109.7) translate(-6.9,-13.2)">
       <g id="activity-20-circle-diameter-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.808px" height="13.160px" role="img" focusable="false" viewBox="0 -705 763 727" x="0.0" y="0.0">
           <defs>
@@ -64,6 +64,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="226.0" cy="210.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="126.4" cy="117.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

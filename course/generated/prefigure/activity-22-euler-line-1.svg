@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-22-euler-line-1-figure" width="551" height="417" viewBox="0 0 551 417">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-22-euler-line-1-figure" width="280" height="213" viewBox="0 0 280 213">
   <defs>
     <clipPath id="activity-22-euler-line-1-__clipPath-0">
-      <rect x="5.0" y="5.0" width="541.0" height="407.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="203.0"/>
     </clipPath>
     <clipPath id="activity-22-euler-line-1-__clipPath-1">
-      <rect x="5.0" y="5.0" width="541.0" height="407.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="203.0"/>
     </clipPath>
   </defs>
-  <line id="activity-22-euler-line-1-__line-0" x1="5.0" y1="180.7" x2="546.0" y2="355.7" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <path id="activity-22-euler-line-1-__path-0" d="M 46.0 370.0 L 179.0 36.0 L 513.0 370.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-22-euler-line-1-__clipPath-1)"/>
-  <line id="activity-22-euler-line-1-__line-1" x1="179.0" y1="36.0" x2="179.0" y2="370.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-22-euler-line-1-__line-2" x1="179.0" y1="36.0" x2="279.5" y2="370.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-22-euler-line-1-__line-3" x1="279.5" y1="410.0" x2="279.5" y2="45.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-22-euler-line-1-__line-0" x1="5.0" y1="92.6" x2="275.0" y2="179.9" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="activity-22-euler-line-1-__path-0" d="M 25.5 187.1 L 91.8 20.5 L 258.5 187.1 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-22-euler-line-1-__clipPath-1)"/>
+  <line id="activity-22-euler-line-1-__line-1" x1="91.8" y1="20.5" x2="91.8" y2="187.1" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-22-euler-line-1-__line-2" x1="91.8" y1="20.5" x2="142.0" y2="187.1" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-22-euler-line-1-__line-3" x1="142.0" y1="207.0" x2="142.0" y2="25.0" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="activity-22-euler-line-1-__g-0">
-    <g id="activity-22-euler-line-1-__label-0" transform="translate(41.0,375.0) translate(-13.6,-0.0)">
+    <g id="activity-22-euler-line-1-__label-0" transform="translate(20.5,192.1) translate(-13.6,-0.0)">
       <g id="activity-22-euler-line-1-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -29,10 +29,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="46.0" cy="370.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="25.5" cy="187.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-22-euler-line-1-__g-1">
-    <g id="activity-22-euler-line-1-__label-1" transform="translate(179.0,28.0) translate(-6.9,-12.4)">
+    <g id="activity-22-euler-line-1-__label-1" transform="translate(91.8,12.5) translate(-6.9,-12.4)">
       <g id="activity-22-euler-line-1-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -48,10 +48,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="179.0" cy="36.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="91.8" cy="20.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-22-euler-line-1-__g-2">
-    <g id="activity-22-euler-line-1-__label-2" transform="translate(518.0,375.0) translate(0.0,-0.0)">
+    <g id="activity-22-euler-line-1-__label-2" transform="translate(263.5,192.1) translate(0.0,-0.0)">
       <g id="activity-22-euler-line-1-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -67,10 +67,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="513.0" cy="370.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="258.5" cy="187.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-22-euler-line-1-__g-3">
-    <g id="activity-22-euler-line-1-__label-3" transform="translate(284.5,375.0) translate(0.0,-0.0)">
+    <g id="activity-22-euler-line-1-__label-3" transform="translate(147.0,192.1) translate(0.0,-0.0)">
       <g id="activity-22-euler-line-1-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.400px" height="12.360px" role="img" focusable="false" viewBox="0 -683 851 683" x="0.0" y="0.0">
           <defs>
@@ -86,10 +86,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="279.5" cy="370.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="142.0" cy="187.1" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-22-euler-line-1-__g-4">
-    <g id="activity-22-euler-line-1-__label-4" transform="translate(184.0,232.0) translate(0.0,-12.4)">
+    <g id="activity-22-euler-line-1-__label-4" transform="translate(96.8,115.7) translate(0.0,-12.4)">
       <g id="activity-22-euler-line-1-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -105,10 +105,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="179.0" cy="237.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="91.8" cy="120.7" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-22-euler-line-1-__g-5">
-    <g id="activity-22-euler-line-1-__label-5" transform="translate(246.0,250.7) translate(-9.4,-12.4)">
+    <g id="activity-22-euler-line-1-__label-5" transform="translate(125.3,123.5) translate(-9.4,-12.4)">
       <g id="activity-22-euler-line-1-__g-12">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="18.896px" height="12.360px" role="img" focusable="false" viewBox="0 -683 1044 683" x="0.0" y="0.0">
           <defs>
@@ -124,10 +124,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="246.0" cy="258.7" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="125.3" cy="131.5" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="activity-22-euler-line-1-__g-6">
-    <g id="activity-22-euler-line-1-__label-6" transform="translate(284.5,264.5) translate(0.0,-13.2)">
+    <g id="activity-22-euler-line-1-__label-6" transform="translate(147.0,131.9) translate(0.0,-13.2)">
       <g id="activity-22-euler-line-1-__g-13">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="11.672px" height="13.160px" role="img" focusable="false" viewBox="0 -705 645 727" x="0.0" y="0.0">
           <defs>
@@ -143,6 +143,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="279.5" cy="269.5" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="142.0" cy="136.9" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
 </svg>

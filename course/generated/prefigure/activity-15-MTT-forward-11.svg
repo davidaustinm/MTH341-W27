@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-15-MTT-forward-figure" width="468" height="371" viewBox="0 0 468 371">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-15-MTT-forward-figure" width="280" height="223" viewBox="0 0 280 223">
   <defs>
     <clipPath id="activity-15-MTT-forward-__clipPath-0">
-      <rect x="5.0" y="5.0" width="458.0" height="361.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="213.0"/>
     </clipPath>
     <clipPath id="activity-15-MTT-forward-__clipPath-1">
-      <rect x="5.0" y="5.0" width="458.0" height="361.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="213.0"/>
     </clipPath>
   </defs>
-  <path id="activity-15-MTT-forward-__path-0" d="M 198.0 54.0 L 46.0 300.0 L 426.0 301.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-15-MTT-forward-__clipPath-1)"/>
-  <line id="activity-15-MTT-forward-__line-0" x1="46.0" y1="176.8" x2="198.0" y2="177.2" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
-  <line id="activity-15-MTT-forward-__line-1" x1="154.0" y1="111.8" x2="166.0" y2="119.2" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-15-MTT-forward-__line-2" x1="78.0" y1="234.8" x2="90.0" y2="242.2" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <g id="activity-15-MTT-forward-__label-0" transform="translate(67.0,192.0) translate(-3.8,-6.5)">
+  <path id="activity-15-MTT-forward-__path-0" d="M 118.8 33.9 L 29.2 179.1 L 253.2 179.6 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-15-MTT-forward-__clipPath-1)"/>
+  <line id="activity-15-MTT-forward-__line-0" x1="29.2" y1="106.4" x2="118.8" y2="106.6" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <line id="activity-15-MTT-forward-__line-1" x1="92.9" y1="68.0" x2="99.9" y2="72.4" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-15-MTT-forward-__line-2" x1="48.1" y1="140.6" x2="55.1" y2="144.9" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <g id="activity-15-MTT-forward-__label-0" transform="translate(41.6,115.3) translate(-3.8,-6.5)">
     <g id="activity-15-MTT-forward-__g-4">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.216px" width="7.544px" height="12.976px" role="img" focusable="false" viewBox="0 -705 417 717" x="0.0" y="0.0">
         <defs>
@@ -28,7 +28,7 @@
     </g>
   </g>
   <g id="activity-15-MTT-forward-__g-0">
-    <g id="activity-15-MTT-forward-__label-1" transform="translate(198.0,46.0) translate(-6.8,-13.0)">
+    <g id="activity-15-MTT-forward-__label-1" transform="translate(118.8,25.9) translate(-6.8,-13.0)">
       <g id="activity-15-MTT-forward-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="198.0" cy="54.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="118.8" cy="33.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-15-MTT-forward-__g-1">
-    <g id="activity-15-MTT-forward-__label-2" transform="translate(41.0,305.0) translate(-13.7,-0.0)">
+    <g id="activity-15-MTT-forward-__label-2" transform="translate(24.2,184.1) translate(-13.7,-0.0)">
       <g id="activity-15-MTT-forward-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -63,10 +63,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="46.0" cy="300.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="29.2" cy="179.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-15-MTT-forward-__g-2">
-    <g id="activity-15-MTT-forward-__label-3" transform="translate(431.0,306.0) translate(0.0,-0.0)">
+    <g id="activity-15-MTT-forward-__label-3" transform="translate(258.2,184.6) translate(0.0,-0.0)">
       <g id="activity-15-MTT-forward-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -82,10 +82,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="426.0" cy="301.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="253.2" cy="179.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-15-MTT-forward-__g-3">
-    <g id="activity-15-MTT-forward-__label-4" transform="translate(122.0,169.0) translate(-9.4,-12.4)">
+    <g id="activity-15-MTT-forward-__label-4" transform="translate(74.0,98.5) translate(-9.4,-12.4)">
       <g id="activity-15-MTT-forward-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="18.896px" height="12.360px" role="img" focusable="false" viewBox="0 -683 1044 683" x="0.0" y="0.0">
           <defs>
@@ -101,6 +101,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="122.0" cy="177.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="74.0" cy="106.5" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
 </svg>

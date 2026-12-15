@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-26-pyth-1-figure" width="577" height="523" viewBox="0 0 577 523">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-26-pyth-1-figure" width="310" height="281" viewBox="0 0 310 281">
   <defs>
     <clipPath id="activity-26-pyth-1-__clipPath-0">
-      <rect x="5.0" y="5.0" width="567.0" height="513.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="271.0"/>
     </clipPath>
     <clipPath id="activity-26-pyth-1-__clipPath-1">
-      <rect x="5.0" y="5.0" width="567.0" height="513.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="271.0"/>
     </clipPath>
   </defs>
-  <path id="activity-26-pyth-1-__path-0" d="M 379.5 461.5 L 58.0 303.0 L 58.0 461.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-26-pyth-1-__clipPath-1)"/>
-  <g id="activity-26-pyth-1-__label-0" transform="translate(48.0,382.2) translate(-9.6,-4.1)">
+  <path id="activity-26-pyth-1-__path-0" d="M 203.1 246.2 L 33.0 162.4 L 33.0 246.2 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-26-pyth-1-__clipPath-1)"/>
+  <g id="activity-26-pyth-1-__label-0" transform="translate(23.0,204.3) translate(-9.6,-4.1)">
     <g id="activity-26-pyth-1-__g-3">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.576px" height="8.200px" role="img" focusable="false" viewBox="0 -442 529 453" x="0.0" y="0.0">
         <defs>
@@ -24,7 +24,7 @@
       </svg>
     </g>
   </g>
-  <g id="activity-26-pyth-1-__label-1" transform="translate(218.8,471.5) translate(-3.9,-0.0)">
+  <g id="activity-26-pyth-1-__label-1" transform="translate(118.1,256.2) translate(-3.9,-0.0)">
     <g id="activity-26-pyth-1-__g-4">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
         <defs>
@@ -41,7 +41,7 @@
     </g>
   </g>
   <g id="activity-26-pyth-1-__g-0">
-    <g id="activity-26-pyth-1-__label-2" transform="translate(384.5,466.5) translate(0.0,-0.0)">
+    <g id="activity-26-pyth-1-__label-2" transform="translate(208.1,251.2) translate(0.0,-0.0)">
       <g id="activity-26-pyth-1-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -57,10 +57,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="379.5" cy="461.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="203.1" cy="246.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-26-pyth-1-__g-1">
-    <g id="activity-26-pyth-1-__label-3" transform="translate(53.0,298.0) translate(-13.7,-12.4)">
+    <g id="activity-26-pyth-1-__label-3" transform="translate(28.0,157.4) translate(-13.7,-12.4)">
       <g id="activity-26-pyth-1-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -76,10 +76,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="58.0" cy="303.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="33.0" cy="162.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-26-pyth-1-__g-2">
-    <g id="activity-26-pyth-1-__label-4" transform="translate(53.0,466.5) translate(-13.8,-0.0)">
+    <g id="activity-26-pyth-1-__label-4" transform="translate(28.0,251.2) translate(-13.8,-0.0)">
       <g id="activity-26-pyth-1-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -95,6 +95,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="58.0" cy="461.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="33.0" cy="246.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="22-9-pt-circle-step-1-figure" width="458" height="437" viewBox="0 0 458 437">
+<svg xmlns="http://www.w3.org/2000/svg" id="22-9-pt-circle-step-1-figure" width="370" height="353" viewBox="0 0 370 353">
   <defs>
     <clipPath id="22-9-pt-circle-step-1-__clipPath-0">
-      <rect x="5.0" y="5.0" width="448.0" height="427.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="343.0"/>
     </clipPath>
     <clipPath id="22-9-pt-circle-step-1-__clipPath-1">
-      <rect x="5.0" y="5.0" width="448.0" height="427.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="343.0"/>
     </clipPath>
   </defs>
-  <line id="22-9-pt-circle-step-1-__line-0" x1="151.0" y1="46.0" x2="269.6" y2="277.8" stroke="dimgray" stroke-width="1" fill="none"/>
-  <line id="22-9-pt-circle-step-1-__line-1" x1="62.0" y1="384.0" x2="239.1" y2="101.2" stroke="dimgray" stroke-width="1" fill="none"/>
-  <line id="22-9-pt-circle-step-1-__line-2" x1="408.0" y1="207.0" x2="128.0" y2="133.3" stroke="dimgray" stroke-width="1" fill="none"/>
-  <path id="22-9-pt-circle-step-1-__path-0" d="M 151.0 46.0 L 62.0 384.0 L 408.0 207.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#22-9-pt-circle-step-1-__clipPath-1)"/>
-  <path id="22-9-pt-circle-step-1-__path-1" d="M 178.6 99.9 L 279.5 126.5 L 235.0 295.5 L 134.1 268.9 Z" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none" clip-path="url(#22-9-pt-circle-step-1-__clipPath-1)"/>
+  <line id="22-9-pt-circle-step-1-__line-0" x1="122.3" y1="37.9" x2="217.6" y2="224.1" stroke="dimgray" stroke-width="1" fill="none"/>
+  <line id="22-9-pt-circle-step-1-__line-1" x1="50.8" y1="309.4" x2="193.2" y2="82.3" stroke="dimgray" stroke-width="1" fill="none"/>
+  <line id="22-9-pt-circle-step-1-__line-2" x1="328.8" y1="167.3" x2="103.9" y2="108.0" stroke="dimgray" stroke-width="1" fill="none"/>
+  <path id="22-9-pt-circle-step-1-__path-0" d="M 122.3 37.9 L 50.8 309.4 L 328.8 167.3 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#22-9-pt-circle-step-1-__clipPath-1)"/>
+  <path id="22-9-pt-circle-step-1-__path-1" d="M 144.5 81.3 L 225.6 102.6 L 189.8 238.4 L 108.7 217.0 Z" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none" clip-path="url(#22-9-pt-circle-step-1-__clipPath-1)"/>
   <g id="22-9-pt-circle-step-1-__g-0">
-    <g id="22-9-pt-circle-step-1-__label-0" transform="translate(156.0,41.0) translate(0.0,-13.0)">
+    <g id="22-9-pt-circle-step-1-__label-0" transform="translate(127.3,32.9) translate(0.0,-13.0)">
       <g id="22-9-pt-circle-step-1-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -29,10 +29,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="151.0" cy="46.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="122.3" cy="37.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-1">
-    <g id="22-9-pt-circle-step-1-__label-1" transform="translate(57.0,389.0) translate(-13.7,-0.0)">
+    <g id="22-9-pt-circle-step-1-__label-1" transform="translate(45.8,314.4) translate(-13.7,-0.0)">
       <g id="22-9-pt-circle-step-1-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -48,10 +48,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="62.0" cy="384.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="50.8" cy="309.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-2">
-    <g id="22-9-pt-circle-step-1-__label-2" transform="translate(413.0,212.0) translate(0.0,-0.0)">
+    <g id="22-9-pt-circle-step-1-__label-2" transform="translate(333.8,172.3) translate(0.0,-0.0)">
       <g id="22-9-pt-circle-step-1-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -67,10 +67,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="408.0" cy="207.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="328.8" cy="167.3" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-3">
-    <g id="22-9-pt-circle-step-1-__label-3" transform="translate(123.0,128.3) translate(-13.6,-12.3)">
+    <g id="22-9-pt-circle-step-1-__label-3" transform="translate(98.9,103.0) translate(-13.6,-12.3)">
       <g id="22-9-pt-circle-step-1-__g-12">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -86,10 +86,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="128.0" cy="133.3" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="103.9" cy="108.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-4">
-    <g id="22-9-pt-circle-step-1-__label-4" transform="translate(183.6,94.9) translate(0.0,-12.4)">
+    <g id="22-9-pt-circle-step-1-__label-4" transform="translate(149.5,76.3) translate(0.0,-12.4)">
       <g id="22-9-pt-circle-step-1-__g-13">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -105,10 +105,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="178.6" cy="99.9" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="144.5" cy="81.3" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-5">
-    <g id="22-9-pt-circle-step-1-__label-5" transform="translate(126.1,268.9) translate(-14.3,-8.1)">
+    <g id="22-9-pt-circle-step-1-__label-5" transform="translate(100.7,217.0) translate(-14.3,-8.1)">
       <g id="22-9-pt-circle-step-1-__g-14">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
           <defs>
@@ -124,10 +124,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="134.1" cy="268.9" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="108.7" cy="217.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-6">
-    <g id="22-9-pt-circle-step-1-__label-6" transform="translate(240.0,300.5) translate(0.0,-0.0)">
+    <g id="22-9-pt-circle-step-1-__label-6" transform="translate(194.8,243.4) translate(0.0,-0.0)">
       <g id="22-9-pt-circle-step-1-__g-15">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="20.288px" height="13.600px" role="img" focusable="false" viewBox="0 -751.2 1120.8 751.2" x="0.0" y="0.0">
           <defs>
@@ -149,10 +149,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="235.0" cy="295.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="189.8" cy="238.4" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-7">
-    <g id="22-9-pt-circle-step-1-__label-7" transform="translate(284.5,121.5) translate(0.0,-13.6)">
+    <g id="22-9-pt-circle-step-1-__label-7" transform="translate(230.6,97.6) translate(0.0,-13.6)">
       <g id="22-9-pt-circle-step-1-__g-16">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="20.448px" height="13.600px" role="img" focusable="false" viewBox="0 -751.2 1129.8 751.2" x="0.0" y="0.0">
           <defs>
@@ -174,10 +174,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="279.5" cy="126.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="225.6" cy="102.6" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="22-9-pt-circle-step-1-__g-8">
-    <g id="22-9-pt-circle-step-1-__label-8" transform="translate(214.2,153.9) translate(0.0,-6.2)">
+    <g id="22-9-pt-circle-step-1-__label-8" transform="translate(174.7,124.6) translate(0.0,-6.2)">
       <g id="22-9-pt-circle-step-1-__g-17">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.944px" height="12.360px" role="img" focusable="false" viewBox="0 -683 881 683" x="0.0" y="0.0">
           <defs>
@@ -193,6 +193,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="206.2" cy="153.9" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="166.7" cy="124.6" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
 </svg>

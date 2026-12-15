@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-13-angle-bisector-figure" width="487" height="346" viewBox="0 0 487 346">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-13-angle-bisector-figure" width="310" height="221" viewBox="0 0 310 221">
   <defs>
     <clipPath id="activity-13-angle-bisector-__clipPath-0">
-      <rect x="5.0" y="5.0" width="477.0" height="336.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="211.0"/>
     </clipPath>
     <clipPath id="activity-13-angle-bisector-__clipPath-1">
-      <rect x="5.0" y="5.0" width="477.0" height="336.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="211.0"/>
     </clipPath>
   </defs>
-  <path id="activity-13-angle-bisector-__path-0" d="M 156.0 291.0 L 156.0 290.4 L 156.0 289.7 L 156.0 289.1 L 156.0 288.5 L 155.9 287.9 L 155.9 287.2 L 155.9 286.6 L 155.8 286.0 L 155.8 285.4 L 155.7 284.7 L 155.7 284.1 L 155.6 283.5 L 155.5 282.9 L 155.5 282.3 L 155.4 281.6 L 155.3 281.0 L 155.2 280.4 L 155.1 279.8 L 155.0 279.2 L 154.9 278.5 L 154.8 277.9 L 154.7 277.3 L 154.5 276.7 L 154.4 276.1 L 154.3 275.5 L 154.1 274.9 L 154.0 274.3 L 153.8 273.7 L 153.7 273.1 L 153.5 272.4 L 153.3 271.8 L 153.2 271.2 L 153.0 270.6 L 152.8 270.0 L 152.6 269.5 L 152.4 268.9 L 152.2 268.3 L 152.0 267.7 L 151.8 267.1 L 151.6 266.5 L 151.3 265.9 L 151.1 265.3 L 150.9 264.7 L 150.7 264.2 L 150.4 263.6 L 150.2 263.0 L 149.9 262.4 L 149.7 261.9 L 149.4 261.3 L 149.1 260.7 L 148.8 260.2 L 148.6 259.6 L 148.3 259.1 L 148.0 258.5 L 147.7 257.9 L 147.4 257.4 L 147.1 256.8 L 146.8 256.3 L 146.5 255.8 L 146.2 255.2 L 145.8 254.7 L 145.5 254.2 L 145.2 253.6 L 144.8 253.1 L 144.5 252.6 L 144.2 252.0 L 143.8 251.5 L 143.5 251.0 L 143.1 250.5 L 142.7 250.0 L 142.4 249.5 L 142.0 249.0 L 141.6 248.5 L 141.2 248.0 L 140.8 247.5 L 140.5 247.0 L 140.1 246.5 L 139.7 246.0 L 139.3 245.6 L 138.8 245.1 L 138.4 244.6 L 138.0 244.2 L 137.6 243.7 L 137.2 243.2 L 136.7 242.8 L 136.3 242.3 L 135.9 241.9 L 135.4 241.4 L 135.0 241.0 L 134.5 240.6 L 134.1 240.1 L 133.6 239.7 L 133.2 239.3 L 132.7 238.9 L 132.2 238.4 L 131.8 238.0 L 131.3 237.6 L 130.8 237.2 L 130.3 236.8 L 129.8 236.4 L 86.0 291.0 Z" stroke="dimgray" stroke-width="2" fill="gainsboro"/>
-  <line id="activity-13-angle-bisector-__line-0" x1="86.0" y1="291.0" x2="410.6" y2="135.4" stroke="dimgray" stroke-width="1" fill="none"/>
-  <line id="activity-13-angle-bisector-__line-1" x1="86.0" y1="291.0" x2="385.0" y2="291.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-13-angle-bisector-__line-2" x1="86.0" y1="291.0" x2="286.0" y2="42.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-13-angle-bisector-__line-3" x1="297.0" y1="189.8" x2="218.1" y2="126.5" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="activity-13-angle-bisector-__path-0" d="M 100.0 184.6 L 100.0 184.2 L 100.0 183.8 L 100.0 183.4 L 99.9 183.0 L 99.9 182.6 L 99.9 182.2 L 99.9 181.9 L 99.9 181.5 L 99.8 181.1 L 99.8 180.7 L 99.8 180.3 L 99.7 179.9 L 99.7 179.5 L 99.6 179.1 L 99.6 178.7 L 99.5 178.3 L 99.5 177.9 L 99.4 177.6 L 99.3 177.2 L 99.3 176.8 L 99.2 176.4 L 99.1 176.0 L 99.0 175.6 L 99.0 175.2 L 98.9 174.9 L 98.8 174.5 L 98.7 174.1 L 98.6 173.7 L 98.5 173.3 L 98.4 173.0 L 98.3 172.6 L 98.2 172.2 L 98.1 171.8 L 97.9 171.4 L 97.8 171.1 L 97.7 170.7 L 97.6 170.3 L 97.5 170.0 L 97.3 169.6 L 97.2 169.2 L 97.0 168.8 L 96.9 168.5 L 96.8 168.1 L 96.6 167.8 L 96.5 167.4 L 96.3 167.0 L 96.1 166.7 L 96.0 166.3 L 95.8 166.0 L 95.6 165.6 L 95.5 165.2 L 95.3 164.9 L 95.1 164.5 L 94.9 164.2 L 94.8 163.8 L 94.6 163.5 L 94.4 163.2 L 94.2 162.8 L 94.0 162.5 L 93.8 162.1 L 93.6 161.8 L 93.4 161.5 L 93.2 161.1 L 93.0 160.8 L 92.7 160.5 L 92.5 160.1 L 92.3 159.8 L 92.1 159.5 L 91.9 159.2 L 91.6 158.9 L 91.4 158.5 L 91.2 158.2 L 90.9 157.9 L 90.7 157.6 L 90.4 157.3 L 90.2 157.0 L 89.9 156.7 L 89.7 156.4 L 89.4 156.1 L 89.2 155.8 L 88.9 155.5 L 88.7 155.2 L 88.4 154.9 L 88.1 154.6 L 87.9 154.3 L 87.6 154.0 L 87.3 153.8 L 87.0 153.5 L 86.8 153.2 L 86.5 152.9 L 86.2 152.7 L 85.9 152.4 L 85.6 152.1 L 85.3 151.9 L 85.0 151.6 L 84.7 151.3 L 84.4 151.1 L 84.1 150.8 L 83.8 150.6 L 83.5 150.3 L 55.9 184.6 Z" stroke="dimgray" stroke-width="2" fill="gainsboro"/>
+  <line id="activity-13-angle-bisector-__line-0" x1="55.9" y1="184.6" x2="260.1" y2="86.9" stroke="dimgray" stroke-width="1" fill="none"/>
+  <line id="activity-13-angle-bisector-__line-1" x1="55.9" y1="184.6" x2="244.0" y2="184.6" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-13-angle-bisector-__line-2" x1="55.9" y1="184.6" x2="181.7" y2="28.2" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-13-angle-bisector-__line-3" x1="188.7" y1="121.1" x2="139.0" y2="81.3" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="activity-13-angle-bisector-__g-0">
-    <g id="activity-13-angle-bisector-__label-0" transform="translate(390.0,296.0) translate(0.0,-0.0)">
+    <g id="activity-13-angle-bisector-__label-0" transform="translate(249.0,189.6) translate(0.0,-0.0)">
       <g id="activity-13-angle-bisector-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -29,10 +29,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="385.0" cy="291.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="244.0" cy="184.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-13-angle-bisector-__g-1">
-    <g id="activity-13-angle-bisector-__label-1" transform="translate(81.0,296.0) translate(-13.7,-0.0)">
+    <g id="activity-13-angle-bisector-__label-1" transform="translate(50.9,189.6) translate(-13.7,-0.0)">
       <g id="activity-13-angle-bisector-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -48,10 +48,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="86.0" cy="291.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="55.9" cy="184.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-13-angle-bisector-__g-2">
-    <g id="activity-13-angle-bisector-__label-2" transform="translate(281.0,37.0) translate(-13.8,-13.2)">
+    <g id="activity-13-angle-bisector-__label-2" transform="translate(176.7,23.2) translate(-13.8,-13.2)">
       <g id="activity-13-angle-bisector-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -67,10 +67,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="286.0" cy="42.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="181.7" cy="28.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-13-angle-bisector-__g-3">
-    <g id="activity-13-angle-bisector-__label-3" transform="translate(297.0,181.8) translate(-6.8,-12.4)">
+    <g id="activity-13-angle-bisector-__label-3" transform="translate(188.6,113.1) translate(-6.8,-12.4)">
       <g id="activity-13-angle-bisector-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -86,10 +86,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="297.0" cy="189.8" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="188.7" cy="121.1" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-13-angle-bisector-__g-4">
-    <g id="activity-13-angle-bisector-__label-4" transform="translate(213.1,121.5) translate(-15.4,-12.4)">
+    <g id="activity-13-angle-bisector-__label-4" transform="translate(134.1,76.3) translate(-15.4,-12.4)">
       <g id="activity-13-angle-bisector-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.400px" height="12.360px" role="img" focusable="false" viewBox="0 -683 851 683" x="0.0" y="0.0">
           <defs>
@@ -105,6 +105,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="218.1" cy="126.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="139.0" cy="81.3" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
 </svg>

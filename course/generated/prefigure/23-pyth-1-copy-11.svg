@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="23-pyth-1-copy-figure" width="577" height="523" viewBox="0 0 577 523">
+<svg xmlns="http://www.w3.org/2000/svg" id="23-pyth-1-copy-figure" width="370" height="336" viewBox="0 0 370 336">
   <defs>
     <clipPath id="23-pyth-1-copy-__clipPath-0">
-      <rect x="5.0" y="5.0" width="567.0" height="513.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="326.0"/>
     </clipPath>
     <clipPath id="23-pyth-1-copy-__clipPath-1">
-      <rect x="5.0" y="5.0" width="567.0" height="513.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="326.0"/>
     </clipPath>
   </defs>
-  <path id="23-pyth-1-copy-__path-0" d="M 379.5 461.5 L 58.0 303.0 L 58.0 461.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#23-pyth-1-copy-__clipPath-1)"/>
-  <g id="23-pyth-1-copy-__label-0" transform="translate(48.0,382.2) translate(-9.6,-4.1)">
+  <path id="23-pyth-1-copy-__path-0" d="M 242.8 295.1 L 38.7 194.4 L 38.7 295.1 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#23-pyth-1-copy-__clipPath-1)"/>
+  <g id="23-pyth-1-copy-__label-0" transform="translate(28.7,244.7) translate(-9.6,-4.1)">
     <g id="23-pyth-1-copy-__g-3">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.576px" height="8.200px" role="img" focusable="false" viewBox="0 -442 529 453" x="0.0" y="0.0">
         <defs>
@@ -24,7 +24,7 @@
       </svg>
     </g>
   </g>
-  <g id="23-pyth-1-copy-__label-1" transform="translate(218.8,471.5) translate(-3.9,-0.0)">
+  <g id="23-pyth-1-copy-__label-1" transform="translate(140.7,305.1) translate(-3.9,-0.0)">
     <g id="23-pyth-1-copy-__g-4">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="7.768px" height="12.760px" role="img" focusable="false" viewBox="0 -694 429 705" x="0.0" y="0.0">
         <defs>
@@ -41,7 +41,7 @@
     </g>
   </g>
   <g id="23-pyth-1-copy-__g-0">
-    <g id="23-pyth-1-copy-__label-2" transform="translate(384.5,466.5) translate(0.0,-0.0)">
+    <g id="23-pyth-1-copy-__label-2" transform="translate(247.8,300.1) translate(0.0,-0.0)">
       <g id="23-pyth-1-copy-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -57,10 +57,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="379.5" cy="461.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="242.8" cy="295.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="23-pyth-1-copy-__g-1">
-    <g id="23-pyth-1-copy-__label-3" transform="translate(53.0,298.0) translate(-13.7,-12.4)">
+    <g id="23-pyth-1-copy-__label-3" transform="translate(33.7,189.4) translate(-13.7,-12.4)">
       <g id="23-pyth-1-copy-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -76,10 +76,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="58.0" cy="303.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="38.7" cy="194.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="23-pyth-1-copy-__g-2">
-    <g id="23-pyth-1-copy-__label-4" transform="translate(53.0,466.5) translate(-13.8,-0.0)">
+    <g id="23-pyth-1-copy-__label-4" transform="translate(33.7,300.1) translate(-13.8,-0.0)">
       <g id="23-pyth-1-copy-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -95,6 +95,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="58.0" cy="461.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="38.7" cy="295.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="20-orthocenter-1-figure" width="618" height="567" viewBox="0 0 618 567">
+<svg xmlns="http://www.w3.org/2000/svg" id="20-orthocenter-1-figure" width="310" height="285" viewBox="0 0 310 285">
   <defs>
     <clipPath id="20-orthocenter-1-__clipPath-0">
-      <rect x="5.0" y="5.0" width="608.0" height="557.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="275.0"/>
     </clipPath>
     <clipPath id="20-orthocenter-1-__clipPath-1">
-      <rect x="5.0" y="5.0" width="608.0" height="557.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="275.0"/>
     </clipPath>
   </defs>
-  <path id="20-orthocenter-1-__path-0" d="M 226.0 166.0 L 182.0 341.0 L 442.0 341.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#20-orthocenter-1-__clipPath-1)"/>
+  <path id="20-orthocenter-1-__path-0" d="M 114.0 84.5 L 92.3 170.9 L 220.6 170.9 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#20-orthocenter-1-__clipPath-1)"/>
   <g id="20-orthocenter-1-__g-0">
-    <g id="20-orthocenter-1-__label-0" transform="translate(231.0,161.0) translate(0.0,-13.0)">
+    <g id="20-orthocenter-1-__label-0" transform="translate(119.0,79.5) translate(0.0,-13.0)">
       <g id="20-orthocenter-1-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="226.0" cy="166.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="114.0" cy="84.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="20-orthocenter-1-__g-1">
-    <g id="20-orthocenter-1-__label-1" transform="translate(177.0,346.0) translate(-13.7,-0.0)">
+    <g id="20-orthocenter-1-__label-1" transform="translate(87.3,175.9) translate(-13.7,-0.0)">
       <g id="20-orthocenter-1-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="182.0" cy="341.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="92.3" cy="170.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="20-orthocenter-1-__g-2">
-    <g id="20-orthocenter-1-__label-2" transform="translate(447.0,346.0) translate(0.0,-0.0)">
+    <g id="20-orthocenter-1-__label-2" transform="translate(225.6,175.9) translate(0.0,-0.0)">
       <g id="20-orthocenter-1-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -63,6 +63,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="442.0" cy="341.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="220.6" cy="170.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

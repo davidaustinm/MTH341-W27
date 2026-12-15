@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-area-obtuse-figure" width="533" height="375" viewBox="0 0 533 375">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-area-obtuse-figure" width="220" height="157" viewBox="0 0 220 157">
   <defs>
     <clipPath id="activity-17-area-obtuse-__clipPath-0">
-      <rect x="5.0" y="5.0" width="523.0" height="365.0"/>
+      <rect x="5.0" y="5.0" width="210.0" height="147.0"/>
     </clipPath>
     <clipPath id="activity-17-area-obtuse-__clipPath-1">
-      <rect x="5.0" y="5.0" width="523.0" height="365.0"/>
+      <rect x="5.0" y="5.0" width="210.0" height="147.0"/>
     </clipPath>
   </defs>
-  <path id="activity-17-area-obtuse-__path-0" d="M 462.0 310.0 L 161.0 310.0 L 58.0 51.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-area-obtuse-__clipPath-1)"/>
+  <path id="activity-17-area-obtuse-__path-0" d="M 188.5 127.8 L 67.6 127.8 L 26.3 23.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-area-obtuse-__clipPath-1)"/>
   <g id="activity-17-area-obtuse-__g-0">
-    <g id="activity-17-area-obtuse-__label-0" transform="translate(467.0,315.0) translate(0.0,-0.0)">
+    <g id="activity-17-area-obtuse-__label-0" transform="translate(193.5,132.8) translate(0.0,-0.0)">
       <g id="activity-17-area-obtuse-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="462.0" cy="310.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="188.5" cy="127.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-area-obtuse-__g-1">
-    <g id="activity-17-area-obtuse-__label-1" transform="translate(156.0,315.0) translate(-13.7,-0.0)">
+    <g id="activity-17-area-obtuse-__label-1" transform="translate(62.6,132.8) translate(-13.7,-0.0)">
       <g id="activity-17-area-obtuse-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="161.0" cy="310.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="67.6" cy="127.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-area-obtuse-__g-2">
-    <g id="activity-17-area-obtuse-__label-2" transform="translate(53.0,46.0) translate(-13.8,-13.2)">
+    <g id="activity-17-area-obtuse-__label-2" transform="translate(21.3,18.5) translate(-13.8,-13.2)">
       <g id="activity-17-area-obtuse-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -63,6 +63,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="58.0" cy="51.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="26.3" cy="23.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="04-EAT-start-copy-figure" width="625" height="304" viewBox="0 0 625 304">
+<svg xmlns="http://www.w3.org/2000/svg" id="04-EAT-start-copy-figure" width="310" height="153" viewBox="0 0 310 153">
   <defs>
     <clipPath id="04-EAT-start-copy-__clipPath-0">
-      <rect x="5.0" y="5.0" width="615.0" height="294.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="143.0"/>
     </clipPath>
     <clipPath id="04-EAT-start-copy-__clipPath-1">
-      <rect x="5.0" y="5.0" width="615.0" height="294.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="143.0"/>
     </clipPath>
   </defs>
-  <line id="04-EAT-start-copy-__line-0" x1="47.0" y1="258.0" x2="166.0" y2="58.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="04-EAT-start-copy-__line-1" x1="166.0" y1="58.0" x2="397.0" y2="258.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="04-EAT-start-copy-__line-2" x1="47.0" y1="258.0" x2="600.0" y2="258.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="04-EAT-start-copy-__line-0" x1="25.5" y1="128.1" x2="83.5" y2="30.8" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="04-EAT-start-copy-__line-1" x1="83.5" y1="30.8" x2="196.2" y2="128.1" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="04-EAT-start-copy-__line-2" x1="25.5" y1="128.1" x2="295.2" y2="128.1" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="04-EAT-start-copy-__g-0">
-    <g id="04-EAT-start-copy-__label-0" transform="translate(42.0,263.0) translate(-13.6,-0.0)">
+    <g id="04-EAT-start-copy-__label-0" transform="translate(20.5,133.1) translate(-13.6,-0.0)">
       <g id="04-EAT-start-copy-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="47.0" cy="258.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="25.5" cy="128.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="04-EAT-start-copy-__g-1">
-    <g id="04-EAT-start-copy-__label-1" transform="translate(166.0,50.0) translate(-6.9,-12.4)">
+    <g id="04-EAT-start-copy-__label-1" transform="translate(83.5,22.8) translate(-6.9,-12.4)">
       <g id="04-EAT-start-copy-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="166.0" cy="58.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="83.5" cy="30.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="04-EAT-start-copy-__g-2">
-    <g id="04-EAT-start-copy-__label-2" transform="translate(402.0,253.0) translate(0.0,-13.2)">
+    <g id="04-EAT-start-copy-__label-2" transform="translate(201.2,123.1) translate(0.0,-13.2)">
       <g id="04-EAT-start-copy-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="397.0" cy="258.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="196.2" cy="128.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="04-EAT-start-copy-__g-3">
-    <g id="04-EAT-start-copy-__label-3" transform="translate(532.9,253.0) translate(0.0,-12.4)">
+    <g id="04-EAT-start-copy-__label-3" transform="translate(265.1,123.1) translate(0.0,-12.4)">
       <g id="04-EAT-start-copy-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -84,6 +84,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="527.9" cy="258.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="260.1" cy="128.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

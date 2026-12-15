@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="12-incenter-figure" width="489" height="408" viewBox="0 0 489 408">
+<svg xmlns="http://www.w3.org/2000/svg" id="12-incenter-figure" width="280" height="234" viewBox="0 0 280 234">
   <defs>
     <clipPath id="12-incenter-__clipPath-0">
-      <rect x="5.0" y="5.0" width="479.0" height="398.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="224.0"/>
     </clipPath>
     <clipPath id="12-incenter-__clipPath-1">
-      <rect x="5.0" y="5.0" width="479.0" height="398.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="224.0"/>
     </clipPath>
   </defs>
-  <line id="12-incenter-__line-0" x1="108.0" y1="341.0" x2="390.9" y2="112.4" stroke="#777" stroke-width="1" fill="none"/>
-  <line id="12-incenter-__line-1" x1="408.0" y1="341.0" x2="34.9" y2="167.4" stroke="#777" stroke-width="1" fill="none"/>
-  <path id="12-incenter-__path-0" d="M 408.0 341.0 L 108.0 341.0 L 169.0 57.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#12-incenter-__clipPath-1)"/>
+  <line id="12-incenter-__line-0" x1="63.1" y1="194.1" x2="222.5" y2="65.5" stroke="#777" stroke-width="1" fill="none"/>
+  <line id="12-incenter-__line-1" x1="232.2" y1="194.1" x2="21.9" y2="96.4" stroke="#777" stroke-width="1" fill="none"/>
+  <path id="12-incenter-__path-0" d="M 232.2 194.1 L 63.1 194.1 L 97.4 34.3 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#12-incenter-__clipPath-1)"/>
   <g id="12-incenter-__g-0">
-    <g id="12-incenter-__label-0" transform="translate(413.0,346.0) translate(0.0,-0.0)">
+    <g id="12-incenter-__label-0" transform="translate(237.2,199.1) translate(0.0,-0.0)">
       <g id="12-incenter-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="408.0" cy="341.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="232.2" cy="194.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-incenter-__g-1">
-    <g id="12-incenter-__label-1" transform="translate(103.0,346.0) translate(-13.7,-0.0)">
+    <g id="12-incenter-__label-1" transform="translate(58.1,199.1) translate(-13.7,-0.0)">
       <g id="12-incenter-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="108.0" cy="341.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="63.1" cy="194.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-incenter-__g-2">
-    <g id="12-incenter-__label-2" transform="translate(164.0,52.0) translate(-13.8,-13.2)">
+    <g id="12-incenter-__label-2" transform="translate(92.4,29.3) translate(-13.8,-13.2)">
       <g id="12-incenter-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="169.0" cy="57.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="97.4" cy="34.3" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="12-incenter-__g-3">
-    <g id="12-incenter-__label-3" transform="translate(217.7,244.4) translate(-4.5,-12.4)">
+    <g id="12-incenter-__label-3" transform="translate(124.9,136.2) translate(-4.5,-12.4)">
       <g id="12-incenter-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.016px" width="8.992px" height="12.400px" role="img" focusable="false" viewBox="0 -684 497 685" x="0.0" y="0.0">
           <defs>
@@ -84,6 +84,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="217.6" cy="252.4" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="124.9" cy="144.2" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
 </svg>

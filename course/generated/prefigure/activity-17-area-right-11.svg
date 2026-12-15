@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-area-right-figure" width="428" height="383" viewBox="0 0 428 383">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-area-right-figure" width="220" height="197" viewBox="0 0 220 197">
   <defs>
     <clipPath id="activity-17-area-right-__clipPath-0">
-      <rect x="5.0" y="5.0" width="418.0" height="373.0"/>
+      <rect x="5.0" y="5.0" width="210.0" height="187.0"/>
     </clipPath>
     <clipPath id="activity-17-area-right-__clipPath-1">
-      <rect x="5.0" y="5.0" width="418.0" height="373.0"/>
+      <rect x="5.0" y="5.0" width="210.0" height="187.0"/>
     </clipPath>
   </defs>
-  <path id="activity-17-area-right-__path-0" d="M 366.0 323.0 L 66.0 323.0 L 66.0 61.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-area-right-__clipPath-1)"/>
+  <path id="activity-17-area-right-__path-0" d="M 186.4 164.4 L 35.6 164.4 L 35.6 33.1 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-area-right-__clipPath-1)"/>
   <g id="activity-17-area-right-__g-0">
-    <g id="activity-17-area-right-__label-0" transform="translate(371.0,328.0) translate(0.0,-0.0)">
+    <g id="activity-17-area-right-__label-0" transform="translate(191.4,169.4) translate(0.0,-0.0)">
       <g id="activity-17-area-right-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="366.0" cy="323.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="186.4" cy="164.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-area-right-__g-1">
-    <g id="activity-17-area-right-__label-1" transform="translate(61.0,328.0) translate(-13.7,-0.0)">
+    <g id="activity-17-area-right-__label-1" transform="translate(30.6,169.4) translate(-13.7,-0.0)">
       <g id="activity-17-area-right-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="66.0" cy="323.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="35.6" cy="164.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-area-right-__g-2">
-    <g id="activity-17-area-right-__label-2" transform="translate(61.0,56.0) translate(-13.8,-13.2)">
+    <g id="activity-17-area-right-__label-2" transform="translate(30.6,28.1) translate(-13.8,-13.2)">
       <g id="activity-17-area-right-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -63,6 +63,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="66.0" cy="61.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="35.6" cy="33.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

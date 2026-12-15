@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-21-circle-cyclic-figure" width="486" height="437" viewBox="0 0 486 437">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-21-circle-cyclic-figure" width="280" height="252" viewBox="0 0 280 252">
   <defs>
     <clipPath id="activity-21-circle-cyclic-__clipPath-0">
-      <rect x="5.0" y="5.0" width="476.0" height="427.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="242.0"/>
     </clipPath>
     <clipPath id="activity-21-circle-cyclic-__clipPath-1">
-      <rect x="5.0" y="5.0" width="476.0" height="427.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="242.0"/>
     </clipPath>
   </defs>
-  <path id="activity-21-circle-cyclic-__path-0" d="M 419.0 215.0 L 418.6 203.6 L 417.6 192.3 L 415.8 181.1 L 413.3 170.0 L 410.1 159.1 L 406.3 148.4 L 401.8 137.9 L 396.6 127.8 L 390.8 118.0 L 384.4 108.6 L 377.5 99.6 L 369.9 91.1 L 361.9 83.1 L 353.4 75.5 L 344.4 68.6 L 335.0 62.2 L 325.2 56.4 L 315.1 51.2 L 304.6 46.7 L 293.9 42.9 L 283.0 39.7 L 271.9 37.2 L 260.7 35.4 L 249.4 34.4 L 238.0 34.0 L 226.6 34.4 L 215.3 35.4 L 204.1 37.2 L 193.0 39.7 L 182.1 42.9 L 171.4 46.7 L 160.9 51.2 L 150.8 56.4 L 141.0 62.2 L 131.6 68.6 L 122.6 75.5 L 114.1 83.1 L 106.1 91.1 L 98.5 99.6 L 91.6 108.6 L 85.2 118.0 L 79.4 127.8 L 74.2 137.9 L 69.7 148.4 L 65.9 159.1 L 62.7 170.0 L 60.2 181.1 L 58.4 192.3 L 57.4 203.6 L 57.0 215.0 L 57.4 226.4 L 58.4 237.7 L 60.2 248.9 L 62.7 260.0 L 65.9 270.9 L 69.7 281.6 L 74.2 292.1 L 79.4 302.2 L 85.2 312.0 L 91.6 321.4 L 98.5 330.4 L 106.1 338.9 L 114.1 346.9 L 122.6 354.5 L 131.6 361.4 L 141.0 367.8 L 150.8 373.6 L 160.9 378.8 L 171.4 383.3 L 182.1 387.1 L 193.0 390.3 L 204.1 392.8 L 215.3 394.6 L 226.6 395.6 L 238.0 396.0 L 249.4 395.6 L 260.7 394.6 L 271.9 392.8 L 283.0 390.3 L 293.9 387.1 L 304.6 383.3 L 315.1 378.8 L 325.2 373.6 L 335.0 367.8 L 344.4 361.4 L 353.4 354.5 L 361.9 346.9 L 369.9 338.9 L 377.5 330.4 L 384.4 321.4 L 390.8 312.0 L 396.6 302.2 L 401.8 292.1 L 406.3 281.6 L 410.1 270.9 L 413.3 260.0 L 415.8 248.9 L 417.6 237.7 L 418.6 226.4 L 419.0 215.0 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <path id="activity-21-circle-cyclic-__path-1" d="M 87.1 314.9 L 403.9 287.5 L 411.3 162.7 L 154.7 54.3 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-21-circle-cyclic-__clipPath-1)"/>
+  <path id="activity-21-circle-cyclic-__path-0" d="M 239.8 124.0 L 239.6 117.6 L 239.0 111.2 L 238.0 104.8 L 236.6 98.5 L 234.8 92.3 L 232.6 86.3 L 230.1 80.3 L 227.1 74.6 L 223.8 69.1 L 220.2 63.7 L 216.3 58.6 L 212.0 53.8 L 207.4 49.2 L 202.6 45.0 L 197.5 41.0 L 192.2 37.4 L 186.6 34.1 L 180.9 31.2 L 175.0 28.6 L 168.9 26.5 L 162.7 24.7 L 156.4 23.3 L 150.0 22.2 L 143.6 21.6 L 137.2 21.4 L 130.7 21.6 L 124.3 22.2 L 117.9 23.3 L 111.6 24.7 L 105.4 26.5 L 99.4 28.6 L 93.4 31.2 L 87.7 34.1 L 82.2 37.4 L 76.8 41.0 L 71.7 45.0 L 66.9 49.2 L 62.3 53.8 L 58.1 58.6 L 54.1 63.7 L 50.5 69.1 L 47.2 74.6 L 44.3 80.3 L 41.7 86.3 L 39.5 92.3 L 37.7 98.5 L 36.3 104.8 L 35.3 111.2 L 34.7 117.6 L 34.5 124.0 L 34.7 130.5 L 35.3 136.9 L 36.3 143.2 L 37.7 149.5 L 39.5 155.7 L 41.7 161.8 L 44.3 167.7 L 47.2 173.4 L 50.5 179.0 L 54.1 184.3 L 58.1 189.4 L 62.3 194.2 L 66.9 198.8 L 71.7 203.1 L 76.8 207.0 L 82.2 210.6 L 87.7 213.9 L 93.4 216.8 L 99.4 219.4 L 105.4 221.6 L 111.6 223.4 L 117.9 224.8 L 124.3 225.8 L 130.7 226.4 L 137.2 226.6 L 143.6 226.4 L 150.0 225.8 L 156.4 224.8 L 162.7 223.4 L 168.9 221.6 L 175.0 219.4 L 180.9 216.8 L 186.6 213.9 L 192.2 210.6 L 197.5 207.0 L 202.6 203.1 L 207.4 198.8 L 212.0 194.2 L 216.3 189.4 L 220.2 184.3 L 223.8 179.0 L 227.1 173.4 L 230.1 167.7 L 232.6 161.8 L 234.8 155.7 L 236.6 149.5 L 238.0 143.2 L 239.0 136.9 L 239.6 130.5 L 239.8 124.0 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="activity-21-circle-cyclic-__path-1" d="M 51.6 180.6 L 231.2 165.1 L 235.5 94.4 L 89.9 32.9 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-21-circle-cyclic-__clipPath-1)"/>
   <g id="activity-21-circle-cyclic-__g-0">
-    <g id="activity-21-circle-cyclic-__label-0" transform="translate(243.0,210.0) translate(0.0,-13.2)">
+    <g id="activity-21-circle-cyclic-__label-0" transform="translate(142.2,119.0) translate(0.0,-13.2)">
       <g id="activity-21-circle-cyclic-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.808px" height="13.160px" role="img" focusable="false" viewBox="0 -705 763 727" x="0.0" y="0.0">
           <defs>
@@ -26,10 +26,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="238.0" cy="215.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="137.2" cy="124.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-21-circle-cyclic-__g-1">
-    <g id="activity-21-circle-cyclic-__label-1" transform="translate(82.1,319.9) translate(-13.6,-0.0)">
+    <g id="activity-21-circle-cyclic-__label-1" transform="translate(46.6,185.6) translate(-13.6,-0.0)">
       <g id="activity-21-circle-cyclic-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -45,10 +45,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="87.1" cy="314.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="51.6" cy="180.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-21-circle-cyclic-__g-2">
-    <g id="activity-21-circle-cyclic-__label-2" transform="translate(408.9,292.5) translate(0.0,-0.0)">
+    <g id="activity-21-circle-cyclic-__label-2" transform="translate(236.2,170.1) translate(0.0,-0.0)">
       <g id="activity-21-circle-cyclic-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -64,10 +64,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="403.9" cy="287.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="231.2" cy="165.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-21-circle-cyclic-__g-3">
-    <g id="activity-21-circle-cyclic-__label-3" transform="translate(416.3,157.7) translate(0.0,-13.2)">
+    <g id="activity-21-circle-cyclic-__label-3" transform="translate(240.4,89.4) translate(0.0,-13.2)">
       <g id="activity-21-circle-cyclic-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -83,10 +83,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="411.3" cy="162.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="235.5" cy="94.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-21-circle-cyclic-__g-4">
-    <g id="activity-21-circle-cyclic-__label-4" transform="translate(154.7,46.3) translate(-7.5,-12.4)">
+    <g id="activity-21-circle-cyclic-__label-4" transform="translate(89.9,24.9) translate(-7.5,-12.4)">
       <g id="activity-21-circle-cyclic-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -102,6 +102,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="154.7" cy="54.3" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="89.9" cy="32.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

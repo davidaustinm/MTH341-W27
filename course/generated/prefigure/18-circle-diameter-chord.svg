@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="18-circle-diameter-chord-figure" width="479" height="449" viewBox="0 0 479 449">
+<svg xmlns="http://www.w3.org/2000/svg" id="18-circle-diameter-chord-figure" width="280" height="263" viewBox="0 0 280 263">
   <defs>
     <clipPath id="18-circle-diameter-chord-__clipPath-0">
-      <rect x="5.0" y="5.0" width="469.0" height="439.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="253.0"/>
     </clipPath>
     <clipPath id="18-circle-diameter-chord-__clipPath-1">
-      <rect x="5.0" y="5.0" width="469.0" height="439.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="253.0"/>
     </clipPath>
   </defs>
-  <path id="18-circle-diameter-chord-__path-0" d="M 425.0 220.0 L 424.6 208.6 L 423.6 197.2 L 421.8 185.9 L 419.3 174.7 L 416.1 163.8 L 412.2 153.0 L 407.7 142.5 L 402.5 132.3 L 396.7 122.5 L 390.2 113.0 L 383.2 104.0 L 375.7 95.4 L 367.6 87.3 L 359.0 79.8 L 350.0 72.8 L 340.5 66.3 L 330.7 60.5 L 320.5 55.3 L 310.0 50.8 L 299.2 46.9 L 288.3 43.7 L 277.1 41.2 L 265.8 39.4 L 254.4 38.4 L 243.0 38.0 L 231.6 38.4 L 220.2 39.4 L 208.9 41.2 L 197.7 43.7 L 186.8 46.9 L 176.0 50.8 L 165.5 55.3 L 155.3 60.5 L 145.5 66.3 L 136.0 72.8 L 127.0 79.8 L 118.4 87.3 L 110.3 95.4 L 102.8 104.0 L 95.8 113.0 L 89.3 122.5 L 83.5 132.3 L 78.3 142.5 L 73.8 153.0 L 69.9 163.8 L 66.7 174.7 L 64.2 185.9 L 62.4 197.2 L 61.4 208.6 L 61.0 220.0 L 61.4 231.4 L 62.4 242.8 L 64.2 254.1 L 66.7 265.3 L 69.9 276.2 L 73.8 287.0 L 78.3 297.5 L 83.5 307.7 L 89.3 317.5 L 95.8 327.0 L 102.8 336.0 L 110.3 344.6 L 118.4 352.7 L 127.0 360.2 L 136.0 367.2 L 145.5 373.7 L 155.3 379.5 L 165.5 384.7 L 176.0 389.2 L 186.8 393.1 L 197.7 396.3 L 208.9 398.8 L 220.2 400.6 L 231.6 401.6 L 243.0 402.0 L 254.4 401.6 L 265.8 400.6 L 277.1 398.8 L 288.3 396.3 L 299.2 393.1 L 310.0 389.2 L 320.5 384.7 L 330.7 379.5 L 340.5 373.7 L 350.0 367.2 L 359.0 360.2 L 367.6 352.7 L 375.7 344.6 L 383.2 336.0 L 390.2 327.0 L 396.7 317.5 L 402.5 307.7 L 407.7 297.5 L 412.2 287.0 L 416.1 276.2 L 419.3 265.3 L 421.8 254.1 L 423.6 242.8 L 424.6 231.4 L 425.0 220.0 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="18-circle-diameter-chord-__line-0" x1="71.8" y1="281.9" x2="414.2" y2="158.1" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="18-circle-diameter-chord-__line-1" x1="146.0" y1="374.0" x2="146.0" y2="66.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="18-circle-diameter-chord-__path-0" d="M 246.8 128.9 L 246.6 122.3 L 246.0 115.8 L 244.9 109.3 L 243.5 102.8 L 241.7 96.5 L 239.4 90.3 L 236.8 84.2 L 233.8 78.4 L 230.5 72.7 L 226.8 67.3 L 222.7 62.0 L 218.4 57.1 L 213.7 52.4 L 208.8 48.1 L 203.6 44.1 L 198.2 40.3 L 192.5 37.0 L 186.6 34.0 L 180.6 31.4 L 174.4 29.2 L 168.1 27.3 L 161.6 25.9 L 155.1 24.8 L 148.6 24.2 L 142.0 24.0 L 135.4 24.2 L 128.9 24.8 L 122.4 25.9 L 116.0 27.3 L 109.6 29.2 L 103.4 31.4 L 97.4 34.0 L 91.5 37.0 L 85.9 40.3 L 80.4 44.1 L 75.2 48.1 L 70.3 52.4 L 65.6 57.1 L 61.3 62.0 L 57.2 67.3 L 53.5 72.7 L 50.2 78.4 L 47.2 84.2 L 44.6 90.3 L 42.4 96.5 L 40.5 102.8 L 39.1 109.3 L 38.1 115.8 L 37.4 122.3 L 37.2 128.9 L 37.4 135.5 L 38.1 142.1 L 39.1 148.6 L 40.5 155.0 L 42.4 161.3 L 44.6 167.5 L 47.2 173.6 L 50.2 179.4 L 53.5 185.1 L 57.2 190.6 L 61.3 195.8 L 65.6 200.7 L 70.3 205.4 L 75.2 209.7 L 80.4 213.8 L 85.9 217.5 L 91.5 220.8 L 97.4 223.8 L 103.4 226.4 L 109.6 228.7 L 116.0 230.5 L 122.4 231.9 L 128.9 233.0 L 135.4 233.6 L 142.0 233.8 L 148.6 233.6 L 155.1 233.0 L 161.6 231.9 L 168.1 230.5 L 174.4 228.7 L 180.6 226.4 L 186.6 223.8 L 192.5 220.8 L 198.2 217.5 L 203.6 213.8 L 208.8 209.7 L 213.7 205.4 L 218.4 200.7 L 222.7 195.8 L 226.8 190.6 L 230.5 185.1 L 233.8 179.4 L 236.8 173.6 L 239.4 167.5 L 241.7 161.3 L 243.5 155.0 L 244.9 148.6 L 246.0 142.1 L 246.6 135.5 L 246.8 128.9 Z" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="18-circle-diameter-chord-__line-0" x1="43.5" y1="164.6" x2="240.5" y2="93.2" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="18-circle-diameter-chord-__line-1" x1="86.2" y1="217.7" x2="86.2" y2="40.2" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="18-circle-diameter-chord-__g-0">
-    <g id="18-circle-diameter-chord-__label-0" transform="translate(66.8,276.9) translate(-13.6,-13.0)">
+    <g id="18-circle-diameter-chord-__label-0" transform="translate(38.5,159.6) translate(-13.6,-13.0)">
       <g id="18-circle-diameter-chord-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="71.8" cy="281.9" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
+    <circle cx="43.5" cy="164.6" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
   </g>
   <g id="18-circle-diameter-chord-__g-1">
-    <g id="18-circle-diameter-chord-__label-1" transform="translate(419.1,153.1) translate(0.0,-12.4)">
+    <g id="18-circle-diameter-chord-__label-1" transform="translate(245.5,88.2) translate(0.0,-12.4)">
       <g id="18-circle-diameter-chord-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="414.2" cy="158.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="240.5" cy="93.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="18-circle-diameter-chord-__g-2">
-    <g id="18-circle-diameter-chord-__label-2" transform="translate(141.0,379.0) translate(-13.8,-0.0)">
+    <g id="18-circle-diameter-chord-__label-2" transform="translate(81.2,222.7) translate(-13.8,-0.0)">
       <g id="18-circle-diameter-chord-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="146.0" cy="374.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="86.2" cy="217.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="18-circle-diameter-chord-__g-3">
-    <g id="18-circle-diameter-chord-__label-3" transform="translate(141.0,61.0) translate(-15.0,-12.4)">
+    <g id="18-circle-diameter-chord-__label-3" transform="translate(81.2,35.2) translate(-15.0,-12.4)">
       <g id="18-circle-diameter-chord-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -84,10 +84,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="146.0" cy="66.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="86.2" cy="40.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="18-circle-diameter-chord-__g-4">
-    <g id="18-circle-diameter-chord-__label-4" transform="translate(248.0,215.0) translate(0.0,-13.2)">
+    <g id="18-circle-diameter-chord-__label-4" transform="translate(147.0,123.9) translate(0.0,-13.2)">
       <g id="18-circle-diameter-chord-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.808px" height="13.160px" role="img" focusable="false" viewBox="0 -705 763 727" x="0.0" y="0.0">
           <defs>
@@ -103,6 +103,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="243.0" cy="220.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="142.0" cy="128.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

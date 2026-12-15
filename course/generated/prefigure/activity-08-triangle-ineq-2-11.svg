@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-triangle-ineq-2-figure" width="465" height="261" viewBox="0 0 465 261">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-triangle-ineq-2-figure" width="310" height="175" viewBox="0 0 310 175">
   <defs>
     <clipPath id="activity-08-triangle-ineq-2-__clipPath-0">
-      <rect x="5.0" y="5.0" width="455.0" height="251.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="165.0"/>
     </clipPath>
     <clipPath id="activity-08-triangle-ineq-2-__clipPath-1">
-      <rect x="5.0" y="5.0" width="455.0" height="251.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="165.0"/>
     </clipPath>
   </defs>
-  <path id="activity-08-triangle-ineq-2-__path-0" d="M 47.0 217.0 L 288.0 56.0 L 425.0 218.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-triangle-ineq-2-__clipPath-1)"/>
+  <path id="activity-08-triangle-ineq-2-__path-0" d="M 32.7 144.4 L 191.6 38.5 L 281.9 145.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-triangle-ineq-2-__clipPath-1)"/>
   <g id="activity-08-triangle-ineq-2-__g-0">
-    <g id="activity-08-triangle-ineq-2-__label-0" transform="translate(42.0,222.0) translate(-13.6,-0.0)">
+    <g id="activity-08-triangle-ineq-2-__label-0" transform="translate(27.7,149.4) translate(-13.6,-0.0)">
       <g id="activity-08-triangle-ineq-2-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="47.0" cy="217.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="32.7" cy="144.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-triangle-ineq-2-__g-1">
-    <g id="activity-08-triangle-ineq-2-__label-1" transform="translate(288.0,48.0) translate(-7.2,-16.3)">
+    <g id="activity-08-triangle-ineq-2-__label-1" transform="translate(191.6,30.5) translate(-7.2,-16.3)">
       <g id="activity-08-triangle-ineq-2-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="288.0" cy="56.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="191.6" cy="38.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-triangle-ineq-2-__g-2">
-    <g id="activity-08-triangle-ineq-2-__label-2" transform="translate(430.0,213.0) translate(0.0,-12.8)">
+    <g id="activity-08-triangle-ineq-2-__label-2" transform="translate(286.9,140.0) translate(0.0,-12.8)">
       <g id="activity-08-triangle-ineq-2-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.736px" height="12.760px" role="img" focusable="false" viewBox="0 -683 759 705" x="0.0" y="0.0">
           <defs>
@@ -63,6 +63,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="425.0" cy="218.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="281.9" cy="145.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

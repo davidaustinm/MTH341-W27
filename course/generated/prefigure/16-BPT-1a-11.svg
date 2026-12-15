@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="16-BPT-1a-figure" width="509" height="418" viewBox="0 0 509 418">
+<svg xmlns="http://www.w3.org/2000/svg" id="16-BPT-1a-figure" width="280" height="231" viewBox="0 0 280 231">
   <defs>
     <clipPath id="16-BPT-1a-__clipPath-0">
-      <rect x="5.0" y="5.0" width="499.0" height="408.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="221.0"/>
     </clipPath>
     <clipPath id="16-BPT-1a-__clipPath-1">
-      <rect x="5.0" y="5.0" width="499.0" height="408.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="221.0"/>
     </clipPath>
   </defs>
-  <line id="16-BPT-1a-__line-0" x1="28.1" y1="267.4" x2="467.2" y2="267.4" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <path id="16-BPT-1a-__path-0" d="M 74.0 352.0 L 190.0 50.0 L 437.0 352.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#16-BPT-1a-__clipPath-1)"/>
+  <line id="16-BPT-1a-__line-0" x1="17.5" y1="147.2" x2="255.1" y2="147.2" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <path id="16-BPT-1a-__path-0" d="M 42.3 193.0 L 105.1 29.4 L 238.7 193.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#16-BPT-1a-__clipPath-1)"/>
   <g id="16-BPT-1a-__g-0">
-    <g id="16-BPT-1a-__label-0" transform="translate(69.0,357.0) translate(-13.6,-0.0)">
+    <g id="16-BPT-1a-__label-0" transform="translate(37.3,198.0) translate(-13.6,-0.0)">
       <g id="16-BPT-1a-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -26,10 +26,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="74.0" cy="352.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="42.3" cy="193.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="16-BPT-1a-__g-1">
-    <g id="16-BPT-1a-__label-1" transform="translate(185.0,45.0) translate(-13.7,-12.4)">
+    <g id="16-BPT-1a-__label-1" transform="translate(100.1,24.4) translate(-13.7,-12.4)">
       <g id="16-BPT-1a-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -45,10 +45,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="190.0" cy="50.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="105.1" cy="29.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="16-BPT-1a-__g-2">
-    <g id="16-BPT-1a-__label-2" transform="translate(442.0,357.0) translate(0.0,-0.0)">
+    <g id="16-BPT-1a-__label-2" transform="translate(243.7,198.0) translate(0.0,-0.0)">
       <g id="16-BPT-1a-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -64,10 +64,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="437.0" cy="352.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="238.7" cy="193.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="16-BPT-1a-__g-3">
-    <g id="16-BPT-1a-__label-3" transform="translate(101.5,262.4) translate(-15.0,-12.4)">
+    <g id="16-BPT-1a-__label-3" transform="translate(54.9,142.2) translate(-15.0,-12.4)">
       <g id="16-BPT-1a-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -83,10 +83,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="106.5" cy="267.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="59.9" cy="147.2" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="16-BPT-1a-__g-4">
-    <g id="16-BPT-1a-__label-4" transform="translate(372.8,262.4) translate(0.0,-12.3)">
+    <g id="16-BPT-1a-__label-4" transform="translate(206.3,142.2) translate(0.0,-12.3)">
       <g id="16-BPT-1a-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -102,6 +102,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="367.8" cy="267.4" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
+    <circle cx="201.3" cy="147.2" r="4" stroke="black" stroke-width="2" fill="mediumpurple"/>
   </g>
 </svg>

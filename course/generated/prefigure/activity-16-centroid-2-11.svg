@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-16-centroid-2-figure" width="517" height="430" viewBox="0 0 517 430">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-16-centroid-2-figure" width="280" height="234" viewBox="0 0 280 234">
   <defs>
     <clipPath id="activity-16-centroid-2-__clipPath-0">
-      <rect x="5.0" y="5.0" width="507.0" height="420.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="224.0"/>
     </clipPath>
     <clipPath id="activity-16-centroid-2-__clipPath-1">
-      <rect x="5.0" y="5.0" width="507.0" height="420.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="224.0"/>
     </clipPath>
   </defs>
-  <path id="activity-16-centroid-2-__path-0" d="M 71.0 280.0 L 215.0 52.0 L 447.0 379.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-16-centroid-2-__clipPath-1)"/>
-  <line id="activity-16-centroid-2-__line-0" x1="447.0" y1="379.0" x2="143.0" y2="166.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
-  <line id="activity-16-centroid-2-__line-1" x1="215.0" y1="52.0" x2="259.0" y2="329.5" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <path id="activity-16-centroid-2-__path-0" d="M 40.1 151.7 L 116.8 30.1 L 240.4 204.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-16-centroid-2-__clipPath-1)"/>
+  <line id="activity-16-centroid-2-__line-0" x1="240.4" y1="204.5" x2="78.5" y2="90.9" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <line id="activity-16-centroid-2-__line-1" x1="116.8" y1="30.1" x2="140.3" y2="178.1" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
   <g id="activity-16-centroid-2-__g-0">
-    <g id="activity-16-centroid-2-__label-0" transform="translate(63.0,280.0) translate(-13.6,-6.5)">
+    <g id="activity-16-centroid-2-__label-0" transform="translate(32.1,151.7) translate(-13.6,-6.5)">
       <g id="activity-16-centroid-2-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="71.0" cy="280.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="40.1" cy="151.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-16-centroid-2-__g-1">
-    <g id="activity-16-centroid-2-__label-1" transform="translate(215.0,44.0) translate(-6.9,-12.4)">
+    <g id="activity-16-centroid-2-__label-1" transform="translate(116.8,22.1) translate(-6.9,-12.4)">
       <g id="activity-16-centroid-2-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="215.0" cy="52.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="116.8" cy="30.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-16-centroid-2-__g-2">
-    <g id="activity-16-centroid-2-__label-2" transform="translate(452.0,384.0) translate(0.0,-0.0)">
+    <g id="activity-16-centroid-2-__label-2" transform="translate(245.4,209.5) translate(0.0,-0.0)">
       <g id="activity-16-centroid-2-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="447.0" cy="379.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="240.4" cy="204.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-16-centroid-2-__g-3">
-    <g id="activity-16-centroid-2-__label-3" transform="translate(259.0,337.5) translate(-6.9,-0.0)">
+    <g id="activity-16-centroid-2-__label-3" transform="translate(140.3,186.1) translate(-6.9,-0.0)">
       <g id="activity-16-centroid-2-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -84,10 +84,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="259.0" cy="329.5" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="140.3" cy="178.1" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-16-centroid-2-__g-4">
-    <g id="activity-16-centroid-2-__label-4" transform="translate(138.0,161.0) translate(-13.6,-12.3)">
+    <g id="activity-16-centroid-2-__label-4" transform="translate(73.5,85.9) translate(-13.6,-12.3)">
       <g id="activity-16-centroid-2-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -103,10 +103,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="143.0" cy="166.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="78.5" cy="90.9" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-16-centroid-2-__g-5">
-    <g id="activity-16-centroid-2-__label-5" transform="translate(239.3,242.0) translate(-13.7,-0.0)">
+    <g id="activity-16-centroid-2-__label-5" transform="translate(127.5,133.7) translate(-13.7,-0.0)">
       <g id="activity-16-centroid-2-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.736px" height="12.760px" role="img" focusable="false" viewBox="0 -683 759 705" x="0.0" y="0.0">
           <defs>
@@ -122,6 +122,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="244.3" cy="237.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="132.5" cy="128.7" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
 </svg>

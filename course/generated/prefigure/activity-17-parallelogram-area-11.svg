@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-parallelogram-area-figure" width="568" height="227" viewBox="0 0 568 227">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-17-parallelogram-area-figure" width="310" height="127" viewBox="0 0 310 127">
   <defs>
     <clipPath id="activity-17-parallelogram-area-__clipPath-0">
-      <rect x="5.0" y="5.0" width="558.0" height="217.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="117.0"/>
     </clipPath>
     <clipPath id="activity-17-parallelogram-area-__clipPath-1">
-      <rect x="5.0" y="5.0" width="558.0" height="217.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="117.0"/>
     </clipPath>
   </defs>
-  <line id="activity-17-parallelogram-area-__line-0" x1="19.1" y1="55.0" x2="550.1" y2="55.0" stroke="dimgray" stroke-width="2" fill="none"/>
-  <path id="activity-17-parallelogram-area-__path-0" d="M 94.0 182.0 L 327.0 182.0 L 428.0 55.0 L 195.0 55.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-parallelogram-area-__clipPath-1)"/>
-  <line id="activity-17-parallelogram-area-__line-1" x1="94.0" y1="182.0" x2="94.0" y2="55.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
-  <line id="activity-17-parallelogram-area-__line-2" x1="327.0" y1="182.0" x2="327.0" y2="55.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <line id="activity-17-parallelogram-area-__line-0" x1="12.6" y1="32.0" x2="298.1" y2="32.0" stroke="dimgray" stroke-width="2" fill="none"/>
+  <path id="activity-17-parallelogram-area-__path-0" d="M 52.8 100.4 L 178.1 100.4 L 232.4 32.0 L 107.2 32.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-17-parallelogram-area-__clipPath-1)"/>
+  <line id="activity-17-parallelogram-area-__line-1" x1="52.8" y1="100.4" x2="52.8" y2="32.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <line id="activity-17-parallelogram-area-__line-2" x1="178.1" y1="100.4" x2="178.1" y2="32.0" stroke="darkslategray" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
   <g id="activity-17-parallelogram-area-__g-0">
-    <g id="activity-17-parallelogram-area-__label-0" transform="translate(89.0,187.0) translate(-13.6,-0.0)">
+    <g id="activity-17-parallelogram-area-__label-0" transform="translate(47.8,105.4) translate(-13.6,-0.0)">
       <g id="activity-17-parallelogram-area-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -28,10 +28,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="94.0" cy="182.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="52.8" cy="100.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-parallelogram-area-__g-1">
-    <g id="activity-17-parallelogram-area-__label-1" transform="translate(332.0,187.0) translate(0.0,-0.0)">
+    <g id="activity-17-parallelogram-area-__label-1" transform="translate(183.1,105.4) translate(0.0,-0.0)">
       <g id="activity-17-parallelogram-area-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -47,10 +47,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="327.0" cy="182.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="178.1" cy="100.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-parallelogram-area-__g-2">
-    <g id="activity-17-parallelogram-area-__label-2" transform="translate(433.0,50.0) translate(0.0,-13.2)">
+    <g id="activity-17-parallelogram-area-__label-2" transform="translate(237.4,27.0) translate(0.0,-13.2)">
       <g id="activity-17-parallelogram-area-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -66,10 +66,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="428.0" cy="55.0" r="4" stroke="black" stroke-width="2" fill="red"/>
+    <circle cx="232.4" cy="32.0" r="4" stroke="black" stroke-width="2" fill="red"/>
   </g>
   <g id="activity-17-parallelogram-area-__g-3">
-    <g id="activity-17-parallelogram-area-__label-3" transform="translate(200.0,50.0) translate(0.0,-12.4)">
+    <g id="activity-17-parallelogram-area-__label-3" transform="translate(112.2,27.0) translate(0.0,-12.4)">
       <g id="activity-17-parallelogram-area-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -85,10 +85,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="195.0" cy="55.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="107.2" cy="32.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-17-parallelogram-area-__g-4">
-    <g id="activity-17-parallelogram-area-__label-4" transform="translate(99.0,50.0) translate(0.0,-12.3)">
+    <g id="activity-17-parallelogram-area-__label-4" transform="translate(57.8,27.0) translate(0.0,-12.3)">
       <g id="activity-17-parallelogram-area-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -104,10 +104,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="94.0" cy="55.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="52.8" cy="32.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
   <g id="activity-17-parallelogram-area-__g-5">
-    <g id="activity-17-parallelogram-area-__label-5" transform="translate(332.0,50.0) translate(0.0,-12.3)">
+    <g id="activity-17-parallelogram-area-__label-5" transform="translate(183.1,27.0) translate(0.0,-12.3)">
       <g id="activity-17-parallelogram-area-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -123,6 +123,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="327.0" cy="55.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
+    <circle cx="178.1" cy="32.0" r="4" stroke="black" stroke-width="2" fill="#777"/>
   </g>
 </svg>

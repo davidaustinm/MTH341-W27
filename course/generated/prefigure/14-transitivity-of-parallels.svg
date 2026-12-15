@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="14-transitivity-of-parallels-figure" width="593" height="402" viewBox="0 0 593 402">
+<svg xmlns="http://www.w3.org/2000/svg" id="14-transitivity-of-parallels-figure" width="310" height="212" viewBox="0 0 310 212">
   <defs>
     <clipPath id="14-transitivity-of-parallels-__clipPath-0">
-      <rect x="5.0" y="5.0" width="583.0" height="392.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="202.0"/>
     </clipPath>
     <clipPath id="14-transitivity-of-parallels-__clipPath-1">
-      <rect x="5.0" y="5.0" width="583.0" height="392.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="202.0"/>
     </clipPath>
     <marker id="14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto-start-reverse" refX="6.5" refY="4.0">
       <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="darkslategray" stroke="none"/>
@@ -14,11 +14,11 @@
     </marker>
   </defs>
   <g id="14-transitivity-of-parallels-__group-0">
-    <line id="14-transitivity-of-parallels-__line-0-y_0" x1="40.4" y1="43.0" x2="549.6" y2="43.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
-    <line id="14-transitivity-of-parallels-__line-1-y_1" x1="40.4" y1="192.0" x2="549.6" y2="192.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
-    <line id="14-transitivity-of-parallels-__line-2-y_2" x1="40.4" y1="343.0" x2="549.6" y2="343.0" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+    <line id="14-transitivity-of-parallels-__line-0-y_0" x1="24.4" y1="24.6" x2="284.1" y2="24.6" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+    <line id="14-transitivity-of-parallels-__line-1-y_1" x1="24.4" y1="101.4" x2="284.1" y2="101.4" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
+    <line id="14-transitivity-of-parallels-__line-2-y_2" x1="24.4" y1="179.2" x2="284.1" y2="179.2" stroke="darkslategray" stroke-width="2" fill="none" marker-end="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)" marker-start="url(#14-transitivity-of-parallels-arrow-head-end-2_None_24_60-darkslategray)"/>
   </g>
-  <g id="14-transitivity-of-parallels-__label-0" transform="translate(223.0,61.0) translate(-2.7,-6.4)">
+  <g id="14-transitivity-of-parallels-__label-0" transform="translate(117.2,33.9) translate(-2.7,-6.4)">
     <g id="14-transitivity-of-parallels-__g-0">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="5.392px" height="12.760px" role="img" focusable="false" viewBox="0 -694 298 705" x="0.0" y="0.0">
         <defs>
@@ -34,7 +34,7 @@
       </svg>
     </g>
   </g>
-  <g id="14-transitivity-of-parallels-__label-1" transform="translate(223.0,210.0) translate(-7.9,-4.1)">
+  <g id="14-transitivity-of-parallels-__label-1" transform="translate(117.2,110.6) translate(-7.9,-4.1)">
     <g id="14-transitivity-of-parallels-__g-1">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="15.888px" height="8.200px" role="img" focusable="false" viewBox="0 -442 878 453" x="0.0" y="0.0">
         <defs>
@@ -50,7 +50,7 @@
       </svg>
     </g>
   </g>
-  <g id="14-transitivity-of-parallels-__label-2" transform="translate(223.0,361.0) translate(-5.4,-4.1)">
+  <g id="14-transitivity-of-parallels-__label-2" transform="translate(117.2,188.4) translate(-5.4,-4.1)">
     <g id="14-transitivity-of-parallels-__g-2">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.856px" height="8.200px" role="img" focusable="false" viewBox="0 -442 600 453" x="0.0" y="0.0">
         <defs>

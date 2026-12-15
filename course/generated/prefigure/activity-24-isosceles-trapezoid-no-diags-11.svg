@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-24-isosceles-trapezoid-no-diags-figure" width="416" height="257" viewBox="0 0 416 257">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-24-isosceles-trapezoid-no-diags-figure" width="370" height="229" viewBox="0 0 370 229">
   <defs>
     <clipPath id="activity-24-isosceles-trapezoid-no-diags-__clipPath-0">
-      <rect x="5.0" y="5.0" width="406.0" height="247.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="219.0"/>
     </clipPath>
     <clipPath id="activity-24-isosceles-trapezoid-no-diags-__clipPath-1">
-      <rect x="5.0" y="5.0" width="406.0" height="247.0"/>
+      <rect x="5.0" y="5.0" width="360.0" height="219.0"/>
     </clipPath>
   </defs>
-  <path id="activity-24-isosceles-trapezoid-no-diags-__path-0" d="M 51.0 199.0 L 351.0 199.0 L 302.0 50.0 L 100.0 50.0 Z" stroke="darkslategray" stroke-width="3" fill="none" clip-path="url(#activity-24-isosceles-trapezoid-no-diags-__clipPath-1)"/>
+  <path id="activity-24-isosceles-trapezoid-no-diags-__path-0" d="M 45.8 177.0 L 311.8 177.0 L 268.3 44.9 L 89.2 44.9 Z" stroke="darkslategray" stroke-width="3" fill="none" clip-path="url(#activity-24-isosceles-trapezoid-no-diags-__clipPath-1)"/>
   <g id="activity-24-isosceles-trapezoid-no-diags-__g-0">
-    <g id="activity-24-isosceles-trapezoid-no-diags-__label-0" transform="translate(45.0,205.0) translate(-13.6,-0.0)">
+    <g id="activity-24-isosceles-trapezoid-no-diags-__label-0" transform="translate(39.8,183.0) translate(-13.6,-0.0)">
       <g id="activity-24-isosceles-trapezoid-no-diags-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="51.0" cy="199.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="45.8" cy="177.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-24-isosceles-trapezoid-no-diags-__g-1">
-    <g id="activity-24-isosceles-trapezoid-no-diags-__label-1" transform="translate(357.0,205.0) translate(0.0,-0.0)">
+    <g id="activity-24-isosceles-trapezoid-no-diags-__label-1" transform="translate(317.8,183.0) translate(0.0,-0.0)">
       <g id="activity-24-isosceles-trapezoid-no-diags-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="351.0" cy="199.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="311.8" cy="177.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-24-isosceles-trapezoid-no-diags-__g-2">
-    <g id="activity-24-isosceles-trapezoid-no-diags-__label-2" transform="translate(308.0,44.0) translate(0.0,-13.2)">
+    <g id="activity-24-isosceles-trapezoid-no-diags-__label-2" transform="translate(274.3,38.9) translate(0.0,-13.2)">
       <g id="activity-24-isosceles-trapezoid-no-diags-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -63,10 +63,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="302.0" cy="50.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="268.3" cy="44.9" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-24-isosceles-trapezoid-no-diags-__g-3">
-    <g id="activity-24-isosceles-trapezoid-no-diags-__label-3" transform="translate(94.0,44.0) translate(-15.0,-12.4)">
+    <g id="activity-24-isosceles-trapezoid-no-diags-__label-3" transform="translate(83.2,38.9) translate(-15.0,-12.4)">
       <g id="activity-24-isosceles-trapezoid-no-diags-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -82,6 +82,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="100.0" cy="50.0" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="89.2" cy="44.9" r="5" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

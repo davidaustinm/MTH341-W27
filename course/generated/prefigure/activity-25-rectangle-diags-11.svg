@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-25-rectangle-diags-figure" width="453" height="297" viewBox="0 0 453 297">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-25-rectangle-diags-figure" width="310" height="204" viewBox="0 0 310 204">
   <defs>
     <clipPath id="activity-25-rectangle-diags-__clipPath-0">
-      <rect x="5.0" y="5.0" width="443.0" height="287.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="194.0"/>
     </clipPath>
     <clipPath id="activity-25-rectangle-diags-__clipPath-1">
-      <rect x="5.0" y="5.0" width="443.0" height="287.0"/>
+      <rect x="5.0" y="5.0" width="300.0" height="194.0"/>
     </clipPath>
   </defs>
-  <line id="activity-25-rectangle-diags-__line-0" x1="75.0" y1="246.0" x2="379.3" y2="45.9" stroke="darkslategray" stroke-width="1" fill="none"/>
-  <line id="activity-25-rectangle-diags-__line-1" x1="401.0" y1="200.0" x2="53.3" y2="91.9" stroke="darkslategray" stroke-width="1" fill="none"/>
-  <path id="activity-25-rectangle-diags-__path-0" d="M 75.0 246.0 L 401.0 200.0 L 379.3 45.9 L 53.3 91.9 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-25-rectangle-diags-__clipPath-1)"/>
+  <line id="activity-25-rectangle-diags-__line-0" x1="52.4" y1="167.9" x2="258.4" y2="32.7" stroke="darkslategray" stroke-width="1" fill="none"/>
+  <line id="activity-25-rectangle-diags-__line-1" x1="273.2" y1="136.8" x2="37.7" y2="63.8" stroke="darkslategray" stroke-width="1" fill="none"/>
+  <path id="activity-25-rectangle-diags-__path-0" d="M 52.4 167.9 L 273.2 136.8 L 258.4 32.7 L 37.7 63.8 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-25-rectangle-diags-__clipPath-1)"/>
   <g id="activity-25-rectangle-diags-__g-0">
-    <g id="activity-25-rectangle-diags-__label-0" transform="translate(70.0,251.0) translate(-13.6,-0.0)">
+    <g id="activity-25-rectangle-diags-__label-0" transform="translate(47.4,172.9) translate(-13.6,-0.0)">
       <g id="activity-25-rectangle-diags-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -27,10 +27,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="75.0" cy="246.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="52.4" cy="167.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-25-rectangle-diags-__g-1">
-    <g id="activity-25-rectangle-diags-__label-1" transform="translate(406.0,205.0) translate(0.0,-0.0)">
+    <g id="activity-25-rectangle-diags-__label-1" transform="translate(278.2,141.8) translate(0.0,-0.0)">
       <g id="activity-25-rectangle-diags-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -46,10 +46,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="401.0" cy="200.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="273.2" cy="136.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-25-rectangle-diags-__g-2">
-    <g id="activity-25-rectangle-diags-__label-2" transform="translate(384.3,40.9) translate(0.0,-13.2)">
+    <g id="activity-25-rectangle-diags-__label-2" transform="translate(263.4,27.7) translate(0.0,-13.2)">
       <g id="activity-25-rectangle-diags-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -65,10 +65,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="379.3" cy="45.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="258.4" cy="32.7" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-25-rectangle-diags-__g-3">
-    <g id="activity-25-rectangle-diags-__label-3" transform="translate(48.3,86.9) translate(-15.0,-12.4)">
+    <g id="activity-25-rectangle-diags-__label-3" transform="translate(32.7,58.8) translate(-15.0,-12.4)">
       <g id="activity-25-rectangle-diags-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -84,10 +84,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="53.3" cy="91.9" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="37.7" cy="63.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-25-rectangle-diags-__g-4">
-    <g id="activity-25-rectangle-diags-__label-4" transform="translate(227.1,154.0) translate(-6.9,-0.0)">
+    <g id="activity-25-rectangle-diags-__label-4" transform="translate(155.4,108.3) translate(-6.9,-0.0)">
       <g id="activity-25-rectangle-diags-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -103,6 +103,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="227.1" cy="146.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="155.4" cy="100.3" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

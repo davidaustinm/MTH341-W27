@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="18-incenter-circumcenter-copy-figure" width="539" height="416" viewBox="0 0 539 416">
+<svg xmlns="http://www.w3.org/2000/svg" id="18-incenter-circumcenter-copy-figure" width="280" height="217" viewBox="0 0 280 217">
   <defs>
     <clipPath id="18-incenter-circumcenter-copy-__clipPath-0">
-      <rect x="5.0" y="5.0" width="529.0" height="406.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="207.0"/>
     </clipPath>
     <clipPath id="18-incenter-circumcenter-copy-__clipPath-1">
-      <rect x="5.0" y="5.0" width="529.0" height="406.0"/>
+      <rect x="5.0" y="5.0" width="270.0" height="207.0"/>
     </clipPath>
   </defs>
-  <path id="18-incenter-circumcenter-copy-__path-0" d="M 481.0 344.0 L 59.0 344.0 L 120.0 61.0 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#18-incenter-circumcenter-copy-__clipPath-1)"/>
+  <path id="18-incenter-circumcenter-copy-__path-0" d="M 247.9 177.8 L 32.6 177.8 L 63.7 33.6 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#18-incenter-circumcenter-copy-__clipPath-1)"/>
   <g id="18-incenter-circumcenter-copy-__g-0">
-    <g id="18-incenter-circumcenter-copy-__label-0" transform="translate(486.0,349.0) translate(0.0,-0.0)">
+    <g id="18-incenter-circumcenter-copy-__label-0" transform="translate(252.9,182.8) translate(0.0,-0.0)">
       <g id="18-incenter-circumcenter-copy-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -25,10 +25,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="481.0" cy="344.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="247.9" cy="177.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="18-incenter-circumcenter-copy-__g-1">
-    <g id="18-incenter-circumcenter-copy-__label-1" transform="translate(54.0,349.0) translate(-13.7,-0.0)">
+    <g id="18-incenter-circumcenter-copy-__label-1" transform="translate(27.6,182.8) translate(-13.7,-0.0)">
       <g id="18-incenter-circumcenter-copy-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -44,10 +44,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="59.0" cy="344.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="32.6" cy="177.8" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="18-incenter-circumcenter-copy-__g-2">
-    <g id="18-incenter-circumcenter-copy-__label-2" transform="translate(115.0,56.0) translate(-13.8,-13.2)">
+    <g id="18-incenter-circumcenter-copy-__label-2" transform="translate(58.7,28.6) translate(-13.8,-13.2)">
       <g id="18-incenter-circumcenter-copy-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -63,6 +63,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="120.0" cy="61.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="63.7" cy="33.6" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>

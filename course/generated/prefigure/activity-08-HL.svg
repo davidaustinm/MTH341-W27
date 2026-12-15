@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-HL-figure" width="589" height="234" viewBox="0 0 589 234">
+<svg xmlns="http://www.w3.org/2000/svg" id="activity-08-HL-figure" width="460" height="184" viewBox="0 0 460 184">
   <defs>
     <clipPath id="activity-08-HL-__clipPath-0">
-      <rect x="5.0" y="5.0" width="579.0" height="224.0"/>
+      <rect x="5.0" y="5.0" width="450.0" height="174.0"/>
     </clipPath>
     <clipPath id="activity-08-HL-__clipPath-1">
-      <rect x="5.0" y="5.0" width="579.0" height="224.0"/>
+      <rect x="5.0" y="5.0" width="450.0" height="174.0"/>
     </clipPath>
   </defs>
-  <path id="activity-08-HL-__path-0" d="M 62.5 54.0 L 62.5 184.5 L 236.5 184.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-HL-__clipPath-1)"/>
-  <path id="activity-08-HL-__path-1" d="M 367.0 54.0 L 367.0 184.5 L 541.0 184.5 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-HL-__clipPath-1)"/>
-  <path id="activity-08-HL-__path-2" stroke="black" stroke-width="2" fill="none" d="M 72.5 184.5 L 72.5 174.5 L 62.5 174.5"/>
-  <path id="activity-08-HL-__path-3" stroke="black" stroke-width="2" fill="none" d="M 377.0 184.5 L 377.0 174.5 L 367.0 174.5"/>
+  <path id="activity-08-HL-__path-0" d="M 49.7 43.1 L 49.7 144.4 L 184.9 144.4 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-HL-__clipPath-1)"/>
+  <path id="activity-08-HL-__path-1" d="M 286.3 43.1 L 286.3 144.4 L 421.6 144.4 Z" stroke="darkslategray" stroke-width="2" fill="none" clip-path="url(#activity-08-HL-__clipPath-1)"/>
+  <path id="activity-08-HL-__path-2" stroke="black" stroke-width="2" fill="none" d="M 59.7 144.4 L 59.7 134.4 L 49.7 134.4"/>
+  <path id="activity-08-HL-__path-3" stroke="black" stroke-width="2" fill="none" d="M 296.3 144.4 L 296.3 134.4 L 286.3 134.4"/>
   <g id="activity-08-HL-__group-0">
-    <line id="activity-08-HL-__line-0-d_0" x1="145.0" y1="120.3" x2="149.2" y2="114.7" stroke="darkslategray" stroke-width="2" fill="none"/>
-    <line id="activity-08-HL-__line-1-d_0" x1="449.5" y1="120.3" x2="453.7" y2="114.7" stroke="darkslategray" stroke-width="2" fill="none"/>
-    <line id="activity-08-HL-__line-2-d_1" x1="149.8" y1="123.9" x2="154.0" y2="118.3" stroke="darkslategray" stroke-width="2" fill="none"/>
-    <line id="activity-08-HL-__line-3-d_1" x1="454.3" y1="123.9" x2="458.5" y2="118.3" stroke="darkslategray" stroke-width="2" fill="none"/>
+    <line id="activity-08-HL-__line-0-d_0" x1="113.8" y1="94.5" x2="117.1" y2="90.2" stroke="darkslategray" stroke-width="2" fill="none"/>
+    <line id="activity-08-HL-__line-1-d_0" x1="350.5" y1="94.5" x2="353.7" y2="90.2" stroke="darkslategray" stroke-width="2" fill="none"/>
+    <line id="activity-08-HL-__line-2-d_1" x1="117.5" y1="97.3" x2="120.8" y2="93.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+    <line id="activity-08-HL-__line-3-d_1" x1="354.2" y1="97.3" x2="357.5" y2="93.0" stroke="darkslategray" stroke-width="2" fill="none"/>
   </g>
-  <line id="activity-08-HL-__line-4" x1="149.5" y1="188.0" x2="149.5" y2="181.0" stroke="darkslategray" stroke-width="2" fill="none"/>
-  <line id="activity-08-HL-__line-5" x1="454.0" y1="188.0" x2="454.0" y2="181.0" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-08-HL-__line-4" x1="117.3" y1="147.2" x2="117.3" y2="141.7" stroke="darkslategray" stroke-width="2" fill="none"/>
+  <line id="activity-08-HL-__line-5" x1="354.0" y1="147.2" x2="354.0" y2="141.7" stroke="darkslategray" stroke-width="2" fill="none"/>
   <g id="activity-08-HL-__g-0">
-    <g id="activity-08-HL-__label-0" transform="translate(62.5,46.0) translate(-6.8,-13.0)">
+    <g id="activity-08-HL-__label-0" transform="translate(49.7,35.1) translate(-6.8,-13.0)">
       <g id="activity-08-HL-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
           <defs>
@@ -36,10 +36,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="62.5" cy="54.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="49.7" cy="43.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-HL-__g-1">
-    <g id="activity-08-HL-__label-1" transform="translate(57.5,189.5) translate(-13.7,-0.0)">
+    <g id="activity-08-HL-__label-1" transform="translate(44.7,149.4) translate(-13.7,-0.0)">
       <g id="activity-08-HL-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.736px" height="12.360px" role="img" focusable="false" viewBox="0 -683 759 683" x="0.0" y="0.0">
           <defs>
@@ -55,10 +55,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="62.5" cy="184.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="49.7" cy="144.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-HL-__g-2">
-    <g id="activity-08-HL-__label-2" transform="translate(241.5,189.5) translate(0.0,-0.0)">
+    <g id="activity-08-HL-__label-2" transform="translate(189.9,149.4) translate(0.0,-0.0)">
       <g id="activity-08-HL-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="13.752px" height="13.160px" role="img" focusable="false" viewBox="0 -705 760 727" x="0.0" y="0.0">
           <defs>
@@ -74,10 +74,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="236.5" cy="184.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="184.9" cy="144.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-HL-__g-3">
-    <g id="activity-08-HL-__label-3" transform="translate(367.0,46.0) translate(-7.5,-12.4)">
+    <g id="activity-08-HL-__label-3" transform="translate(286.3,35.1) translate(-7.5,-12.4)">
       <g id="activity-08-HL-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="14.984px" height="12.360px" role="img" focusable="false" viewBox="0 -683 828 683" x="0.0" y="0.0">
           <defs>
@@ -93,10 +93,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="367.0" cy="54.0" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="286.3" cy="43.1" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-HL-__g-4">
-    <g id="activity-08-HL-__label-4" transform="translate(362.0,189.5) translate(-13.9,-0.0)">
+    <g id="activity-08-HL-__label-4" transform="translate(281.3,149.4) translate(-13.9,-0.0)">
       <g id="activity-08-HL-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.864px" height="12.304px" role="img" focusable="false" viewBox="0 -680 766 680" x="0.0" y="0.0">
           <defs>
@@ -112,10 +112,10 @@
         </svg>
       </g>
     </g>
-    <circle cx="367.0" cy="184.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="286.3" cy="144.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
   <g id="activity-08-HL-__g-5">
-    <g id="activity-08-HL-__label-5" transform="translate(546.0,189.5) translate(0.0,-0.0)">
+    <g id="activity-08-HL-__label-5" transform="translate(426.6,149.4) translate(0.0,-0.0)">
       <g id="activity-08-HL-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.592px" height="12.304px" role="img" focusable="false" viewBox="0 -680 751 680" x="0.0" y="0.0">
           <defs>
@@ -131,6 +131,6 @@
         </svg>
       </g>
     </g>
-    <circle cx="541.0" cy="184.5" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
+    <circle cx="421.6" cy="144.4" r="4" stroke="black" stroke-width="2" fill="royalblue"/>
   </g>
 </svg>
