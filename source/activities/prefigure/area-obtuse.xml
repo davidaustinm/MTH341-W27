@@ -1,0 +1,14 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(523,365)" margins="5">
+  <coordinates bbox="(0,0,5.23,3.65)">
+    <definition>A=(4.57,0.60)</definition>
+    <definition>B=(1.56,0.60)</definition>
+    <definition>C=(0.53,3.19)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="se"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="nw"><m>C</m></point>
+  </coordinates>
+</diagram>

@@ -1,0 +1,21 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(450,240)" margins="5">
+  <coordinates bbox="(0,0,4.50,2.40)">
+    <definition>A=(0.31,0.42)</definition>
+    <definition>B=(4.15,0.42)</definition>
+    <definition>C=(2.50,2.07)</definition>
+    <definition>D=(0.86,2.07)</definition>
+    <!-- the diagonals meet at E -->
+    <definition>E=line_line((A,C),(B,D))</definition>
+
+    <line endpoints="(A,C)" stroke="darkslategray" thickness="1"/>
+    <line endpoints="(B,D)" stroke="darkslategray" thickness="1"/>
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="north"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+    <point p="E" fill="gray" alignment="south"><m>E</m></point>
+  </coordinates>
+</diagram>

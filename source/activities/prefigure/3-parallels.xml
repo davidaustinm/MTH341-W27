@@ -1,0 +1,36 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(560,498)" margins="5">
+  <coordinates bbox="(0,0,5.60,4.98)">
+    <!-- parallel lines l, m, n, equally spaced -->
+    <definition>yl=4.00</definition>
+    <definition>ym=2.50</definition>
+    <definition>yn=1.00</definition>
+    <!-- transversal AC; B is the midpoint, so AB = BC -->
+    <definition>A=(0.82,yl)</definition>
+    <definition>C=(1.44,yn)</definition>
+    <definition>B=(A+C)/2</definition>
+    <!-- tick mark across PQ, shifted d along PQ from the midpoint -->
+    <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+    <definition>tk(P,Q,d)=perp_bisector(P+d*u(P,Q),Q+d*u(P,Q))</definition>
+    <definition>tx=(0.465,0.535)</definition>
+
+    <repeat parameter="y in (yl,ym,yn)">
+      <line endpoints="((0.12,y),(5.35,y))" arrows="2"
+            stroke="darkslategray"/>
+    </repeat>
+    <line endpoints="(A,C)" extent="(-0.3,1.26)" stroke="dimgray"/>
+    <line endpoints="(A,C)" stroke="black"/>
+    <repeat parameter="d in (-0.04,0.04)">
+      <line endpoints="tk(A,B,d)" extent="tx" stroke="black"/>
+      <line endpoints="tk(B,C,d)" extent="tx" stroke="black"/>
+    </repeat>
+
+    <label anchor="(1.99,3.82)"><m>l</m></label>
+    <label anchor="(1.99,2.32)"><m>m</m></label>
+    <label anchor="(1.99,0.82)"><m>n</m></label>
+
+    <point p="A" fill="royalblue" alignment="ne"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="ne"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+  </coordinates>
+</diagram>

@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(704,250)" margins="5">
+  <coordinates bbox="(0,0,7.04,2.50)">
+    <definition>A=(0.87,0.53)</definition>
+    <definition>B=(0.33,2.07)</definition>
+    <definition>C=(2.80,0.53)</definition>
+    <!-- triangle DEF is a translated copy of triangle ABC -->
+    <definition>v=(3.79,0)</definition>
+    <definition>D=A+v</definition>
+    <definition>E=B+v</definition>
+    <definition>F=C+v</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <polygon points="(D,E,F)" closed="yes" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="ne"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="sw"><m>D</m></point>
+    <point p="E" fill="royalblue" alignment="ne"><m>E</m></point>
+    <point p="F" fill="royalblue" alignment="ne"><m>F</m></point>
+  </coordinates>
+</diagram>

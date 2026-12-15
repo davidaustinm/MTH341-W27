@@ -1,0 +1,48 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(485,432)" margins="5">
+  <coordinates bbox="(0,0,4.85,4.32)">
+    <!-- chords AC and BD of a circle meet at E; X and Y lie on the
+         intercepted arcs CXB and DYA -->
+    <definition>O=(2.46,2.20)</definition>
+    <definition>r=1.82</definition>
+    <!-- point on the circle with center O and radius r at angle t (degrees) -->
+    <definition>on(t)=O+r*(cos(t*pi/180),sin(t*pi/180))</definition>
+    <!-- point s units from P along the bisector of angle QPR -->
+    <definition>
+      mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+    </definition>
+    <definition>A=on(-146.3)</definition>
+    <definition>B=on(-24.0)</definition>
+    <definition>C=on(16.6)</definition>
+    <definition>D=on(126.2)</definition>
+    <definition>X=on(-4.4)</definition>
+    <definition>Y=on(167.0)</definition>
+    <definition>E=line_line((A,C),(B,D))</definition>
+
+    <arc points="(D,E,A)" radius="0.38" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(B,E,C)" radius="0.38" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(D,E,A)" radius="0.38" stroke="dimgray"/>
+    <arc points="(B,E,C)" radius="0.38" stroke="dimgray"/>
+
+    <circle center="O" radius="r" stroke="darkslategray"/>
+    <line endpoints="(A,C)" stroke="darkslategray"/>
+    <line endpoints="(D,B)" stroke="darkslategray"/>
+    <line endpoints="(D,C)" stroke="darkslategray" dash="5 4"/>
+
+    <label anchor="mid(E,D,A,0.22)"><m>1</m></label>
+    <label anchor="mid(E,B,C,0.22)"><m>2</m></label>
+    <label anchor="mid(D,B,C,0.45)"><m>3</m></label>
+    <label anchor="mid(C,A,D,0.4)"><m>4</m></label>
+    <label anchor="mid(E,D,C,0.25)"><m>5</m></label>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="nw"><m>D</m></point>
+    <point p="X" fill="royalblue" alignment="east"><m>X</m></point>
+    <point p="Y" fill="royalblue" alignment="west"><m>Y</m></point>
+    <point p="E" fill="gray" alignment="south"><m>E</m></point>
+  </coordinates>
+</diagram>

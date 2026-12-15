@@ -1,0 +1,25 @@
+<prefigure xmlns="https://prefigure.org"
+           label="10-rect-copy4">
+  <diagram dimensions="(418,323)" margins="5">
+    <coordinates bbox="(0,0,4.18,3.23)">
+      <!-- diagonals AC and BD are congruent and bisect each other at O -->
+      <definition>O=(2.13,1.68)</definition>
+      <definition>A=(0.57,2.02)</definition>
+      <definition>Bdir=(1.09,0.48)</definition>
+      <definition>B=O+distance(O,A)*(Bdir-O)/distance(O,Bdir)</definition>
+      <definition>C=2*O-A</definition>
+      <definition>D=2*O-B</definition>
+
+      <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"
+               dash="5 4"/>
+      <line endpoints="(A,C)" stroke="darkslategray"/>
+      <line endpoints="(B,D)" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="south"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+      <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+      <point p="O" fill="royalblue" alignment="se"><m>O</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

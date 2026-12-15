@@ -1,0 +1,16 @@
+<prefigure xmlns="https://prefigure.org"
+           label="20-orthocenter-1">
+  <diagram dimensions="(608,557)" margins="5">
+    <coordinates bbox="(0,0,6.08,5.57)">
+      <definition>A=(2.21,3.96)</definition>
+      <definition>B=(1.77,2.21)</definition>
+      <definition>C=(4.37,2.21)</definition>
+
+      <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="ne"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

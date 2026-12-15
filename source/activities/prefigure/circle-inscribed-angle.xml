@@ -1,0 +1,20 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(457,426)" margins="5">
+  <coordinates bbox="(0,0,9.14,8.52)">
+    <definition>O=(4.59,4.26)</definition>
+    <definition>r=3.64</definition>
+    <!-- A, B, C on the circle; angle ABC is inscribed -->
+    <definition>A=O+r*(cos(2.018),sin(2.018))</definition>
+    <definition>B=O+r*(cos(3.488),sin(3.488))</definition>
+    <definition>C=O+r*(cos(-0.132),sin(-0.132))</definition>
+
+    <circle center="O" radius="r" stroke="darkslategray"/>
+    <line endpoints="(B,A)" stroke="darkslategray"/>
+    <line endpoints="(B,C)" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="nw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="nw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+    <point p="O" fill="royalblue" alignment="ne"><m>O</m></point>
+  </coordinates>
+</diagram>

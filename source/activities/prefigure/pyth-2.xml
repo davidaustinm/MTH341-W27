@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(475,280)" margins="5">
+  <coordinates bbox="(0,0,4.75,2.80)">
+    <!-- right triangle with hypotenuse AB; X is the foot of the
+         altitude from C -->
+    <definition>A=(0.46,0.57)</definition>
+    <definition>B=(4.24,0.57)</definition>
+    <definition>C=(1.64,2.33)</definition>
+    <definition>X=foot(C,A,B)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(C,X)" stroke="darkslategray" dash="5 4"/>
+
+    <label anchor="(A+C)/2" alignment="nw"><m>b</m></label>
+    <label anchor="(B+C)/2" alignment="ne"><m>a</m></label>
+    <label anchor="(A+B)/2+(0.3,0)" alignment="south"><m>c</m></label>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="north"><m>C</m></point>
+    <point p="X" fill="gray" alignment="nw"><m>X</m></point>
+  </coordinates>
+</diagram>

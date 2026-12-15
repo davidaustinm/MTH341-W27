@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-02">
+  <title>Axiomatic Systems and Finite Geometries</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations
+          </p>
+        </li>
+        <li>
+          <p>
+            A different finite geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            Discussing two key course policies/expectations
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 1/20
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1.5in">
+    (Notes on presentations)
+  </p>
+
+  <p>
+    An axiomatic system consists of four components:
+    <ol>
+      <li>
+        <p>
+          An <em>undefined term</em> is a word that we intentionally
+          don't define, but that we interpret through a model that we
+          develop.
+        </p>
+      </li>
+      <li>
+        <p>
+          A <em>defined term</em> is a word that we describe using
+          familiar language, other defined terms, and/or undefined
+          terms.
+        </p>
+      </li>
+      <li>
+        <p>
+          An <em>axiom</em> is a statement we accept as true and
+          without proof. Such a statement can involve defined and/or
+          undefined terms.
+        </p>
+      </li>
+      <li>
+        <p>
+          A <em>theorem</em> is a statement that can be logically
+          deduced from the axioms and/or other theorems that have been
+          deduced (proven).
+        </p>
+      </li>
+    </ol>
+  </p>
+  <p>
+    The axioms of Fe-Fo Geometry:
+  </p>
+  <blockquote>
+    <p>
+      Axiom Fe-Fo 1. <em>There are exactly four Fes.</em>
+    </p>
+    <p>
+      Axiom Fe-Fo 2. <em>Given any two distinct Fes, there exists
+      exactly one Fo on which both Fes lie.</em>
+    </p>
+    <p>
+      Axiom Fe-Fo 3. <em>Every Fo has exactly two Fes on it.</em>
+    </p>
+  </blockquote>
+  <p>
+    <term>Reminder.</term> We've decided to represent each Fe as a
+    paper clip and each Fo as a piece of string in our model, and we
+    interpret the undefined term <q>on</q> as when a paper clip is
+    attached to a string.
+  </p>
+  <p>
+    <term>Theorem FeFo1.</term> In Fe-Fo geometry, any Fe lies on
+    exactly <fillin/> Fos.
+  </p>
+
+  <p workspace="0.5in">
+    <em>Summary of some key points about working in small groups with
+    others</em>:
+  </p>
+
+  <p>
+    Now consider a different axiom system for a geometry that we'll
+    call <q>Fo-Fe Geometry</q>, in which we will continue to represent
+    each Fe as a paper clip and each Fo as a piece of string in our
+    model, and we interpret the undefined term <q>on</q> as when a
+    paper clip is attached to a string.
+  </p>
+  <p>
+    The axioms of Fo-Fe Geometry:
+  </p>
+  <blockquote>
+    <p>
+      Axiom Fo-Fe 1. <em>There are exactly four Fos.</em>
+    </p>
+    <p>
+      Axiom Fo-Fe 2. <em>Given any two distinct Fos, there exists
+      exactly one Fe on which both Fos lie.</em>
+    </p>
+    <p>
+      Axiom Fo-Fe 3. <em>Every Fe is on exactly two Fos.</em>
+    </p>
+  </blockquote>
+  <p>
+    <term>Definition.</term> In Fo-Fe Geometry, two Fos are
+    <em>parallel</em> if there is no Fe that lies on both Fos.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Use paper clips and strings to build a model of Fo-Fe
+        Geometry. Then, engage with the following prompts:
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Compare your model to at least two models built by peers.
+          How are your models similar? How are they different?
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          How many Fes are in this geometry? How many Fes lie on a
+          given Fo? State your observations as theorems, and strive to
+          prove at least one of the two results.
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Are there any parallel Fos in this geometry? Why or why not?
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What other results can you conjecture?
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p workspace="1in">
+    On cell phones and notifications and a related course policy:
+  </p>
+  <p>
+    <term>Proposed course policy for MTH 331</term>: <em>Mobile phones
+    will not be seen visibly in class between 2:20 pm and 3:50 pm.
+    They should be in your backpack and on silent where you cannot see
+    or feel notifications. In the rare instances where we are using an
+    electronic device to do in-class work, if you are an iPad user (or
+    have another computational device on which you can receive
+    notifications), all notifications will be turned off, and none of
+    us will have a messaging app, email, social media site, or any
+    other internet resource not relevant to the course open on our
+    device(s).</em>
+  </p>
+  <p workspace="1.5in">
+    On AI/LLMs and a related course policy:
+  </p>
+  <p>
+    For Tuesday, 1/20: see provided handout, also posted
+    electronically on Blackboard. Questions about what is expected?
+  </p>
+</handout>

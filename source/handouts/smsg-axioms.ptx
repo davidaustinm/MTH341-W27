@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="handout-smsg-axioms">
+  <title>The SMSG Axioms (Quick Reference Guide)</title>
+
+  <p>
+    The axioms below, from the School Mathematics Study Group (SMSG),
+    are the ones that we will use regularly in our introductory
+    excursions in Neutral Geometry. These are essentially a rigorized
+    version of Euclid's Postulates 1-4. (Note: because the SMSG
+    postulates include postulates for three-dimensional geometry, we
+    omit some of them; our principal interest is in plane geometry.)
+  </p>
+  <p>
+    <term>Undefined Terms:</term> <em>point</em>, <em>line</em>,
+    <em>on</em>.
+  </p>
+  <p>
+    <term>Definitions and Notation:</term>
+    <ul>
+      <li>
+        <p>
+          A point <m>C</m> is said to lie <em>between</em> points
+          <m>A</m> and <m>B</m> (denoted <m>A</m>-<m>C</m>-<m>B</m>)
+          if <m>A,B,C</m> are distinct and <m>d(A,B) = d(A,C) +
+          d(C,B)</m>. We often denote the distance between <m>A</m>
+          and <m>B</m> simply as <m>AB</m> (rather than
+          <m>d(A,B)</m>).
+        </p>
+      </li>
+      <li>
+        <p>
+          A <em>line segment</em> <m>\overline{AB}</m> is the subset
+          of the unique line passing through <m>A</m> and <m>B</m>
+          that consists of the two endpoints (<m>A</m> and <m>B</m>)
+          and all the points of the line that lie between the two
+          endpoints.
+        </p>
+      </li>
+      <li>
+        <p>
+          The line through two unique points <m>A</m>, <m>B</m> is
+          denoted <m>\overleftrightarrow{AB}</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          For two distinct points <m>A</m>, <m>B</m>, the <em>ray</em>
+          <m>\overrightarrow{AB}</m> consists of the points <m>A</m>,
+          <m>B</m>, and all points <m>C</m> on
+          <m>\overleftrightarrow{AB}</m> such that
+          <m>A</m>-<m>C</m>-<m>B</m> or <m>A</m>-<m>B</m>-<m>C</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          If <m>A</m>, <m>B</m>, and <m>C</m> are distinct
+          non-collinear points, then the <em>angle</em>
+          <m>\angle BAC</m> consists of the points on rays
+          <m>\overrightarrow{AB}</m>, <m>\overrightarrow{AC}</m> and
+          all of the points <m>D</m> that lie between a point on
+          <m>\overrightarrow{AB}</m> and a point on
+          <m>\overrightarrow{AC}</m>. The rays
+          <m>\overrightarrow{AB}</m>, <m>\overrightarrow{AC}</m> are
+          called the <em>sides</em> of the angle, and the point
+          <m>A</m> is called the <em>vertex</em> of <m>\angle BAC</m>.
+        </p>
+      </li>
+    </ul>
+  </p>
+  <p>
+    <dl>
+      <li>
+        <title>Axiom 1.</title>
+        <p>
+          Given two distinct points, there is exactly one line
+          containing both of them.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 2.</title>
+        <p>
+          (The Distance Postulate) Given two distinct points, there
+          corresponds a unique positive real number which we call the
+          <em>distance</em>.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 3.</title>
+        <p>
+          (The Ruler Postulate) The points of a line can be put into
+          one-to-one correspondence with the real numbers such that
+          the distance between any two points on the line is the
+          absolute value of the difference of the corresponding real
+          numbers.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 5.</title>
+        <p>
+          In the plane, there are at least three non-collinear points.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 9.</title>
+        <p>
+          (The Plane Separation Postulate) Given a line <m>l</m>, the
+          points in the plane which do not lie on the line form two
+          sets (called <em>half-planes</em>) each of which is convex.
+          Moreover, if a point <m>P</m> is in one set and <m>Q</m> in
+          the other, then the line segment <m>\overline{PQ}</m>
+          intersects <m>l</m>.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 11.</title>
+        <p>
+          (The Angle Measurement Postulate) To every angle
+          <m>\angle ABC</m>, there corresponds a unique real number
+          between 0 and 180.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 12.</title>
+        <p>
+          (The Angle Construction Postulate) Let
+          <m>\overrightarrow{AB}</m> be a ray on the edge of a half
+          plane <m>H</m>. For every number <m>r</m> between 0 and 180,
+          there is exactly one ray <m>\overrightarrow{AP}</m> with
+          <m>P</m> in <m>H</m> such that <m>m\angle PAB = r</m>.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 13.</title>
+        <p>
+          (The Angle Addition Postulate) If <m>D</m> is a point in the
+          interior of <m>\angle ABC</m>, then
+          <m>m\angle ABD + m\angle DBC = m \angle ABC</m>.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 14.</title>
+        <p>
+          (The Supplement Postulate) If two angles form a linear pair,
+          then the sum of their angle measures is <m>180^{\circ}</m>.
+          Such angles are said to be <em>supplementary</em>.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 15.</title>
+        <p>
+          (SAS) If two sides and the included angle of a triangle are
+          congruent to the corresponding parts of a second triangle,
+          then the triangles are congruent.
+        </p>
+      </li>
+    </dl>
+  </p>
+  <p>
+    <term>Note:</term> At this point, we are not assuming an axiom
+    that corresponds to Euclid's Fifth Postulate.
+  </p>
+</handout>

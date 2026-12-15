@@ -1,0 +1,22 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(469,439)" margins="5">
+  <coordinates bbox="(0,0,4.69,4.39)">
+    <definition>O=(2.38,2.24)</definition>
+    <definition>r=1.82</definition>
+    <!-- diameter AB through the center O -->
+    <definition>B=O+r*(cos(0.347),sin(0.347))</definition>
+    <definition>A=2*O-B</definition>
+    <!-- chord CD on the vertical line x = 1.41 -->
+    <definition>CD=line_circle(((1.41,0),(1.41,1)),(O,r))</definition>
+
+    <circle center="O" radius="r" stroke="darkslategray"/>
+    <line endpoints="(A,B)" stroke="darkslategray"/>
+    <line endpoints="CD" stroke="darkslategray"/>
+
+    <point p="A" fill="mediumpurple" alignment="nw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="ne"><m>B</m></point>
+    <point p="CD[0]" fill="royalblue" alignment="sw"><m>C</m></point>
+    <point p="CD[1]" fill="royalblue" alignment="nw"><m>D</m></point>
+    <point p="O" fill="royalblue" alignment="ne"><m>O</m></point>
+  </coordinates>
+</diagram>

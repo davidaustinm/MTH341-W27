@@ -1,0 +1,28 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(460,395)" margins="5">
+  <coordinates bbox="(0,0,4.60,3.95)">
+    <!-- I is the incenter; E is the foot of the perpendicular from I
+         to BC, so IE is the inradius r -->
+    <definition>A=(3.83,0.56)</definition>
+    <definition>B=(1.33,0.59)</definition>
+    <definition>C=(1.95,3.42)</definition>
+    <definition>I=incenter(A,B,C)</definition>
+    <definition>E=foot(I,B,C)</definition>
+
+    <line endpoints="(B,I)" extent="(0,2.85)" stroke="silver" thickness="1"/>
+    <line endpoints="(A,I)" extent="(0,2.4)" stroke="silver" thickness="1"/>
+    <circle center="I" radius="inradius(A,B,C)" stroke="darkslategray"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(C,I)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(E,I)" stroke="darkslategray"/>
+    <angle-marker points="(B,E,I)" radius="12"/>
+
+    <label anchor="(E+I)/2" alignment="north"><m>r</m></label>
+
+    <point p="A" fill="royalblue" alignment="se"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="north"><m>C</m></point>
+    <point p="E" fill="gray" alignment="west"><m>E</m></point>
+    <point p="I" fill="gray" alignment="south"><m>I</m></point>
+  </coordinates>
+</diagram>

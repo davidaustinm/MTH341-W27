@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-15">
+  <title>Daily Prep for Thursday, 3.19</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about area</title>
+    <p>
+      To date in the course, we have really only measured two
+      quantities of a geometric figure: the length of a line segment,
+      and the measure of an angle. Several of the Axioms 1-10 (in
+      particular, Axioms 3, 4, 6, 7, and 8) establish our ability to
+      associate real numbers with particular geometric objects. We are
+      now at a point in the course where we are ready to start
+      thinking about the <em>area</em> of a geometric figure. This
+      leads us to introduce four new axioms:
+    </p>
+    <p>
+      <term>Axiom 12</term> (Polygonal Area). To every polygon, there
+      corresponds a unique positive real number called its
+      <em>area</em>.
+    </p>
+    <p>
+      <term>Axiom 13</term> (Area of Congruent Triangles). If two
+      triangles are congruent, then they enclose the same area.
+    </p>
+    <p>
+      <term>Axiom 14</term> (Area Addition Axiom). If a region
+      <m>R</m> in the plane can be expressed as the union of two other
+      regions <m>R_1</m> and <m>R_2</m> (that is, <m>R = R_1 \cup
+      R_2</m>), and <m>R_1</m> and <m>R_2</m> intersect at most in a
+      finite number of points and segments, then the area of <m>R</m>
+      is equal to the sum of the areas of <m>R_1</m> and <m>R_2</m>.
+    </p>
+    <p>
+      <term>Axiom 15</term> (Rectangular Area). The area of a
+      rectangle is equal to the product of the lengths of two
+      consecutive sides (which we often call the <q>base</q> and
+      <q>height</q> of the rectangle).
+    </p>
+  </paragraphs>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        Draw a picture of a polygon with at least 5 sides. Subdivide
+        the region into triangles by drawing appropriate diagonals.
+        Then, explain how we can use the Area Addition Axiom to find
+        the area enclosed by the polygon, provided that we can find
+        the area of a triangle. (<term>Note:</term> we have not yet
+        established how we can find the area of a triangle.)
+      </p>
+    </statement>
+    <solution component="15">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        Recall that two quadrilaterals are congruent provided that
+        under some correspondence, all corresponding sides are
+        congruent and all corresponding angles are congruent. Explain
+        why the following statement is true: <q>if two quadrilaterals
+        are congruent, then they enclose the same area.</q>
+      </p>
+    </statement>
+    <solution component="15">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Next, we are going to think about how to find the area of a
+    parallelogram.
+  </p>
+  <p>
+    Consider parallelogram <m>ABCD</m> as shown in the figure below
+    (with <m>\overleftrightarrow{AB} \parallel
+    \overleftrightarrow{DC}</m> and <m>\overleftrightarrow{AD}
+    \parallel \overleftrightarrow{BC}</m>), and extend side
+    <m>\overline{DC}</m> so that perpendiculars constructed from
+    points <m>A</m> to <m>\overleftrightarrow{DC}</m> and <m>B</m> to
+    <m>\overleftrightarrow{DC}</m> intersect that line at points
+    <m>E</m> and <m>F</m> respectively, as shown.
+  </p>
+  <image width="60%">
+    <xi:include href="prefigure/15-parallelogram-area.xml"/>
+  </image>
+  <p>
+    Call the region enclosed by <m>\triangle ADE</m>
+    <q><m>R_1</m></q>; the region enclosed by <m>\square ABFD</m>
+    <q><m>R_2</m></q>; and the region enclosed by <m>\triangle BCF</m>
+    <q><m>R_3</m></q>.
+  </p>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        What are some things you can prove are true about various
+        aspects of this figure? Why? (There are many possible
+        conclusions to make. State yours clearly, and provide
+        justification for your claims.)
+      </p>
+    </statement>
+    <solution component="15">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

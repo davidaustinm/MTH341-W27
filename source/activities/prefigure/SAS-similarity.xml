@@ -1,0 +1,42 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(704,318)" margins="5">
+  <coordinates bbox="(0,0,7.04,3.18)">
+    <!-- angle A = angle D (angles 1 and 4) and AB/DE = AC/DF;
+         DEF is ABC scaled by k -->
+    <definition>A=(1.31,2.18)</definition>
+    <definition>B=(0.56,0.67)</definition>
+    <definition>C=(2.83,0.67)</definition>
+    <definition>k=1.32</definition>
+    <definition>E=(3.56,0.67)</definition>
+    <definition>D=E+k*(A-B)</definition>
+    <definition>F=E+k*(C-B)</definition>
+    <!-- point s units from P along the bisector of angle QPR -->
+    <definition>
+      mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+    </definition>
+
+    <arc points="(B,A,C)" radius="0.35" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(E,D,F)" radius="0.35" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(B,A,C)" radius="0.35" stroke="dimgray"/>
+    <arc points="(E,D,F)" radius="0.35" stroke="dimgray"/>
+
+    <line endpoints="(B,C)" stroke="darkslategray"/>
+    <line endpoints="(A,B)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(A,C)" stroke="darkslategray" dash="8 3 2 3"/>
+    <line endpoints="(E,F)" stroke="darkslategray"/>
+    <line endpoints="(D,E)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(D,F)" stroke="darkslategray" dash="8 3 2 3"/>
+
+    <label anchor="mid(A,B,C,0.22)"><m>1</m></label>
+    <label anchor="mid(D,E,F,0.22)"><m>4</m></label>
+
+    <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+    <point p="E" fill="royalblue" alignment="sw"><m>E</m></point>
+    <point p="F" fill="royalblue" alignment="se"><m>F</m></point>
+  </coordinates>
+</diagram>

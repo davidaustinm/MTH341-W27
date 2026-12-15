@@ -1,0 +1,25 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(558,217)" margins="5">
+  <coordinates bbox="(0,0,5.58,2.17)">
+    <definition>A=(0.89,0.40)</definition>
+    <definition>B=(3.22,0.40)</definition>
+    <definition>D=(1.90,1.67)</definition>
+    <!-- ABCD is a parallelogram -->
+    <definition>C=B+D-A</definition>
+    <!-- feet of the perpendiculars from A and B to line DC -->
+    <definition>E=foot(A,D,C)</definition>
+    <definition>F=foot(B,D,C)</definition>
+
+    <line endpoints="(D,C)" extent="(-0.755,1.524)" stroke="dimgray"/>
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(A,E)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(B,F)" stroke="darkslategray" dash="5 4"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="red" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="ne"><m>D</m></point>
+    <point p="E" fill="gray" alignment="ne"><m>E</m></point>
+    <point p="F" fill="gray" alignment="ne"><m>F</m></point>
+  </coordinates>
+</diagram>

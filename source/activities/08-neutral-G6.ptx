@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-08">
+  <title>More Neutral Geometry (Day 6)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry: working towards
+            SSS
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 2/12
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Some recent theorems related to isosceles triangles:
+  </p>
+  <p>
+    <term>Theorem N10</term> (Converse of the Isosceles Triangle
+    Theorem: CITT). If two <alert>angles</alert> of a triangle are
+    congruent, then the <alert>sides</alert> opposite those angles are
+    congruent.
+  </p>
+  <p>
+    <term>Theorem N12</term> (Inverse of the Isosceles Triangle
+    Theorem: IITT). If two sides of a triangle are not congruent, then
+    the angles opposite those sides are not congruent, and the larger
+    angle is opposite the larger side.
+  </p>
+  <p>
+    <term>Theorem N13</term> (Inverse of the Converse of the Isosceles
+    Triangle Theorem: ICITT). If two angles of a triangle are not
+    congruent, then the sides opposite them are not congruent, and the
+    larger side is opposite the larger angle.
+  </p>
+
+  <p>
+    We are going to build on our work in today's DP and prove the
+    following result:
+  </p>
+  <p>
+    <term>Theorem N16</term> (The Triangle Inequality). In any
+    triangle, the sum of the lengths of two sides of the triangle is
+    greater than the length of the third side.
+  </p>
+  <p>
+    <em>Proof</em>. Let <m>\triangle PQR</m> be given.
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-08-triangle-ineq-2">
+      <xi:include href="prefigure/triangle-ineq-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        What does the Triangle Inequality express in everyday
+        language?
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <term>Theorem N17</term> (The Hinge Theorem). If two sides of one
+    triangle are congruent to two sides of a second triangle and the
+    included angle of the first triangle is larger in measure than the
+    included angle in the second triangle, then the length of the
+    third side of the first triangle is larger than the length of the
+    third side in the second triangle.
+  </p>
+  <p>
+    <em>Proof</em>.
+  </p>
+  <image width="80%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-08-hinge-pair">
+      <xi:include href="prefigure/hinge-pair.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        What does the Hinge Theorem express in everyday language?
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work with peers at the board to prove Theorem N18 (SSS).
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N18</term> (The Side-Side-Side Triangle
+          Congruence Criterion: SSS). If all three sides of one
+          triangle are congruent to the corresponding sides of a
+          second triangle, then the triangles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Work with peers at the board to prove Theorem N19 (HL).
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N19</term> (Hypotenuse-Leg). If one leg and
+          the hypotenuse of one right triangle are congruent to the
+          corresponding leg and hypotenuse of another right triangle,
+          then the triangles are congruent.
+        </p>
+      </blockquote>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Clearly state the assumptions needed for a direct proof so
+          that the assumptions align with the following diagram:
+        </p>
+        <image width="75%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-08-HL">
+            <xi:include href="prefigure/HL.xml"/>
+          </prefigure>
+        </image>
+      </statement>
+      <solution component="08">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <introduction>
+        <p>
+          Use the following prompts to develop a proof of HL.
+        </p>
+      </introduction>
+      <task workspace="1in">
+        <statement>
+          <p>
+            Why does it suffice for us to prove that <m>\angle ACB
+            \cong \angle DFE</m>?
+          </p>
+        </statement>
+        <solution component="08">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Extend <m>\overline{DE}</m> to a point <m>X</m> such that
+            <m>D-E-X</m> so that <m>EX = AB</m>. Update your figure
+            accordingly, and also construct <m>\overline{XF}</m>.
+          </p>
+        </statement>
+        <solution component="08">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What can you prove about <m>\triangle EXF</m>? There is a
+            lot you can say here; the order in which you make
+            conclusions is very important.
+          </p>
+        </statement>
+        <solution component="08">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What special kind of triangle is <m>\triangle DFX</m>? How
+            does this help? Again, the order in which you make
+            conclusions is very important.
+          </p>
+        </statement>
+        <solution component="08">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <p>
+    For Thursday, 2/12
+  </p>
+</handout>

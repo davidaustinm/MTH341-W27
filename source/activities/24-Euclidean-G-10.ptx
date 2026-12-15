@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-24">
+  <title>Euclidean Geometry: classifying quadrilaterals</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: two theorems about
+            quadrilaterals
+          </p>
+        </li>
+        <li>
+          <p>
+            Two more theorems on quadrilaterals
+          </p>
+        </li>
+        <li>
+          <p>
+            Classifying quadrilaterals: the quadrilateral family tree
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 4/14
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="2.25in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-24-trapezoid">
+      <xi:include href="prefigure/trapezoid.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Key results from today's DP:
+  </p>
+  <p>
+    <term>Theorem E40</term> (kites). A quadrilateral has two pairs of
+    adjacent congruent sides if and only if one of its diagonals
+    perpendicularly bisects the other.
+  </p>
+  <p>
+    <term>Theorem E41</term> (trapezoids). A quadrilateral <m>ABCD</m>
+    has a pair of opposite parallel sides <m>\overline{AB} \parallel
+    \overline{DC}</m> if and only if its diagonals
+    <m>\overline{AC}</m> and <m>\overline{BD}</m> intersect at point
+    <m>E</m> in such a way that <m>\frac{AE}{EC} = \frac{BE}{ED}</m>.
+  </p>
+
+  <paragraphs>
+    <title>Reference: quadrilaterals so far</title>
+    <p>
+      <em>This section is for reference only. You don't need to do
+      anything with it during class other than to refer to it as you
+      work on the activities that follow, especially the
+      classification activity.</em>
+    </p>
+    <p>
+      Here's a summary of all the definitions and results we have so
+      far on quadrilaterals, plus two new ones (denoted with *, which
+      will be proven in presentations by two different students
+      momentarily):
+    </p>
+    <p>
+      <term>Def 24.</term> A quadrilateral <m>ABCD</m> is a
+      <em>parallelogram</em> provided that its opposite sides, if
+      extended, form parallel lines.
+    </p>
+    <p>
+      <term>Def 26.</term> A <em>rectangle</em> is a quadrilateral
+      with four right angles.
+    </p>
+    <p>
+      <term>Def 30.</term> A <em>trapezoid</em> is a quadrilateral
+      with a pair of opposite parallel sides.
+    </p>
+    <p>
+      <term>Def 31.</term> A <em>rhombus</em> is a quadrilateral with
+      four congruent sides.
+    </p>
+    <p>
+      <term>Def 38.</term> A <em>kite</em> is a quadrilateral with two
+      pairs of adjacent congruent sides.
+    </p>
+    <p>
+      <term>Def 39*.</term> A <em>square</em> is a quadrilateral with
+      four congruent sides and four right angles.
+    </p>
+    <p>
+      <term>Def 40*.</term> An <em>isosceles trapezoid</em> is a
+      quadrilateral such that one pair of opposite sides is parallel
+      and one pair of adjacent angles are congruent.
+    </p>
+    <p>
+      <term>Theorem E7</term> (Parallelograms). For any quadrilateral
+      <m>ABCD</m>, the following are equivalent: <ol marker="(a)">
+        <li>
+          <p>
+            The lines formed by extending the opposite sides of the
+            quadrilateral are parallel.
+          </p>
+        </li>
+        <li>
+          <p>
+            The opposite sides of the quadrilateral are congruent.
+          </p>
+        </li>
+        <li>
+          <p>
+            The opposite angles of the quadrilateral are congruent.
+          </p>
+        </li>
+        <li>
+          <p>
+            The diagonals of the quadrilateral bisect one another.
+          </p>
+        </li>
+      </ol>
+    </p>
+    <p>
+      <term>Theorem E26</term> (Rhombi). Quadrilateral <m>ABCD</m> has
+      four congruent sides if and only if its diagonals
+      <m>\overline{AC}</m> and <m>\overline{BD}</m> perpendicularly
+      bisect one another.
+    </p>
+    <p>
+      <term>Theorem E28</term> (Rectangles). A quadrilateral has four
+      right angles if and only if its diagonals are congruent and
+      bisect one another.
+    </p>
+    <p>
+      <term>Theorem E40</term> (kites). A quadrilateral has two pairs
+      of adjacent congruent sides if and only if its diagonals are
+      perpendicular.
+    </p>
+    <p>
+      <term>Theorem E41</term> (trapezoids). A quadrilateral
+      <m>ABCD</m> has a pair of opposite parallel sides
+      <m>\overline{AB} \parallel \overline{DC}</m> if and only if its
+      diagonals <m>\overline{AC}</m> and <m>\overline{BD}</m>
+      intersect at point <m>E</m> in such a way that <m>\frac{AE}{EC}
+      = \frac{BE}{ED}</m>.
+    </p>
+    <p>
+      <term>Theorem E42*</term> (squares). A quadrilateral has four
+      congruent sides and four right angles if and only if its
+      diagonals are congruent and perpendicularly bisect one another.
+    </p>
+    <p>
+      <term>Theorem E43*</term> (isosceles trapezoids). A
+      quadrilateral has one pair of opposite parallel sides and one
+      pair of adjacent congruent angles if and only if its diagonals
+      <m>\overline{AC}</m> and <m>\overline{BD}</m> are congruent and
+      intersect at point <m>E</m> in such a way that <m>\frac{AE}{EC}
+      = \frac{BE}{ED}</m>.
+    </p>
+  </paragraphs>
+
+  <p>
+    <term>Def 39.</term> A <em>square</em> is a quadrilateral with
+    four congruent sides and four right angles.
+  </p>
+  <p>
+    Because a square shares certain properties of both rhombi and
+    rectangles, we can prove the following theorem:
+  </p>
+  <p>
+    <term>Theorem E42</term> (squares). A quadrilateral has four
+    congruent sides and four right angles if and only if its diagonals
+    are congruent and perpendicularly bisect one another.
+  </p>
+  <p workspace="1in">
+    <em>Proof</em>.
+  </p>
+
+  <p>
+    <term>Def 40.</term> An <em>isosceles trapezoid</em> is a
+    quadrilateral such that one pair of opposite sides is parallel and
+    one pair of adjacent angles are congruent. (For example, in the
+    following image of an isosceles trapezoid, we have
+    <m>\overline{AB} \parallel \overline{DC}</m> and <m>\angle DAB
+    \cong \angle CBA</m>.)
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-24-isosceles-trapezoid">
+      <xi:include href="prefigure/isosceles-trapezoid.xml"/>
+    </prefigure>
+  </image>
+
+  <exercise workspace="1in">
+    <title>Thinking exercise (5 minutes, at tables)</title>
+    <statement>
+      <p>
+        What are some things you can prove about an isosceles
+        trapezoid?
+      </p>
+    </statement>
+    <solution component="24">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <term>Theorem E43</term> (isosceles trapezoids). A quadrilateral
+    has one pair of opposite parallel sides and one pair of adjacent
+    congruent angles if and only if its diagonals <m>\overline{AC}</m>
+    and <m>\overline{BD}</m> are congruent and intersect at point
+    <m>E</m> in such a way that <m>\frac{AE}{EC} = \frac{BE}{ED}</m>.
+  </p>
+  <p workspace="1.5in">
+    <em>Proof</em>.
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-24-isosceles-trapezoid-no-diags">
+      <xi:include href="prefigure/isosceles-trapezoid-no-diags.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1.25in">
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-24-isosceles-trapezoid-use2">
+      <xi:include href="prefigure/isosceles-trapezoid.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <paragraphs>
+    <title>Classifying with conditional statements</title>
+    <p>
+      <em>Take a few minutes to read this section. When finished,
+      there will be the opportunity to ask questions.</em>
+    </p>
+    <p>
+      One way that human beings make sense of the world around us is
+      through conditional statements. Sometimes we phrase them not as
+      conditional statements, but as <q>all</q> statements. <q><em>All
+      dogs are pets</em></q> is equivalent to saying <q><em>If an
+      animal is a dog, then it is a pet.</em></q> <q>Not-all</q>
+      statements are also important: <q><em>Not all cats are
+      pets</em>.</q> Because, you know: lions.
+    </p>
+    <p>
+      One way to visualize <q>all</q> statements (which, again, are
+      conditional statements) is to use arrow notation:
+    </p>
+    <blockquote>
+      <p>
+        <q>dog <m>\rightarrow</m> pet</q>
+      </p>
+    </blockquote>
+    <p>
+      If we were interested in classifying different types of dogs,
+      cats, and pets, we might construct a diagram like this one:
+    </p>
+    <image width="80%">
+      <prefigure xmlns="https://prefigure.org"
+                 label="activity-24-dogs-and-cats">
+        <xi:include href="prefigure/dogs-and-cats.xml"/>
+      </prefigure>
+    </image>
+    <p>
+      Note that arrows only go in one direction: every terrier is a
+      dog, but not every dog is a terrier. You could also imagine
+      other levels to the diagram: a higher level would be more
+      specific, and might include different types of terriers and
+      different types of labs. The diagram could also expand
+      horizontally to include other types of animals that are pets:
+      rabbits and guinea pigs, for example.
+    </p>
+    <p>
+      Notice another aspect of the vertical <q>levels</q>: every
+      terrier is a dog, and every dog is a pet. It is of course also
+      true that every terrier is a pet, but we don't draw an arrow
+      directly from <q>terrier</q> to <q>pet</q> since the arrow-chain
+      <q>terrier <m>\rightarrow</m> dog <m>\rightarrow</m> pet</q>
+      takes care of that implication.
+    </p>
+    <p>
+      The next activity will ask you to work at the white board with
+      peers to build a similar classification diagram for all of the
+      known quadrilaterals. For example, in your diagram one of the
+      arrow relationships should be <q>square <m>\rightarrow</m>
+      rectangle</q> because every square (a quadrilateral with four
+      right angles and four congruent sides) has four right angles,
+      which is thus a rectangle (a quadrilateral with four right
+      angles).
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Working at the board, build a classification diagram like the
+        one for dogs and cats that uses all of the following terms:
+      </p>
+      <blockquote>
+        <p>
+          quadrilateral, trapezoid, rhombus, square, parallelogram,
+          isosceles trapezoid, kite, rectangle
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="24">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Challenge</title>
+    <statement>
+      <p>
+        Recall the definition of a <em>cyclic</em> quadrilateral: a
+        quadrilateral that has all four of its vertices on the same
+        circle is called a <em>cyclic quadrilateral</em>. Where do
+        cyclic quadrilaterals belong in your classification diagram?
+      </p>
+    </statement>
+    <solution component="24">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Tuesday, 4/14: Daily Prep handout
+  </p>
+</handout>

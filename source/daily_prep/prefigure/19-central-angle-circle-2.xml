@@ -1,0 +1,22 @@
+<prefigure xmlns="https://prefigure.org"
+           label="19-central-angle-circle-2">
+  <diagram dimensions="(440,412)" margins="5">
+    <coordinates bbox="(0,0,4.40,4.12)">
+      <definition>O=(2.21,2.06)</definition>
+      <definition>r=1.82</definition>
+      <!-- diameter AC; B on the circle -->
+      <definition>C=O+r*(cos(0.347),sin(0.347))</definition>
+      <definition>A=2*O-C</definition>
+      <definition>B=O+r*(cos(2.536),sin(2.536))</definition>
+
+      <circle center="O" radius="r" stroke="darkslategray"/>
+      <line endpoints="(A,C)" stroke="darkslategray"/>
+      <line endpoints="(O,B)" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="nw"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="nw"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+      <point p="O" fill="royalblue" alignment="north"><m>O</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

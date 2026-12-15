@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-19">
+  <title>Daily Prep for Thursday, 4.2</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Circles, central angles, and inscribed angles</title>
+    <p>
+      From our Tuesday, 3.31, class meeting, recall the definition of
+      a central angle:
+    </p>
+    <p>
+      <term>Def 36.</term> Given a circle, any angle whose vertex is
+      the circle's center is called a <em>central angle</em> of the
+      circle.
+    </p>
+    <p>
+      In addition, recall that the measure of a minor arc of a circle
+      is the same as the measure of the corresponding central angle.
+      Now, suppose that we have a circle with center <m>O</m> and
+      diameter <m>\overline{AC}</m>, as pictured below. Note that in
+      the figure, both <m>\angle AOB</m> and <m>\angle COB</m> are
+      central angles.
+    </p>
+    <image width="45%">
+      <xi:include href="prefigure/19-central-angle-circle-2.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        In the figure above, construct <m>\overline{AB}</m> and
+        <m>\overline{BC}</m>, and use numbers to label angles as
+        follows: <m>\angle OAB</m> as <m>\angle 1</m>, <m>\angle
+        ABO</m> as <m>\angle 2</m>, <m>\angle OBC</m> as <m>\angle
+        3</m>, <m>\angle BCO</m> as <m>\angle 4</m>, <m>\angle COB</m>
+        as <m>\angle 5</m>, and <m>\angle BOA</m> as <m>\angle 6</m>.
+        Notice that there are now three triangles you can consider:
+        <m>\triangle AOB</m>, <m>\triangle COB</m> and <m>\triangle
+        ABC</m>.
+      </p>
+      <p>
+        What are some relationships that hold among the various
+        angles? Use numbers to represent the angles in your
+        discussion, and prove/justify your claims. There are many
+        relationships you can find and establish.
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.25in">
+    <statement>
+      <p>
+        In Homework Proof #8, you showed <q>The circumcenter of a
+        triangle is the midpoint of one of its sides if and only if
+        the triangle is a right triangle.</q> How is your work in
+        Question #1 connected to that exercise?
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now we are going to consider how other angles that involve points
+    on a circle are related to arcs on the circle itself. Remember:
+    the measure of a central angle is the same as the measure of the
+    (minor) arc the angle intercepts on the circle.
+  </p>
+  <p>
+    In the figure below, points <m>A</m>, <m>B</m>, and <m>C</m> lie
+    on the circle centered at <m>O</m>. We make the following
+    definition:
+  </p>
+  <p>
+    <term>Def 35.</term> Given a circle, if points <m>A</m>, <m>B</m>,
+    and <m>C</m> lie on the circle, then <m>\angle ABC</m> is an
+    <em>inscribed angle</em>.
+  </p>
+  <image width="45%">
+    <xi:include href="prefigure/19-circle-inscribed-angle.xml"/>
+  </image>
+  <p>
+    Now, construct <m>\overline{AC}</m>, <m>\overline{AO}</m>,
+    <m>\overline{BO}</m>, and <m>\overline{CO}</m>. Notice that there
+    are now three smaller triangles to consider: <m>\triangle AOB</m>,
+    <m>\triangle AOC</m>, and <m>\triangle BOC</m>.
+  </p>
+
+  <exercise workspace="0.75in">
+    <statement>
+      <p>
+        What special kind of triangle is each of these three smaller
+        triangles? Why?
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you prove about the relationship between the measure
+        of the inscribed angle <m>\angle ABC</m> and the measure of
+        the related central angle <m>\angle AOC</m>? Explain and
+        justify your conclusions.
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

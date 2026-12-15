@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(476,427)" margins="5">
+  <coordinates bbox="(0,0,4.76,4.27)">
+    <!-- cyclic quadrilateral ABCD inscribed in a circle centered at O -->
+    <definition>O=(2.33,2.17)</definition>
+    <definition>r=1.81</definition>
+    <!-- point on the circle with center O and radius r at angle t (degrees) -->
+    <definition>on(t)=O+r*(cos(t*pi/180),sin(t*pi/180))</definition>
+    <definition>A=on(213.5)</definition>
+    <definition>B=on(-23.6)</definition>
+    <definition>C=on(16.8)</definition>
+    <definition>D=on(117.4)</definition>
+
+    <circle center="O" radius="r" stroke="darkslategray"/>
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+
+    <point p="O" fill="royalblue" alignment="ne"><m>O</m></point>
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+  </coordinates>
+</diagram>

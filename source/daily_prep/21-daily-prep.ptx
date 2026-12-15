@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-21">
+  <title>Daily Prep for Thursday, 4.9</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about quadrilaterals</title>
+    <p>
+      So far this semester, we have proved several different results
+      about quadrilaterals, plus we have stated definitions for
+      several familiar objects. The remainder of this section is a
+      summary of those theorems and definitions; please read it to
+      refresh your memory.
+    </p>
+    <p>
+      <term>Theorem N25.</term> If a quadrilateral has diagonals that
+      are congruent and bisect each other, then the quadrilateral has
+      four congruent angles.
+    </p>
+    <p>
+      <term>Def 24.</term> A quadrilateral <m>ABCD</m> is a
+      <em>parallelogram</em> provided that its opposite sides, if
+      extended, form parallel lines.
+    </p>
+    <p>
+      <term>Theorem E7</term> (Parallelograms). For any quadrilateral
+      <m>ABCD</m>, the following are equivalent: <ol marker="(a)">
+        <li>
+          <p>
+            The lines formed by extending the opposite sides of the
+            quadrilateral are parallel.
+          </p>
+        </li>
+        <li>
+          <p>
+            The opposite sides of the quadrilateral are congruent.
+          </p>
+        </li>
+        <li>
+          <p>
+            The opposite angles of the quadrilateral are congruent.
+          </p>
+        </li>
+        <li>
+          <p>
+            The diagonals of the quadrilateral bisect one another.
+          </p>
+        </li>
+      </ol>
+    </p>
+    <p>
+      <term>Def 26.</term> A <em>rectangle</em> is a quadrilateral
+      with four right angles.
+    </p>
+    <p>
+      <term>Theorem E11.</term> Given any two positive real numbers
+      <m>a</m> and <m>b</m>, we can construct a rectangle with sides
+      of length <m>a</m> and <m>b</m>.
+    </p>
+    <p>
+      <term>Def 30.</term> A <em>trapezoid</em> is a quadrilateral
+      with a pair of opposite parallel sides. The lengths of the
+      opposite parallel sides are called the <em>bases</em> of the
+      trapezoid, and the length of a line segment that is
+      perpendicular to both parallel sides is called the trapezoid's
+      height.
+    </p>
+    <p>
+      <term>Def 31.</term> A <em>rhombus</em> is a quadrilateral with
+      four congruent sides.
+    </p>
+    <p>
+      <term>Theorem E26</term> (Rhombi). Quadrilateral <m>ABCD</m> has
+      four congruent sides if and only if its diagonals
+      <m>\overline{AC}</m> and <m>\overline{BD}</m> perpendicularly
+      bisect one another.
+    </p>
+    <p>
+      <term>Theorem E28</term> (Rectangles). A quadrilateral has four
+      right angles if and only if its diagonals are congruent and
+      bisect one another.
+    </p>
+    <p>
+      <em>The overall goal of this Daily Prep is to prove results
+      about two additional types of quadrilaterals and their
+      diagonals.</em>
+    </p>
+  </paragraphs>
+
+  <p>
+    <term>Def 38.</term> A <em>kite</em> is a quadrilateral with two
+    pairs of adjacent congruent sides.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Sketch a picture of a kite that is <em>not</em> another
+        special type of quadrilateral. (For example, don't sketch a
+        rhombus.) What can you prove about the diagonals of the kite?
+        State your result as a theorem in the format below, and then
+        prove your result.
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem E40</term> (kites). A quadrilateral has two
+          pairs of adjacent congruent sides if and only if one of its
+          diagonals <ellipsis/>
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="21">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Recall <term>Def 30</term>: a <em>trapezoid</em> is a
+    quadrilateral with a pair of opposite parallel sides.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Consider the trapezoid <m>ABCD</m> pictured below, with
+        <m>\overline{AB} \parallel \overline{DC}</m>. Explain why the
+        following theorem is true (that is, prove it!):
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem E41</term> (trapezoids). A quadrilateral
+          <m>ABCD</m> has a pair of opposite parallel sides
+          <m>\overline{AB} \parallel \overline{DC}</m> if and only if
+          its diagonals <m>\overline{AC}</m> and <m>\overline{BD}</m>
+          intersect at point <m>E</m> in such a way that
+          <m>\frac{AE}{EC} = \frac{BE}{ED}</m>.
+        </p>
+      </blockquote>
+      <image width="55%">
+        <xi:include href="prefigure/21-trapezoid.xml"/>
+      </image>
+      <p>
+        <term>Hint:</term> Think about similar triangles.
+      </p>
+    </statement>
+    <solution component="21">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

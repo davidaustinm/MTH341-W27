@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-11">
+  <title>Daily Prep for Tuesday, 2.24</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about the angle sums of triangles</title>
+    <p>
+      Euclid lived c. 300 BCE, and one of the amazing features of his
+      work is that he waited as long as he could before using his
+      Fifth Axiom. In that sense, Euclid was working in <em>Neutral
+      Geometry</em> by taking a neutral stance on his axiom that was
+      related to parallel lines. For Euclid and for the mathematicians
+      who followed him over the next two millennia, one of the things
+      that was hard to understand was that there was a model different
+      from (what we now call) the Euclidean plane, and that model also
+      satisfies the axioms and theorems of Neutral Geometry. That
+      model is often called <q>the hyperbolic disk model</q>, and it
+      was first introduced in the late 1800s.
+    </p>
+    <p>
+      Go to <url href="https://gvsu.edu/s/3wE">gvsu.edu/s/3wE</url>,
+      where you'll find an interactive applet (that will be in motion
+      when you arrive on the page). First, go to the third menu
+      (<q>Select from Gallery / Activities or Save</q>) and choose the
+      first item, <q>What is Non-Euclidean Geometry?</q> Read the text
+      that shows right below that menu and starts with <q><em>In
+      ancient Greece, the mathematician Euclid wrote a textbook on
+      geometry <ellipsis/></em></q> and keep reading down to the
+      bottom of that box.
+    </p>
+    <p>
+      At the bottom of the box with text about <q>What is
+      Non-Euclidean Geometry?</q>, there's a prompt that instructs you
+      to move the points in the interactive disk. By clicking and
+      dragging, you can move any of points <m>A</m>, <m>B</m>, and
+      <m>C</m>. Notice that in the peach-colored box to the right of
+      the interactive, certain triangle measurements are shared.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What do you notice about how <m>\triangle ABC</m> appears if
+        you drag <m>A</m>, <m>B</m>, and <m>C</m> in such a way that
+        the triangle is as large as possible in the interactive? What
+        happens to the measures of the interior angles of the large
+        triangle, and thus to the triangle's angle sum?
+      </p>
+    </statement>
+    <solution component="11">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What do you notice about how <m>\triangle ABC</m> appears if
+        you drag <m>A</m>, <m>B</m>, and <m>C</m> in such a way that
+        the triangle is very small in the interactive? What happens to
+        the triangle's angle sum as you make the triangle smaller and
+        smaller?
+      </p>
+    </statement>
+    <solution component="11">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    We will discuss more about the hyperbolic disk model in class; of
+    course, feel free to do more exploring of the interactive using
+    the various menus. There are many fascinating things you can do.
+  </p>
+  <p>
+    The second part of today's DP is to think about an important
+    consequence of the Exterior Angle Theorem (Theorem N8) and what it
+    allows us to say about the sum of the angle measures of any
+    <em>two</em> angles in a neutral triangle.
+  </p>
+  <p>
+    Let <m>\triangle ABC</m> be given, and extend side
+    <m>\overline{BC}</m> to a point <m>D</m> so that <m>B-C-D</m>,
+    making <m>\angle ACD</m> (which we will label as <m>\angle 4</m>)
+    an exterior angle of <m>\triangle ABC</m>. See the following
+    figure:
+  </p>
+  <image width="55%">
+    <xi:include href="prefigure/11-180.xml"/>
+  </image>
+
+  <exercise>
+    <introduction>
+      <p>
+        Respond to each of the following prompts, citing as
+        justification relevant axioms or theorems or other conclusions
+        in this sequence of prompts:
+      </p>
+    </introduction>
+    <task workspace="0.75in">
+      <statement>
+        <p>
+          What is true about <m>m \angle 3 + m \angle 4</m>? Why?
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.75in">
+      <statement>
+        <p>
+          How does <m>m \angle 1</m> compare to <m>m \angle 4</m>?
+          Why?
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.75in">
+      <statement>
+        <p>
+          How does <m>m \angle 1 + m \angle 3</m> compare to <m>m
+          \angle 3 + m \angle 4</m>? Why?
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.75in">
+      <statement>
+        <p>
+          How does <m>m \angle 1 + m \angle 3</m> compare to
+          <m>180^\circ</m>? Why?
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What similar conclusion could you make about <m>m \angle 2 +
+          m \angle 3</m>? Why?
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

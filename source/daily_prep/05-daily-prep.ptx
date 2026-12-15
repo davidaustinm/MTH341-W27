@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-05">
+  <title>Daily Prep for Tuesday, 2.03</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Continued work in Neutral Geometry: other congruence criteria
+      for triangles
+    </title>
+    <p>
+      In recent proofs of two different theorems (Theorems N6 and N7),
+      we utilized Axiom 10 (SAS): <em>If two sides and the included
+      angle of a triangle are congruent to the corresponding parts of
+      a second triangle, then the triangles are congruent.</em>
+    </p>
+    <p>
+      The power of a congruence criterion like SAS is that by knowing
+      just <alert>3</alert> pairs of corresponding parts of two
+      triangles are congruent, it follows that the <alert>other
+      3</alert> (i.e., <alert>all 6</alert>) corresponding parts of
+      the triangle are congruent. We have assumed SAS as an axiom, and
+      now we would like to prove that other choices of 3 pairs of
+      congruent corresponding parts result in triangle congruence as
+      well. That is, we want to deduce other <q>congruence
+      criteria</q> from SAS and other axioms and theorems proved so
+      far.
+    </p>
+    <p>
+      You are likely familiar with some of the other congruence
+      criteria for concluding from limited information that two
+      triangles are congruent. In this Daily Prep, we explore
+      <q>Angle-Side-Angle</q>: <em>If two <alert>angles</alert> and
+      the included <alert>side</alert> of one triangle are congruent
+      to the corresponding parts of a second triangle, then the
+      triangles are congruent.</em>
+    </p>
+    <p>
+      In particular, suppose that we have two triangles
+      <m>\triangle ABC</m> and <m>\triangle DEF</m> that satisfy that
+      <q>two angles and the included side</q> of one are congruent to
+      the corresponding parts of the other. In the following figure,
+      suppose that <q>the included side</q> is <m>\overline{AB}</m> in
+      the first triangle and <m>\overline{DE}</m> in the second.
+    </p>
+    <image width="70%">
+      <xi:include href="prefigure/05-ASA.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        <q>Decorate</q> the above diagram (with tick-marks on the
+        corresponding congruent line segments, and angle markers on
+        the relevant angles) to visually identify the pairs of
+        segments and sides that are given to be congruent in this
+        scenario, plus explicitly state (by name) the two pairs of
+        angle congruences in the space below the figure. For instance,
+        one pair of congruences will involve <m>\angle CAB</m>.
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <image width="60%">
+    <xi:include href="prefigure/05-ASA-copy.xml"/>
+  </image>
+  <p>
+    Under the assumptions that <m>\triangle ABC</m> and <m>\triangle
+    DEF</m> are given and we know <m>\overline{AB} \cong
+    \overline{DE}</m> and these segments are the included side between
+    two pairs of angles that are also congruent, we want to prove that
+    <m>\triangle ABC \cong \triangle DEF</m>.
+  </p>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        Observe that either <m>\overline{AC} \cong \overline{DF}</m>
+        or <m>\overline{AC} \not\cong \overline{DF}</m>. Suppose that
+        the first option holds, and <m>\overline{AC} \cong
+        \overline{DF}</m>. What can you now conclude about
+        <m>\triangle ABC</m> and <m>\triangle DEF</m>, and
+        <alert>why</alert>? (The reason(s) you cite should be from one
+        of our 10 axioms or from one of the theorems we have already
+        discussed, Theorems N1 - N9. Remember that you can always
+        reference the most up-to-date version of our textbook at
+        <url href="https://gvsu.edu/s/3uu">gvsu.edu/s/3uu</url>.)
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now suppose that the second option holds, and <m>\overline{AC}
+    \not\cong \overline{DF}</m>. This means that one of the two
+    segments is longer than the other; say that <m>AC \gt DF</m>. This
+    means (by the Ruler Postulate) that there's a point <m>X</m> on
+    <m>\overline{AC}</m> such that <m>A-X-C</m> and <m>\overline{AX}
+    \cong \overline{DF}</m>, as pictured.
+  </p>
+  <image width="60%">
+    <xi:include href="prefigure/05-ASA2.xml"/>
+  </image>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you now prove about <m>\triangle ABX</m> and
+        <m>\triangle DEF</m>? <alert>Justify your claim(s)
+        fully.</alert>
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        How does your result in Question #3 lead to a contradiction?
+        <alert>Explain.</alert>
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

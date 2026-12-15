@@ -1,0 +1,34 @@
+<prefigure xmlns="https://prefigure.org"
+           label="13-parallelogram-2">
+  <diagram dimensions="(456,242)" margins="5">
+    <coordinates bbox="(0,0,4.56,2.42)">
+      <definition>A=(0.45,0.54)</definition>
+      <definition>B=(3.02,0.54)</definition>
+      <definition>D=(1.57,1.93)</definition>
+      <!-- X is the midpoint of both diagonals -->
+      <definition>X=(B+D)/2</definition>
+      <definition>C=2*X-A</definition>
+      <!-- tick mark across PQ, shifted d along PQ from the midpoint -->
+      <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+      <definition>tk(P,Q,d)=perp_bisector(P+d*u(P,Q),Q+d*u(P,Q))</definition>
+      <definition>tx=(0.465,0.535)</definition>
+
+      <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+      <line endpoints="(A,C)" stroke="darkslategray"/>
+      <line endpoints="(B,D)" stroke="darkslategray"/>
+
+      <repeat parameter="d in (-0.04,0.04)">
+        <line endpoints="tk(A,X,d)" extent="tx" stroke="darkslategray"/>
+        <line endpoints="tk(X,C,d)" extent="tx" stroke="darkslategray"/>
+      </repeat>
+      <line endpoints="tk(D,X,0)" extent="tx" stroke="darkslategray"/>
+      <line endpoints="tk(X,B,0)" extent="tx" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+      <point p="C" fill="red" alignment="ne"><m>C</m></point>
+      <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+      <point p="X" fill="gray" alignment="south" offset="(0,-4)"><m>X</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

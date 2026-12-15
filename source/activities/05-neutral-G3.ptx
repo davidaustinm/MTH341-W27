@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-05">
+  <title>More Neutral Geometry (Day 3)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations: Proving VAT
+            (N3), proving PBET (N7, forward), and thinking about the
+            Exterior Angle Theorem
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday 2/3; first proofs homework; starting to
+            typeset proofs for our book
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    (Notes on presentations)
+  </p>
+
+  <p>
+    Some recent theorems and a key definition:
+  </p>
+  <p>
+    <term>Theorem N6</term> (The Isosceles Triangle Theorem). If two
+    sides of a triangle are congruent, then the angles opposite those
+    sides are congruent.
+  </p>
+  <p>
+    <term>Def 17.</term> Given a line segment <m>\overline{AB}</m>,
+    the segment's <em>perpendicular bisector</em> is the unique line
+    <m>\ell</m> that passes through the midpoint of
+    <m>\overline{AB}</m> and that forms an angle of <m>90^\circ</m>
+    with <m>\overline{AB}</m>.
+  </p>
+  <p>
+    <term>Theorem N7</term> (The Perpendicular Bisector Equidistance
+    Theorem). A point <m>P</m> lies on the perpendicular bisector of
+    <m>\overline{AB}</m> if and only if <m>PA = PB</m>.
+  </p>
+
+  <p>
+    In today's Daily Prep, we considered <m>\triangle ABC</m>,
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-05-EAT-start">
+      <xi:include href="prefigure/EAT-start.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    and did the following constructions:
+    <ul>
+      <li>
+        <p>
+          Extend side <m>\overline{AC}</m> and construct point
+          <m>D</m> such that <m>A-C-D</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct the midpoint <m>E</m> of <m>\overline{BC}</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct ray <m>\overrightarrow{AE}</m>, and on that ray
+          identify point <m>F</m> such that <m>A-E-F</m> and
+          <m>\overline{AE} \cong \overline{EF}</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct line segment <m>\overline{CF}</m>
+        </p>
+      </li>
+    </ul>
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-05-EAT-2">
+      <xi:include href="prefigure/EAT-2.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    We define an <em>exterior angle</em> of a triangle as follows: Any
+    angle that is both supplementary and adjacent to an angle of a
+    triangle is called an <em>exterior angle</em>.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can we now prove about the exterior angle <m>\angle
+        BCD</m> relative to one of the interior angles of the
+        triangle?
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    So far, we have proved that for any triangle <m>\triangle ABC</m>,
+    if we extend side <m>\overline{AC}</m> to include point <m>D</m>
+    so that <m>\angle BCD</m> is an exterior angle of the triangle,
+    then
+    <md>
+      m \angle BCD \gt m \angle ABC
+    </md>.
+  </p>
+  <p>
+    How can we also prove that <m>m \angle BCD \gt m \angle BAC</m>?
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-05-EAT-start-use2">
+      <xi:include href="prefigure/EAT-start.xml"/>
+    </prefigure>
+  </image>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work with 2-3 peers at the whiteboard to prove that <m>m
+        \angle BCD \gt m \angle BAC</m>.
+      </p>
+    </statement>
+    <solution component="05">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Our most recent work proves the <q>Exterior Angle Theorem</q>:
+  </p>
+  <p>
+    <term>Theorem N8</term> (The Exterior Angle Theorem). The measure
+    of any exterior angle of a triangle is greater than the measure of
+    either of the nonadjacent interior angles of the triangle.
+  </p>
+  <p>
+    Notes about labeling and referencing complicated diagrams,
+    especially angles in them:
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-05-EAT-2-use2">
+      <xi:include href="prefigure/EAT-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Questions/comments about Proof #1, which is due Saturday Jan 31 by
+    midnight; Proof #2 has been changed to being due by Sat Feb 7, but
+    doing so sooner is likely best.
+  </p>
+  <p>
+    For Tuesday, 2/3; notes about typesetting results
+  </p>
+</handout>

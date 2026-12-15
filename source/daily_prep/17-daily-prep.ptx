@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-17">
+  <title>Daily Prep for Thursday, 3.26</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Criteria for similarity of triangles</title>
+    <p>
+      We have recently started discussing the idea of similarity and
+      have the following definition:
+    </p>
+    <p>
+      <term>Def 32.</term> We say that two triangles <m>ABC</m> and
+      <m>DEF</m> are <em>similar</em>, and write <m>\triangle ABC \sim
+      \triangle DEF</m>, provided that all pairs of corresponding
+      angles are congruent and <m>\frac{AB}{DE} = \frac{AC}{DF} =
+      \frac{BC}{EF}</m>.
+    </p>
+    <p>
+      Notice how this definition compares to the concept of triangle
+      <em>congruence</em> (<term>Def 16</term>): we say that two
+      triangles are <em>congruent</em> provided that under some
+      correspondence between the triangles, all corresponding sides
+      are congruent and all corresponding angles are congruent.
+    </p>
+    <p>
+      After accepting the SAS congruence criterion as an axiom, we
+      proved 4 additional congruence criteria for triangles: ASA
+      (Theorem N9), AAS (Theorem N10), SSS (Theorem N18), and HL
+      (Theorem N19). Each of those congruence criteria show that if we
+      have <q>the right</q> 3 pairs of congruent pieces of two
+      triangles, then the remaining parts of the triangles must also
+      be congruent.
+    </p>
+    <p>
+      In what follows, we explore a similar criterion for determining
+      that two triangles are similar. Remember, by definition, to
+      prove that two triangles are similar, we need to establish that
+      (i) all pairs of corresponding angles are congruent and (ii) all
+      ratios of corresponding sides are equal.
+    </p>
+  </paragraphs>
+
+  <p>
+    Let <m>\triangle ABC</m> and <m>\triangle DEF</m> be given and
+    assume that corresponding angles of the two triangles are
+    congruent. More specifically, assume that <m>\angle 1 \cong \angle
+    4</m>, <m>\angle 2 \cong \angle 5</m>, and <m>\angle 3 \cong
+    \angle 6</m> as pictured.
+  </p>
+  <image width="60%">
+    <xi:include href="prefigure/17-AAA-1.xml"/>
+  </image>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        To establish that <m>\triangle ABC \sim \triangle DEF</m>,
+        what do we need to show?
+      </p>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        If <m>AB = DE</m>, why does it follow that <m>\triangle ABC
+        \sim \triangle DEF</m>? Explain.
+      </p>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now suppose that <m>AB \lt DE</m>. Construct point <m>G</m> on
+    <m>\overline{DE}</m> such that <m>D-G-E</m> and <m>DG = AB</m>.
+    Similarly, construct point <m>H</m> on <m>\overline{DF}</m> such
+    that <m>D-H-F</m> and <m>DH = AC</m>.
+  </p>
+  <image width="70%">
+    <xi:include href="prefigure/17-AAA-1-copy2.xml"/>
+  </image>
+
+  <exercise>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Based on your construction of points <m>G</m> and <m>H</m>,
+          what can you prove about <m>\overleftrightarrow{GH}</m>?
+          Why?
+        </p>
+      </statement>
+      <solution component="17">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2.5in">
+      <statement>
+        <p>
+          What then follows about the relationship between
+          <m>\frac{DG}{DE}</m> and <m>\frac{DH}{DF}</m>? Why?
+        </p>
+      </statement>
+      <solution component="17">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you now prove about the relationship between
+        <m>\frac{AB}{DE}</m> and <m>\frac{AC}{DF}</m>? Why?
+      </p>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <image width="70%">
+    <xi:include href="prefigure/17-AAA-1-copy3.xml"/>
+  </image>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        How can you use a similar argument to construct points
+        <m>I</m> and <m>J</m> on <m>\overline{DE}</m> and
+        <m>\overline{EF}</m> to prove that
+        <md>
+          \frac{AB}{DE} = \frac{BC}{EF}?
+        </md>
+      </p>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

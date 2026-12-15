@@ -1,0 +1,19 @@
+<prefigure xmlns="https://prefigure.org"
+           label="18-circle-diameter">
+  <diagram dimensions="(437,413)" margins="5">
+    <coordinates bbox="(0,0,4.37,4.13)">
+      <definition>O=(2.21,2.08)</definition>
+      <definition>r=1.82</definition>
+      <!-- diameter AB through the center O -->
+      <definition>B=O+r*(cos(0.347),sin(0.347))</definition>
+      <definition>A=2*O-B</definition>
+
+      <circle center="O" radius="r" stroke="darkslategray"/>
+      <line endpoints="(A,B)" stroke="darkslategray"/>
+
+      <point p="A" fill="mediumpurple" alignment="nw"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="ne"><m>B</m></point>
+      <point p="O" fill="royalblue" alignment="north"><m>O</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-22">
+  <title>Daily Prep for Tuesday, 4.14</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about rectangles</title>
+    <p>
+      On Tuesday 4.7, we proved Theorem E39 about the <em>Euler
+      line</em>, which states:
+    </p>
+    <p>
+      <term>Theorem E39</term> (Euler line). In any triangle, the
+      circumcenter <m>S</m>, centroid <m>M</m>, and orthocenter
+      <m>H</m> are collinear and satisfy <m>H-M-S</m>. Moreover, <m>HM
+      = 2MS</m>.
+    </p>
+    <p>
+      One of the reasons this result is amazing is that not only is it
+      rare for 3 lines to all intersect at the same point (which is
+      what occurs for each of <m>S</m>, <m>M</m>, and <m>H</m>), but
+      it is also rare for 3 points to all lie on the same line. (!!!)
+    </p>
+    <p>
+      In class on Tuesday 4.14, we'll prove another amazing result
+      about the hidden structure contained within a triangle. In that
+      result, we will show that a remarkably large collection of
+      points all lie on a circle. One of the keys to the argument is
+      proving several quadrilaterals are rectangles and using some
+      important properties of rectangles.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Suppose we are given a rectangle such as <m>\square ABCD</m>
+        shown below. Explain why (that is, cite one or more
+        appropriate theorems) the four vertices of the rectangle all
+        lie on a single circle. In addition, explain how, given the
+        rectangle, we can determine the center of its circumscribing
+        circle. Justify your reasons throughout.
+      </p>
+      <image width="45%">
+        <xi:include href="prefigure/22-rectangle-diags.xml"/>
+      </image>
+    </statement>
+    <solution component="22">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now consider a triangle <m>\triangle ABC</m>, and define the
+    following points in the triangle via the stated constructions:
+    <ul>
+      <li>
+        <p>
+          Construct the midpoints <m>A'</m>, <m>B'</m>, and <m>C'</m>
+          of the three sides of the triangle, and label them according
+          to the vertices opposite them. For example, in the figure
+          below, <m>A'</m> is the midpoint of <m>\overline{BC}</m>,
+          which is opposite vertex <m>A</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct the three altitudes of <m>\triangle ABC</m>, and
+          denote the points where the altitudes meet the respective
+          sides opposite vertices <m>A</m>, <m>B</m>, and <m>C</m> by
+          <m>D</m>, <m>E</m>, and <m>F</m>. In the image below,
+          <m>F</m> is part of altitude <m>\overline{CF}</m>. We
+          sometimes call <m>F</m> <q>the foot of the altitude</q>.
+        </p>
+      </li>
+      <li>
+        <p>
+          Let <m>H</m> be the orthocenter where the three altitudes
+          are concurrent (by Theorem E38).
+        </p>
+      </li>
+      <li>
+        <p>
+          Finally, construct the midpoints of the three line segments
+          that connect the orthocenter to the respective vertices, and
+          call these points <m>P</m>, <m>Q</m>, and <m>R</m>. For
+          instance, in the figure below, <m>P</m> is the midpoint of
+          <m>\overline{AH}</m>, and <m>Q</m> is the midpoint of
+          <m>\overline{BH}</m>.
+        </p>
+      </li>
+    </ul>
+  </p>
+  <image width="60%">
+    <xi:include href="prefigure/22-9-pt-circle-step-1.xml"/>
+  </image>
+
+  <exercise>
+    <introduction>
+      <p>
+        We want to prove as much as we can about quadrilateral
+        <m>PB'A'Q</m> in light of how the points <m>P</m>, <m>B'</m>,
+        <m>A'</m>, and <m>Q</m> are defined above. The following
+        prompts suggest some things we can show.
+      </p>
+    </introduction>
+    <task workspace="0.95in">
+      <statement>
+        <p>
+          Explain why <m>\overline{B'A'} \parallel \overline{AB}</m>.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.95in">
+      <statement>
+        <p>
+          Explain why <m>\overline{PQ} \parallel \overline{AB}</m>.
+          What triangle in the diagram is most relevant here?
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.95in">
+      <statement>
+        <p>
+          Explain why <m>\overline{PB'} \parallel \overline{FC}</m>.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.95in">
+      <statement>
+        <p>
+          Explain why <m>\overline{QA'} \parallel \overline{FC}</m>.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you now conclude about quadrilateral <m>PB'A'Q</m>?
+          Why?
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

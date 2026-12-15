@@ -1,0 +1,30 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(388,214)" margins="5">
+  <coordinates bbox="(0,0,3.88,2.14)">
+    <definition>A=(0.27,0.47)</definition>
+    <definition>B=(2.59,0.47)</definition>
+    <definition>D=(1.27,1.72)</definition>
+    <!-- AB is parallel to DC and AD is parallel to BC -->
+    <definition>C=B+D-A</definition>
+    <!-- short arrow at fraction t along PQ, marking parallel sides -->
+    <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+    <definition>
+      mark(P,Q,t)=(P+t*(Q-P)-0.06*u(P,Q),P+t*(Q-P)+0.06*u(P,Q))
+    </definition>
+
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(A,C)" stroke="darkslategray" dash="5 4"/>
+
+    <line endpoints="mark(A,D,0.5)" stroke="darkslategray" arrows="1"/>
+    <line endpoints="mark(B,C,0.5)" stroke="darkslategray" arrows="1"/>
+    <repeat parameter="t in (0.5,0.55)">
+      <line endpoints="mark(A,B,t)" stroke="darkslategray" arrows="1"/>
+      <line endpoints="mark(D,C,t)" stroke="darkslategray" arrows="1"/>
+    </repeat>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="red" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="ne"><m>D</m></point>
+  </coordinates>
+</diagram>

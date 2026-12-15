@@ -1,0 +1,18 @@
+<prefigure xmlns="https://prefigure.org"
+           label="07-hinge">
+  <diagram dimensions="(374,224)" margins="5">
+    <coordinates bbox="(0,0,3.74,2.24)">
+      <definition>B=(0.35,0.44)</definition>
+      <definition>A=(1.61,1.74)</definition>
+      <definition>C=(3.36,0.44)</definition>
+
+      <line endpoints="(B,A)" stroke="darkslategray"/>
+      <line endpoints="(B,C)" stroke="darkslategray"/>
+      <line endpoints="(A,C)" stroke="darkslategray" dash="5 4"/>
+
+      <point p="A" fill="royalblue" alignment="ne"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

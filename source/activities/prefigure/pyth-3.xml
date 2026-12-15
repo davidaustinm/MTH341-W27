@@ -1,0 +1,19 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(469,270)" margins="5">
+  <coordinates bbox="(0,0,4.69,2.70)">
+    <!-- right triangle with hypotenuse AB = c and legs a = CB, b = AC -->
+    <definition>A=(0.48,0.53)</definition>
+    <definition>B=(4.26,0.53)</definition>
+    <definition>C=(1.67,2.27)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+    <label anchor="(A+C)/2" alignment="nw"><m>b</m></label>
+    <label anchor="(B+C)/2" alignment="ne"><m>a</m></label>
+    <label anchor="(A+B)/2" alignment="south"><m>c</m></label>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="north"><m>C</m></point>
+  </coordinates>
+</diagram>

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-19">
+  <title>Building Euclidean Geometry: similar triangles</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: AAA similarity
+          </p>
+        </li>
+        <li>
+          <p>
+            Other similarity criteria
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 3/31
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.75in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-19-AAA-1">
+      <xi:include href="prefigure/AAA-1.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Key recent results:
+  </p>
+  <p>
+    <term>Theorem E19</term> (The Basic Proportionality Theorem I). If
+    a line parallel to one side of a triangle intersects the other two
+    sides in two different points, then it divides these sides into
+    segments that are proportional. That is, in triangle <m>ABC</m>,
+    if line <m>l</m> is parallel to <m>\overline{AC}</m> and meets
+    <m>\overline{AB}</m> at <m>D</m> and <m>\overline{BC}</m> at
+    <m>E</m>, then <m>\frac{BD}{DA} = \frac{BE}{EC}</m>.
+  </p>
+  <p>
+    <term>Theorem E20</term> (The Basic Proportionality Theorem II).
+    If a line parallel to one side of a triangle intersects the other
+    two sides in two different points, then it cuts off segments that
+    are proportional to the sides of the triangle. That is, in
+    triangle <m>ABC</m>, if line <m>l</m> is parallel to
+    <m>\overline{AC}</m> and meets <m>\overline{AB}</m> at <m>D</m>
+    and <m>\overline{BC}</m> at <m>E</m>, then <m>\frac{BD}{BA} =
+    \frac{BE}{BC}</m>.
+  </p>
+  <p>
+    <term>Theorem E21</term> (The Converse of the Basic
+    Proportionality Theorem). If a line <m>l</m> intersects two sides
+    of a triangle in different points so that it cuts off segments
+    that are proportional to the sides, then the line is parallel to
+    the third side.
+  </p>
+  <p>
+    <term>Def 32.</term> We say that two triangles <m>ABC</m> and
+    <m>DEF</m> are <em>similar</em>, and write <m>\triangle ABC \sim
+    \triangle DEF</m> provided that all pairs of corresponding angles
+    are congruent and <m>\frac{AB}{DE} = \frac{AC}{DF} =
+    \frac{BC}{EF}</m>.
+  </p>
+
+  <p>
+    Today's Daily Prep establishes our next (familiar) theorem:
+  </p>
+  <p>
+    <term>Theorem E23</term> (AAA Similarity). If, under a
+    correspondence, the three interior angles of one triangle are
+    congruent to the corresponding interior angles of a second
+    triangle, then the triangles are similar.
+  </p>
+  <p workspace="0.5in">
+    <em>Big ideas of the proof</em>
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-19-AAA-1-use2">
+      <xi:include href="prefigure/AAA-1.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        In this activity, we explore a different similarity criterion.
+      </p>
+      <p>
+        Suppose that <m>\triangle ABC</m> and <m>\triangle DEF</m> are
+        given and we know that <m>\angle BAC</m> (denoted <m>\angle
+        1</m>) and <m>\angle EDF</m> (denoted <m>\angle 4</m>) are
+        congruent, plus
+        <md>
+          \frac{AB}{DE} = \frac{AC}{DF}
+        </md>.
+      </p>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-19-SAS-similarity">
+          <xi:include href="prefigure/SAS-similarity.xml"/>
+        </prefigure>
+      </image>
+      <p>
+        Our goal is to prove that <m>\triangle ABC \sim \triangle
+        DEF</m>. Follow the prompts below to develop a convincing
+        argument.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          If <m>AB = DE</m>, why does it follow that <m>\triangle ABC
+          \sim \triangle DEF</m>?
+        </p>
+      </statement>
+      <solution component="19">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Suppose that <m>AB \lt DE</m>. Construct <m>X</m> on
+          <m>\overline{DE}</m> such that <m>D-X-E</m> and <m>DX =
+          AB</m>. In addition, explain why <m>AC \lt DF</m> and
+          construct point <m>Y</m> such that <m>D-Y-F</m> and <m>AC =
+          DY</m>. What can you prove next? How can you reason to show
+          that the other two angles in <m>\triangle ABC</m> are
+          congruent to the other two angles in <m>\triangle DEF</m>?
+          (It's ideal to use angle numbers, say <m>\angle 2</m> and
+          <m>\angle 3</m> in <m>\triangle ABC</m>, and <m>\angle 5</m>
+          and <m>\angle 6</m> in <m>\triangle DEF</m>.)
+        </p>
+      </statement>
+      <solution component="19">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          How does your overall work now prove that <m>\triangle ABC
+          \sim \triangle DEF</m>? Did we ever have to establish
+          directly that <m>\frac{AB}{DE} = \frac{BC}{EF}</m>?
+        </p>
+      </statement>
+      <solution component="19">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our work on the most recent activity proves the following theorem.
+    A relatively similar argument shows the second theorem below is
+    true.
+  </p>
+  <p>
+    <term>Theorem E24</term> (SAS Similarity). If, under a
+    correspondence, an angle of one triangle is congruent to the
+    corresponding angle of a second triangle and if the lengths of the
+    corresponding sides that surround this angle are proportional,
+    then the triangles are similar.
+  </p>
+  <p>
+    <term>Theorem E25</term> (SSS Similarity). If, under a
+    correspondence, the lengths of the three sides of one triangle are
+    proportional to the lengths of the three sides of the other
+    triangle, then the triangles are similar.
+  </p>
+
+  <exercise workspace="2.75in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Suppose that <m>\triangle ABC \sim \triangle DEF</m> and we
+        know that <m>\frac{AB}{DE} = k</m>, where <m>k</m> is a
+        positive real number. What can you prove about the
+        relationship between Area<m>(\triangle ABC)</m> and
+        Area<m>(\triangle DEF)</m>?
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Suppose that <m>\triangle ABC \sim \triangle DEF</m> and we
+        construct the angle bisectors of two corresponding angles (one
+        from the first triangle and one from the second triangle).
+        What can we prove about the ratio of the lengths of these two
+        angle bisectors? [We view the bisector as the line segment
+        from the chosen vertex to where it intersects the opposite
+        side of the triangle.]
+      </p>
+    </statement>
+    <solution component="19">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Tuesday 3/31
+  </p>
+</handout>

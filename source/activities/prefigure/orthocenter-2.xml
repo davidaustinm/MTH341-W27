@@ -1,0 +1,32 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(646,484)" margins="5">
+  <coordinates bbox="(0,0,6.46,4.84)">
+    <definition>A=(3.36,3.96)</definition>
+    <definition>B=(2.92,2.21)</definition>
+    <definition>C=(5.53,2.21)</definition>
+    <!-- l through C parallel to AB, m through B parallel to AC,
+         n through A parallel to BC -->
+    <definition>l=parallel_through(C,A,B)</definition>
+    <definition>m=parallel_through(B,A,C)</definition>
+    <definition>n=parallel_through(A,B,C)</definition>
+    <definition>P=line_line(l,m)</definition>
+    <definition>Q=line_line(l,n)</definition>
+    <definition>R=line_line(m,n)</definition>
+
+    <line endpoints="(R,Q)" extent="(-0.144,1.096)" stroke="darkslategray"/>
+    <line endpoints="(R,P)" extent="(-0.172,1.126)" stroke="darkslategray"/>
+    <line endpoints="(P,Q)" extent="(-0.128,1.25)" stroke="darkslategray"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+    <label anchor="(0.35,4.54)"><m>m</m></label>
+    <label anchor="(0.27,3.80)"><m>n</m></label>
+    <label anchor="(6.02,4.72)"><m>\ell</m></label>
+
+    <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="P" fill="gray" alignment="se"><m>P</m></point>
+    <point p="Q" fill="gray" alignment="ne"><m>Q</m></point>
+    <point p="R" fill="gray" alignment="ne"><m>R</m></point>
+  </coordinates>
+</diagram>

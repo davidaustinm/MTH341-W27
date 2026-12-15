@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-14">
+  <title>
+    Building Euclidean Geometry: some distinctly Euclidean results
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Revisiting some of the first Euclidean theorems
+          </p>
+        </li>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            Parallelograms
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 3/5
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Reminder of some key recent results:
+  </p>
+  <p>
+    <term>Theorem E1.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists exactly one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    <term>Theorem E2.</term> If a line intersects one of two parallel
+    lines, then it also intersects the other.
+  </p>
+  <p>
+    <term>Theorem E3</term> (CAIAT). For any lines <m>l</m> and
+    <m>m</m> intersected by a transversal <m>t</m>, if the lines
+    <m>l</m> and <m>m</m> are parallel, then the resulting alternate
+    interior angles are congruent.
+  </p>
+  <p>
+    <term>Theorem E4</term> (Angle Sum of Euclidean Triangles). In any
+    triangle, the sum of the measures of its interior angles is
+    <m>180^\circ</m>.
+  </p>
+  <p>
+    Two other results follow as consequences of Theorem E4, and we
+    will briefly sketch their proofs:
+  </p>
+  <p workspace="1.5in">
+    <term>Theorem E5</term> (Angle Sum of Euclidean Quadrilaterals).
+    In any quadrilateral, the sum of the measures of its interior
+    angles is <m>360^\circ</m>.
+  </p>
+  <p workspace="1in">
+    <term>Theorem E6</term> (Euclidean Exterior Angle Theorem). In any
+    triangle, the measure of an exterior angle is equal to the sum of
+    the measures of the two remote interior angles.
+  </p>
+
+  <p>
+    Notes on presentations
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-14-parallelogram">
+      <xi:include href="prefigure/parallelogram.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="2.5in">
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-14-parallelogram-2">
+      <xi:include href="prefigure/parallelogram-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Many of the properties of these quadrilaterals we've seen in
+    today's Daily Prep are related to each other in the following way:
+    <em>if one of the properties holds, then</em>
+    <fillin characters="30"/>
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Working with peers at the board, prove the result you're
+        directed to consider that will be part of proving the
+        following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem E7</term> (Parallelograms). For any
+          quadrilateral <m>ABCD</m>, the following are equivalent:
+          <ol marker="(a)">
+            <li>
+              <p>
+                The lines formed by extending the opposite sides of
+                the quadrilateral are parallel.
+              </p>
+            </li>
+            <li>
+              <p>
+                The opposite sides of the quadrilateral are congruent.
+              </p>
+            </li>
+            <li>
+              <p>
+                The opposite angles of the quadrilateral are
+                congruent.
+              </p>
+            </li>
+            <li>
+              <p>
+                The diagonals of the quadrilateral bisect one another.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </blockquote>
+      <p>
+        If you finish the argument assigned to you, choose another one
+        to work on as well.
+      </p>
+    </statement>
+    <solution component="14">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2in">
+    <title>Discussion</title>
+    <statement>
+      <p>
+        How should we define the term <em>parallelogram</em>?
+      </p>
+    </statement>
+    <solution component="14">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p workspace="2in">
+    <term>Def 24.</term> A quadrilateral <m>ABCD</m> is a
+    parallelogram provided that
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Are any parts of Theorem E7 <em>neutral</em>? That is, are
+        there conditional statements within the equivalence structure
+        that hold in Neutral Geometry?
+      </p>
+    </statement>
+    <solution component="14">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Thursday, 3/5
+  </p>
+</handout>

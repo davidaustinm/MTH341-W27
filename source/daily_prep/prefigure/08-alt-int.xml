@@ -1,0 +1,43 @@
+<prefigure xmlns="https://prefigure.org"
+           label="08-alt-int">
+  <diagram dimensions="(566,373)" margins="5">
+    <coordinates bbox="(0,0,5.66,3.73)">
+      <!-- transversal t crossing lines l and m -->
+      <definition>T1=(1.27,0.26)</definition>
+      <definition>T2=(4.03,3.37)</definition>
+      <definition>L1=(0.64,2.98)</definition>
+      <definition>L2=(5.31,2.02)</definition>
+      <definition>M1=(0.29,1.54)</definition>
+      <definition>M2=(5.08,0.79)</definition>
+      <definition>P1=line_line((T1,T2),(L1,L2))</definition>
+      <definition>P2=line_line((T1,T2),(M1,M2))</definition>
+      <!-- point s units from P along the bisector of angle QPR -->
+      <definition>
+        mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+      </definition>
+
+      <!-- alternate interior angles 1 and 3 -->
+      <arc points="(P2,P1,L2)" radius="0.4" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <arc points="(P2,P1,L2)" radius="0.4" stroke="dimgray"/>
+      <arc points="(P1,P2,M1)" radius="0.5" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <repeat parameter="r in (0.4,0.45,0.5)">
+        <arc points="(P1,P2,M1)" radius="r" stroke="dimgray"/>
+      </repeat>
+
+      <line endpoints="(L1,L2)" stroke="darkslategray"/>
+      <line endpoints="(M1,M2)" stroke="darkslategray"/>
+      <line endpoints="(T1,T2)" stroke="darkslategray"/>
+
+      <label anchor="mid(P1,P2,L2,0.25)"><m>1</m></label>
+      <label anchor="mid(P2,P1,M1,0.25)"><m>3</m></label>
+      <label anchor="(2.28,2.81)"><m>l</m></label>
+      <label anchor="(2.53,1.93)"><m>t</m></label>
+      <label anchor="(3.57,1.17)"><m>m</m></label>
+
+      <point p="P1" fill="gray" size="3"/>
+      <point p="P2" fill="gray" size="3"/>
+    </coordinates>
+  </diagram>
+</prefigure>

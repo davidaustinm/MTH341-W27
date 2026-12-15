@@ -1,0 +1,59 @@
+<prefigure xmlns="https://prefigure.org"
+           label="03-vertical-angles">
+  <diagram dimensions="(459,318)" margins="5">
+    <coordinates bbox="(0,0,4.59,3.18)">
+      <definition>A=(0.70,1.06)</definition>
+      <definition>B=(4.05,2.33)</definition>
+      <definition>C=(1.00,2.73)</definition>
+      <definition>D=(3.81,0.63)</definition>
+      <definition>E=line_line((A,B),(C,D))</definition>
+      <definition>r=0.6</definition>
+      <!-- label positions on each angle's bisector -->
+      <definition>
+        mid(P,Q)=E+0.4*(angle_bisector(E,P,Q)[1]-E)/distance(E,angle_bisector(E,P,Q)[1])
+      </definition>
+
+      <group>
+        <arc points="(B,E,C)" radius="r" sector="yes"
+             fill="mistyrose" stroke="none"/>
+        <arc points="(C,E,A)" radius="r" sector="yes"
+             fill="gainsboro" stroke="none"/>
+        <arc points="(A,E,D)" radius="r" sector="yes"
+             fill="mistyrose" stroke="none"/>
+        <arc points="(D,E,B)" radius="r" sector="yes"
+             fill="gainsboro" stroke="none"/>
+        <arc points="(B,E,C)" radius="r" stroke="lightcoral"/>
+        <arc points="(C,E,A)" radius="r" stroke="dimgray"/>
+        <arc points="(A,E,D)" radius="r" stroke="lightcoral"/>
+        <arc points="(D,E,B)" radius="r" stroke="dimgray"/>
+      </group>
+
+      <line endpoints="(A,B)" stroke="darkslategray"/>
+      <line endpoints="(C,D)" stroke="darkslategray"/>
+
+      <label anchor="mid(C,A)"><m>\alpha</m></label>
+      <label anchor="mid(B,C)" color="red"><m>\beta</m></label>
+      <label anchor="mid(D,B)"><m>\gamma</m></label>
+      <label anchor="mid(A,D)" color="red"><m>\delta</m></label>
+
+      <group>
+        <point p="A" fill="royalblue" alignment="nw" offset="(-4,2)">
+          <m>A</m>
+        </point>
+        <point p="B" fill="royalblue" alignment="nw" offset="(4,2)">
+          <m>B</m>
+        </point>
+        <point p="C" fill="royalblue" alignment="nw">
+          <m>C</m>
+        </point>
+        <point p="D" fill="royalblue" alignment="se">
+          <m>D</m>
+        </point>
+        <point p="E" fill="royalblue" alignment="nw" offset="(2,2)">
+          <m>E</m>
+        </point>
+      </group>
+    </coordinates>
+
+  </diagram>
+</prefigure>

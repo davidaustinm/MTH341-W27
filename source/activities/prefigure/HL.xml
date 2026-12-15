@@ -1,0 +1,36 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(579,224)" margins="5">
+  <coordinates bbox="(0,0,11.58,4.48)">
+    <!-- right triangles ABC and DEF, right angles at B and E,
+         hypotenuses AC = DF and legs BC = EF -->
+    <definition>B=(1.15,0.89)</definition>
+    <definition>A=(1.15,3.50)</definition>
+    <definition>C=(4.63,0.89)</definition>
+    <definition>E=(7.24,0.89)</definition>
+    <definition>D=E+(A-B)</definition>
+    <definition>F=E+(C-B)</definition>
+    <!-- tick mark across PQ, shifted d along PQ from the midpoint -->
+    <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+    <definition>tk(P,Q,d)=perp_bisector(P+d*u(P,Q),Q+d*u(P,Q))</definition>
+    <definition>tx=(0.465,0.535)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <polygon points="(D,E,F)" closed="yes" stroke="darkslategray"/>
+    <angle-marker points="(C,B,A)" radius="10"/>
+    <angle-marker points="(F,E,D)" radius="10"/>
+
+    <repeat parameter="d in (-0.06,0.06)">
+      <line endpoints="tk(A,C,d)" extent="tx" stroke="darkslategray"/>
+      <line endpoints="tk(D,F,d)" extent="tx" stroke="darkslategray"/>
+    </repeat>
+    <line endpoints="tk(B,C,0)" extent="tx" stroke="darkslategray"/>
+    <line endpoints="tk(E,F,0)" extent="tx" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="north"><m>D</m></point>
+    <point p="E" fill="royalblue" alignment="sw"><m>E</m></point>
+    <point p="F" fill="royalblue" alignment="se"><m>F</m></point>
+  </coordinates>
+</diagram>

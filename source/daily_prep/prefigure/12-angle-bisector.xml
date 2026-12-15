@@ -1,0 +1,30 @@
+<prefigure xmlns="https://prefigure.org"
+           label="12-angle-bisector">
+  <diagram dimensions="(477,336)" margins="5">
+    <coordinates bbox="(0,0,4.77,3.36)">
+      <definition>B=(0.81,0.50)</definition>
+      <definition>A=(3.80,0.50)</definition>
+      <definition>C=(2.81,2.99)</definition>
+      <!-- unit vector along the bisector of angle ABC -->
+      <definition>W=angle_bisector(B,A,C)[1]</definition>
+      <definition>u=(W-B)/distance(B,W)</definition>
+      <definition>P=B+2.34*u</definition>
+      <!-- X is the foot of the perpendicular from P to line BC -->
+      <definition>X=foot(P,B,C)</definition>
+
+      <arc points="(A,B,C)" radius="0.7" sector="yes"
+           fill="gainsboro" stroke="dimgray"/>
+
+      <line endpoints="(B,B+3.6*u)" stroke="dimgray" thickness="1"/>
+      <line endpoints="(B,A)" stroke="darkslategray"/>
+      <line endpoints="(B,C)" stroke="darkslategray"/>
+      <line endpoints="(P,X)" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="se"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="nw"><m>C</m></point>
+      <point p="P" fill="gray" alignment="north"><m>P</m></point>
+      <point p="X" fill="gray" alignment="nw"><m>X</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

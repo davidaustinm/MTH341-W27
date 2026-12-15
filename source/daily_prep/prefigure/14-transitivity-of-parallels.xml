@@ -1,0 +1,14 @@
+<prefigure xmlns="https://prefigure.org"
+           label="14-transitivity-of-parallels">
+  <diagram dimensions="(583,392)" margins="5">
+    <coordinates bbox="(0,0,5.83,3.92)">
+      <repeat parameter="y in (3.54,2.05,0.54)">
+        <line endpoints="((0.33,y),(5.47,y))" arrows="2"
+              stroke="darkslategray"/>
+      </repeat>
+      <label anchor="(2.18,3.36)"><m>l</m></label>
+      <label anchor="(2.18,1.87)"><m>m</m></label>
+      <label anchor="(2.18,0.36)"><m>n</m></label>
+    </coordinates>
+  </diagram>
+</prefigure>

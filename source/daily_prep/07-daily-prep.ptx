@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-07">
+  <title>Daily Prep for Tuesday, 2.10</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Continued work in Neutral Geometry: two important results about
+      triangles
+    </title>
+    <p>
+      Recently we have proved two congruence criteria for triangles
+      (Theorem N9 (ASA) and Theorem N11 (AAS)), and these join Axiom
+      10 (SAS) as three different ways that we can conclude that two
+      different triangles that share 3 pairs of congruent sides and
+      angles must be congruent. In our next class meeting, we will
+      prove an additional criterion, the <q>side-side-side</q>
+      condition. In order to prove that result, we need to establish
+      two important technical results about triangles; each can be
+      thought of intuitively, and gaining intuition for these results
+      is the main point of this Daily Prep.
+    </p>
+  </paragraphs>
+
+  <exercise>
+    <introduction>
+      <p>
+        This question prompts you to draw a couple of diagrams and
+        apply familiar physical principles to make conclusions.
+      </p>
+    </introduction>
+    <task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            Plot three collinear points <m>P</m>, <m>Q</m>, and
+            <m>R</m> such that <m>P-Q-R</m>. Show your labeled figure
+            in the space below.
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            What can you say is true about <m>PQ + QR</m> in the above
+            situation? Why?
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+    <task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            Now plot three noncollinear points <m>P</m>, <m>Q</m>, and
+            <m>R</m> to form <m>\triangle PQR</m>; one way to contrast
+            this situation with the previous one in (a) is to think
+            about <q>moving <m>Q</m> off the line segment
+            <m>\overline{PR}</m>.</q> Show your labeled figure in the
+            space below.
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What can you say is true about <m>PQ + QR</m> compared to
+            <m>PR</m> in this situation? Why? (You might think about
+            the familiar concept of <q>the shortest distance between
+            two points</q>.)
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+    <task>
+      <introduction>
+        <p>
+          The final prompt in this sequence of questions asks you to
+          construct a figure that we'll use in class to prove a
+          theorem related to your conclusion in (b), and to answer a
+          couple of questions about that figure.
+        </p>
+      </introduction>
+      <task workspace="1in">
+        <statement>
+          <p>
+            Make a copy of your triangle <m>\triangle PQR</m> from
+            (b). Extend side <m>\overline{PR}</m> to a point <m>S</m>
+            so that <m>P-R-S</m> and <m>QR = RS</m>. Now construct
+            <m>\overline{QS}</m>. Show your labeled construction
+            below.
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            What special kind of triangle is <m>\triangle QRS</m>?
+          </p>
+        </statement>
+        <solution component="07">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        In this next sequence of questions, we investigate how
+        changing the angle in a triangle impacts one of its other
+        features.
+      </p>
+      <p>
+        Go to <url href="https://gvsu.edu/s/3vh">gvsu.edu/s/3vh</url>,
+        where you'll find a GeoGebra figure that you can modify.
+        Initially, it should look like this:
+      </p>
+      <image width="40%">
+        <xi:include href="prefigure/07-hinge.xml"/>
+      </image>
+    </introduction>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Use the <q>Move</q> tool to drag point <m>A</m>. Notice that
+          as you move point <m>A</m>, it is constrained so that the
+          length <m>AB</m> stays constant. Move point <m>A</m> to a
+          location where <m>\angle ABC</m> is larger in the updated
+          figure than it is in the static figure shown above. Sketch a
+          plot of the updated figure in the space below.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          How does <m>AC</m> in the figure you sketched in (a) compare
+          to <m>AC</m> in the original figure printed in this document
+          above? Why does this make sense physically? Explain in your
+          own words.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

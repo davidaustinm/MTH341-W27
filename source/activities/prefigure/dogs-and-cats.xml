@@ -1,0 +1,35 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(736,411)" margins="5">
+  <coordinates bbox="(0,0,7.36,4.11)">
+    <!-- classification diagram: an arrow X -> Y means every X is a Y -->
+    <definition>labs=(0.41,3.24)</definition>
+    <definition>terriers=(2.26,3.24)</definition>
+    <definition>housecats=(4.57,3.24)</definition>
+    <definition>cheetahs=(5.68,3.24)</definition>
+    <definition>lions=(6.71,3.24)</definition>
+    <definition>dogs=(1.23,1.92)</definition>
+    <definition>cats=(5.66,1.92)</definition>
+    <definition>pets=(3.26,0.92)</definition>
+    <!-- arrow from label P to label Q, trimmed so it clears the text -->
+    <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+    <definition>arr(P,Q)=(P+0.2*u(P,Q),Q-0.25*u(P,Q))</definition>
+    <definition>
+      edges=((labs,dogs),(terriers,dogs),(housecats,cats),(cheetahs,cats),(lions,cats),(dogs,pets),(housecats,pets))
+    </definition>
+
+    <repeat parameter="e in edges">
+      <line endpoints="arr(e[0],e[1])" arrows="1" stroke="dimgray"/>
+    </repeat>
+
+    <label anchor="(2.85,3.75)">most specific</label>
+    <label anchor="(4.21,0.33)">most general</label>
+    <label anchor="labs">labs</label>
+    <label anchor="terriers">terriers</label>
+    <label anchor="housecats">house cats</label>
+    <label anchor="cheetahs">cheetahs</label>
+    <label anchor="lions">lions</label>
+    <label anchor="dogs">dogs</label>
+    <label anchor="cats">cats</label>
+    <label anchor="pets">pets</label>
+  </coordinates>
+</diagram>

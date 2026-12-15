@@ -1,0 +1,34 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(448,427)" margins="5">
+  <coordinates bbox="(0,0,4.48,4.27)">
+    <definition>A=(1.46,3.86)</definition>
+    <definition>B=(0.57,0.48)</definition>
+    <definition>C=(4.03,2.25)</definition>
+    <!-- midpoints of BC and AC -->
+    <definition>A1=(B+C)/2</definition>
+    <definition>B1=(A+C)/2</definition>
+    <!-- F is the foot of the altitude from C; H the orthocenter -->
+    <definition>F=foot(C,A,B)</definition>
+    <definition>H=orthocenter(A,B,C)</definition>
+    <!-- P, Q are the midpoints of AH and BH -->
+    <definition>P=(A+H)/2</definition>
+    <definition>Q=(B+H)/2</definition>
+
+    <line endpoints="altitude(A,B,C)" stroke="dimgray" thickness="1"/>
+    <line endpoints="altitude(B,C,A)" stroke="dimgray" thickness="1"/>
+    <line endpoints="altitude(C,A,B)" stroke="dimgray" thickness="1"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <polygon points="(P,B1,A1,Q)" closed="yes" stroke="darkslategray"
+             dash="5 4"/>
+
+    <point p="A" fill="royalblue" alignment="ne"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="F" fill="gray" alignment="nw"><m>F</m></point>
+    <point p="P" fill="gray" alignment="ne"><m>P</m></point>
+    <point p="Q" fill="gray" alignment="west"><m>Q</m></point>
+    <point p="A1" fill="gray" alignment="se"><m>A'</m></point>
+    <point p="B1" fill="gray" alignment="ne"><m>B'</m></point>
+    <point p="H" fill="red" alignment="east"><m>H</m></point>
+  </coordinates>
+</diagram>

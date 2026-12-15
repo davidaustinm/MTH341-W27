@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-06">
+  <title>More Neutral Geometry (Day 4)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations: the ideas
+            behind ASA
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry: ideas related to
+            congruent triangles
+          </p>
+        </li>
+        <li>
+          <p>
+            Two announcements + For Thursday 2/5
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    (Notes on presentations)
+  </p>
+  <image width="70%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-06-ASA">
+      <xi:include href="prefigure/ASA.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Some recent theorems:
+  </p>
+  <p>
+    <term>Theorem N6</term> (The Isosceles Triangle Theorem). If two
+    sides of a triangle are congruent, then the angles opposite those
+    sides are congruent.
+  </p>
+  <p>
+    <term>Theorem N7</term> (The Perpendicular Bisector Equidistance
+    Theorem). A point <m>P</m> lies on the perpendicular bisector of
+    <m>\overline{AB}</m> if and only if <m>PA = PB</m>.
+  </p>
+  <p>
+    <term>Theorem N8</term> (The Exterior Angle Theorem). The measure
+    of any exterior angle of a triangle is greater than the measure of
+    either of the nonadjacent interior angles of the triangle.
+  </p>
+
+  <p>
+    Our work in today's DP has proved the following theorem:
+  </p>
+  <p>
+    <term>Theorem N9</term> (ASA Triangle Congruence Criterion). If
+    two angles and the included side of one triangle are congruent to
+    the corresponding parts of a second triangle, then the triangles
+    are congruent.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work with 2-3 peers at the whiteboard to prove the
+        <em>AAS</em> congruence criterion:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N10</term> (AAS Triangle Congruence
+          Criterion). If two angles and the side opposite one of them
+          in one triangle are congruent to the corresponding parts of
+          a second triangle, then the triangles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work with 2-3 peers at the whiteboard to prove the
+        <em>converse</em> of the Isosceles Triangle Theorem:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N11</term> (Converse of Isosceles Triangle
+          Theorem). If two <alert>angles</alert> of a triangle are
+          congruent, then the <alert>sides</alert> opposite those
+          angles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        Which of the following do you think we should use as the
+        definition of the term <em>isosceles triangle</em>? Why?
+        <ul>
+          <li>
+            <p>
+              A triangle is <em>isosceles</em> provided that it has
+              two congruent sides.
+            </p>
+          </li>
+          <li>
+            <p>
+              A triangle is <em>isosceles</em> provided that it has
+              two congruent angles.
+            </p>
+          </li>
+          <li>
+            <p>
+              A triangle is <em>isosceles</em> provided that it has
+              two congruent sides and two congruent angles.
+            </p>
+          </li>
+        </ul>
+      </p>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <ul>
+      <li>
+        <p>
+          future seating
+        </p>
+      </li>
+      <li>
+        <p>
+          Proof #1 feedback soon
+        </p>
+      </li>
+      <li>
+        <p>
+          For Thursday, 2/5
+        </p>
+      </li>
+    </ul>
+  </p>
+</handout>

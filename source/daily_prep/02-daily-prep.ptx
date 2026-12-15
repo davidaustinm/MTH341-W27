@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-02">
+  <title>Daily Prep for Tuesday, 1.20</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 60 minutes to responding to the questions in
+            Section 0.1, Fo-Fe Geometry Revisited, which are based on
+            our in-class meeting on Thursday 1.15.
+          </p>
+        </li>
+        <li>
+          <p>
+            Devote up to 90 minutes to reading the provided background
+            information and responding to the questions in Section
+            0.2, Euclid's Starting Points and Some Axioms for Neutral
+            Geometry.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Fo-Fe Geometry Revisited</title>
+    <p>
+      As a reminder, here are the axioms for <q>Fo-Fe Geometry</q>:
+    </p>
+    <blockquote>
+      <p>
+        Axiom Fo-Fe 1. <em>There are exactly four Fos.</em>
+      </p>
+      <p>
+        Axiom Fo-Fe 2. <em>Given any two distinct Fos, there exists
+        exactly one Fe on which both Fos lie.</em>
+      </p>
+      <p>
+        Axiom Fo-Fe 3. <em>Every Fe is on exactly two Fos.</em>
+      </p>
+    </blockquote>
+    <p>
+      In addition, we continue to interpret a <q>Fo</q> as a piece of
+      string and a <q>Fe</q> as a paper clip; <q>on</q> means the Fe
+      is attached to the Fo.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        Choose one result from Fo-Fe Geometry that you conjectured and
+        discussed with your table in class on Thursday 1.15, but that
+        we did not discuss as a full class. State that result as a
+        theorem and prove it.
+      </p>
+    </statement>
+    <solution component="02">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        Now, recall the similar axioms from Fe-Fo Geometry:
+      </p>
+      <blockquote>
+        <p>
+          Axiom Fe-Fo 1. <em>There are exactly four Fes.</em>
+        </p>
+        <p>
+          Axiom Fe-Fo 2. <em>Given any two distinct Fes, there exists
+          exactly one Fo on which both Fes lie.</em>
+        </p>
+        <p>
+          Axiom Fe-Fo 3. <em>Every Fo has exactly two Fes on it.</em>
+        </p>
+      </blockquote>
+      <p>
+        How are theorems in Fe-Fo Geometry similar to those we
+        establish in Fo-Fe Geometry? What important role do the
+        undefined terms play in this comparison of the two geometries?
+        Explain.
+      </p>
+    </statement>
+    <solution component="02">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <paragraphs>
+    <title>
+      Euclid's Starting Points and Some Axioms for Neutral Geometry
+    </title>
+    <p>
+      Plane geometry is really the first area of mathematics that used
+      the axiomatic method, and much of the credit for that approach
+      is due to Euclid (c. 300 BCE). To begin, let's consider Euclid's
+      starting points.
+    </p>
+    <p>
+      <term>Euclid's Definitions, Common Notions, and Axioms:</term>
+      <dl>
+        <li>
+          <title>Definition 1.</title>
+          <p>
+            A <em>point</em> is that which has no part.
+          </p>
+        </li>
+        <li>
+          <title>Definition 2.</title>
+          <p>
+            A <em>line</em> is breadthless length.
+          </p>
+        </li>
+        <li>
+          <title>Notion 1.</title>
+          <p>
+            Things that equal the same thing also equal one another.
+          </p>
+        </li>
+        <li>
+          <title>Notion 2.</title>
+          <p>
+            If equals are added to equals, then the wholes are equal.
+          </p>
+        </li>
+        <li>
+          <title>Notion 3.</title>
+          <p>
+            If equals are subtracted from equals, then the remainders
+            are equal.
+          </p>
+        </li>
+        <li>
+          <title>Notion 4.</title>
+          <p>
+            Things that coincide with one another equal one another.
+          </p>
+        </li>
+        <li>
+          <title>Notion 5.</title>
+          <p>
+            The whole is greater than the part.
+          </p>
+        </li>
+        <li>
+          <title>Axiom 1.</title>
+          <p>
+            To draw a straight line from any point to any point.
+          </p>
+        </li>
+        <li>
+          <title>Axiom 2.</title>
+          <p>
+            To produce a finite straight line continuously in a
+            straight line.
+          </p>
+        </li>
+        <li>
+          <title>Axiom 3.</title>
+          <p>
+            To describe a circle with any center and radius.
+          </p>
+        </li>
+        <li>
+          <title>Axiom 4.</title>
+          <p>
+            That all right angles equal one another.
+          </p>
+        </li>
+        <li>
+          <title>Axiom 5.</title>
+          <p>
+            That, if a straight line falling on two straight lines
+            makes the interior angles on the same side less than two
+            right angles, the two straight lines, if produced
+            indefinitely, meet on that side on which are the angles
+            less than the two right angles.
+          </p>
+        </li>
+      </dl>
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What do you think of Euclid's first two definitions? What do
+        you think Euclid didn't realize?
+      </p>
+    </statement>
+    <solution component="02">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What are two observations or reactions you have in response to
+        Euclid's Common Notions and Axioms?
+      </p>
+    </statement>
+    <solution component="02">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    While Euclid's work was incredibly impressive and much of it
+    persists in its current form to this day, one of the shortcomings
+    of his approach was that he implicitly assumed some key things
+    that he didn't write down. Mathematicians have worked hard in the
+    centuries since Euclid to make our assumptions more rigorous and
+    precise, and we will definitely leverage that work. There are also
+    some incredibly sophisticated ideas that impact axiom systems,
+    proven by Kurt Gödel and others, with Gödel's proof of his
+    <q>incompleteness theorem</q> occurring around 1930, that we'll
+    discuss briefly in class.
+  </p>
+  <p>
+    In what follows next, you'll start to learn about the undefined
+    terms, some early definitions, and a few of the axioms we will use
+    in our study of plane geometry. Begin by reading the following
+    carefully.
+  </p>
+  <p>
+    <term>Undefined Terms:</term> <em>point</em>, <em>line</em>,
+    <em>on</em>.
+  </p>
+  <p>
+    <term>The first 5 axioms of Neutral Geometry:</term>
+    <dl>
+      <li>
+        <title>Axiom 1.</title>
+        <p>
+          There are at least three non-collinear points in the plane.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 2.</title>
+        <p>
+          Given any two distinct points, there is exactly one line on
+          which both points lie.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 3.</title>
+        <p>
+          (The Distance Postulate) Given any two distinct points,
+          there corresponds a unique positive real number which we
+          call the <em>distance</em> between the points.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 4.</title>
+        <p>
+          (The Ruler Postulate) The points of any line can be put
+          into one-to-one correspondence with the real numbers in such
+          a way that the distance between any two points on the line
+          is the absolute value of the difference of the corresponding
+          real numbers.
+        </p>
+      </li>
+      <li>
+        <title>Axiom 5.</title>
+        <p>
+          (The Plane Separation Postulate) Given a line <m>l</m>, the
+          points in the plane which do not lie on the line form two
+          sets (called <em>half-planes</em>) each of which is
+          convex<fn>A set is <em>convex</em> if for any two points in
+          the set, <m>P</m> and <m>Q</m>, the line segment
+          <m>\overline{PQ}</m> is fully contained in the set.</fn>.
+          Moreover, if a point <m>P</m> is in one set and <m>Q</m> in
+          the other, then the line segment <m>\overline{PQ}</m>
+          intersects <m>l</m>.
+        </p>
+      </li>
+    </dl>
+  </p>
+  <p>
+    <term>Definitions:</term>
+    <dl>
+      <li>
+        <title>Def 1.</title>
+        <p>
+          The collection of all points and lines that we consider in
+          this geometry is called <em>the plane</em>.
+        </p>
+      </li>
+      <li>
+        <title>Def 2.</title>
+        <p>
+          A point <m>C</m> is said to lie <em>between</em> points
+          <m>A</m> and <m>B</m> (denoted <m>A</m>-<m>C</m>-<m>B</m>)
+          if <m>A,B,C</m> are distinct and
+          <m>d(A,B) = d(A,C) + d(C,B)</m>. We often denote the
+          distance between <m>A</m> and <m>B</m> simply as <m>AB</m>
+          (rather than <m>d(A,B)</m>).
+        </p>
+      </li>
+      <li>
+        <title>Def 3.</title>
+        <p>
+          A <em>line segment</em> <m>\overline{AB}</m> is the subset
+          of the unique line passing through <m>A</m> and <m>B</m>
+          that consists of the two endpoints (<m>A</m> and <m>B</m>)
+          and all the points of the line that lie between the two
+          endpoints.
+        </p>
+      </li>
+    </dl>
+  </p>
+
+  <exercise workspace="3in">
+    <statement>
+      <p>
+        For each of The Ruler Postulate (Axiom 4) and The Plane
+        Separation Postulate (Axiom 5), draw a picture that represents
+        what the axiom is saying, and write 2-3 sentences in your own
+        words that explain your understanding of each axiom.
+      </p>
+    </statement>
+    <solution component="02">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        We make the following definition and then consider a theorem
+        statement.
+      </p>
+      <blockquote>
+        <p>
+          <term>Def 4.</term> Two line segments are congruent if and
+          only if the distances between their respective endpoints are
+          equal. In notation, we write that
+          <m>\overline{AB} \cong \overline{CD}</m> if and only if
+          <m>AB = CD</m>.
+        </p>
+      </blockquote>
+      <blockquote>
+        <p>
+          <term>Theorem.</term> Every line segment has a unique
+          midpoint.
+        </p>
+      </blockquote>
+    </introduction>
+    <task workspace="0.75in">
+      <statement>
+        <p>
+          How should we define the term
+          <q><em>midpoint of a line segment</em></q>?
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Using only Axioms 1-5 (stated above), strive to give a
+          convincing argument that every line segment has a midpoint
+          and that midpoint is unique. Clearly identify any time you
+          use one of the axioms in your reasoning by citing it by
+          number.
+        </p>
+      </statement>
+      <solution component="02">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

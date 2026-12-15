@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-26">
+  <title>Euclidean Geometry: Pythagoras</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: building squares from a right
+            triangle
+          </p>
+        </li>
+        <li>
+          <p>
+            The Pythagorean Theorem
+          </p>
+        </li>
+        <li>
+          <p>
+            Next week: last week of the semester, preparing for the
+            final exam
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.4in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-26-pyth-1">
+      <xi:include href="prefigure/pyth-1.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What are two different ways to think about the area of the
+        figure we developed in today's Daily Prep?
+      </p>
+    </statement>
+    <solution component="26">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Our work in today's Daily Prep proves the following theorem.
+  </p>
+  <p>
+    <term>Theorem E45</term> (The Pythagorean Theorem). If
+    <m>\triangle ABC</m> is a right triangle with legs of length
+    <m>a</m> and <m>b</m> and hypotenuse of length <m>c</m>, then
+    <m>a^2 + b^2 = c^2</m>.
+  </p>
+  <p>
+    One of the amazing things about the Pythagorean Theorem is that it
+    can be proven in many different ways. In the following activities,
+    we explore two of them.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Let right triangle <m>\triangle ABC</m> be given with
+        hypotenuse <m>\overline{AB}</m>. Construct an altitude from
+        vertex <m>C</m> to the hypotenuse; call the foot of the
+        altitude <m>X</m>.
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-26-pyth-2">
+          <xi:include href="prefigure/pyth-2.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Explain why the three triangles that are present are similar
+          to one another; be certain to carefully state the order of
+          their vertices to reflect the correspondences needed for
+          similarity.
+        </p>
+      </statement>
+      <solution component="26">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <introduction>
+        <p>
+          Let <m>c = AB</m>, <m>a = CB</m>, and <m>b = AC</m>. Assume
+          that <m>b \lt a</m>.
+        </p>
+      </introduction>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            Explain why <m>\frac{c}{a} = \frac{a}{BX}</m>.
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            Explain why <m>\frac{c}{b} = \frac{b}{AX}</m>.
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            How can you use your two most recent equations to prove
+            the desired result about <m>a^2 + b^2</m>?
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Let right triangle <m>\triangle ABC</m> be given with
+        hypotenuse <m>\overline{AB}</m> having length <m>c</m>, and
+        with legs such that <m>a = CB</m> and <m>b = AC</m>; also,
+        assume that <m>b \lt a</m>.
+      </p>
+      <p>
+        Construct lines through <m>A</m> and <m>B</m> perpendicular to
+        <m>\overline{AB}</m>; on the one through <m>A</m>, construct
+        point <m>X</m> such that <m>XA = c</m>; similarly through
+        <m>B</m>, construct point <m>Y</m> such that <m>YB = c</m>.
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-26-pyth-3">
+          <xi:include href="prefigure/pyth-3.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          What can you prove about quadrilateral <m>ABYX</m>? Explain.
+        </p>
+      </statement>
+      <solution component="26">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <introduction>
+        <p>
+          Now, do the following constructions:
+          <ul>
+            <li>
+              <p>
+                Construct point <m>P</m> on <m>\overline{CB}</m> such
+                that <m>C-P-B</m> and <m>PB = b</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Construct <m>\overline{PY}</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Construct point <m>Q</m> on <m>\overline{PY}</m> such
+                that <m>P-Q-Y</m> and <m>QY = b</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Construct <m>\overline{QX}</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Extend <m>\overline{AC}</m> until it intersects
+                <m>\overline{QX}</m> and call the point of
+                intersection <m>R</m>.
+              </p>
+            </li>
+          </ul>
+        </p>
+      </introduction>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            What can you prove about the three new triangles
+            (<m>\triangle BPY</m>, <m>\triangle YQX</m>, and
+            <m>\triangle XRA</m>) that you've constructed?
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="0.5in">
+        <statement>
+          <p>
+            What can you prove about quadrilateral <m>CPQR</m>?
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            How does your work provide an alternate proof to the
+            Pythagorean Theorem?
+          </p>
+        </statement>
+        <solution component="26">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <p>
+    For Tuesday, 4/21: What to Expect for the Final Exam
+  </p>
+</handout>

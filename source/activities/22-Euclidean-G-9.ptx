@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-22">
+  <title>
+    Building Euclidean Geometry: concurrency and collinearity
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: the orthocenter of a triangle
+          </p>
+        </li>
+        <li>
+          <p>
+            A spectacular result that combines concurrency and
+            collinearity
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 4/9: special instructions
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.25in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-22-orthocenter-2">
+      <xi:include href="prefigure/orthocenter-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Key related ideas:
+  </p>
+  <p>
+    <term>Theorem E13</term> (Concurrency of Perpendicular Bisectors).
+    In any triangle, the perpendicular bisectors of its three sides
+    are concurrent at a point called the <em>circumcenter</em>. The
+    circumcenter is the center of the unique circle that passes
+    through all three vertices of the triangle.
+  </p>
+  <p>
+    <term>Theorem E14</term> (Concurrency of Medians). In any
+    triangle, the medians are concurrent at a point called the
+    <em>centroid</em>. Moreover, the centroid lies <m>\frac{2}{3}</m>
+    of the way along any median from the chosen vertex.
+  </p>
+
+  <p>
+    Today's Daily Prep establishes our latest result:
+  </p>
+  <p>
+    <term>Theorem E38</term> (Concurrency of Altitudes). In any
+    triangle, the altitudes are concurrent at a point called the
+    <em>orthocenter</em>. Moreover, the circumcenter of any triangle
+    is also the orthocenter of its medial triangle.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        We are going to work collectively so that each of us
+        constructs three special points of a triangle: the
+        circumcenter, the centroid, and the orthocenter. To do so, we
+        complete the following steps:
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          Construct a triangle in GeoGebra.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Construct its circumcenter. Remember that this is the point
+          at which the perpendicular bisectors intersect, and we only
+          need to use <em>two</em> perpendicular bisectors to find
+          this point. Label this point <m>S</m> and then hide the
+          perpendicular bisectors you used to create the point.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Construct the centroid, the point at which the medians
+          intersect. Label this point <m>M</m> and hide the lines you
+          used to create it.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Construct the orthocenter, the point at which the altitudes
+          intersect. Label this point <m>H</m> and then hide the
+          altitudes you used to create the point.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Construct the segment <m>\overline{HS}</m> joining the
+          circumcenter and orthocenter.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Be sure to save your construction so you can reference it
+          later.
+        </p>
+        <p>
+          <em>What do you notice as you move one or more of the points
+          in your triangle?</em>
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our figure might now look something like this:
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-22-euler-line-0">
+      <xi:include href="prefigure/euler-line-0.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    Our construction in GeoGebra suggests the following theorem, which
+    we will now work to prove:
+  </p>
+  <p>
+    <term>Theorem E39</term> (The Euler line). In any triangle, the
+    circumcenter <m>S</m>, centroid <m>M</m>, and orthocenter <m>H</m>
+    are collinear and satisfy <m>H-M-S</m>. Moreover, <m>HM = 2MS</m>.
+  </p>
+
+  <exercise>
+    <task workspace="1in">
+      <title>Step 1</title>
+      <statement>
+        <p>
+          Hide the orthocenter and the Euler line (segment) in your
+          preceding figure. Now, construct
+          <m>\overleftrightarrow{SM}</m> as well as three other line
+          segments: the altitude from <m>B</m> to
+          <m>\overline{AC}</m>, the median from <m>B</m> to
+          <m>\overline{AC}</m>, and the perpendicular bisector of
+          <m>\overline{AC}</m>. Let <m>X</m> denote the midpoint of
+          <m>\overline{AC}</m>. Once you do so, your figure should
+          look something like this:
+        </p>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-22-euler-line-1">
+            <xi:include href="prefigure/euler-line-1.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          Let <m>P</m> be the point where
+          <m>\overleftrightarrow{SM}</m> intersects the altitude from
+          <m>B</m>. Our ultimate goal is to show that <m>P</m> is in
+          fact the orthocenter of the triangle.
+        </p>
+        <p>
+          Prove that <m>\frac{PM}{MS} = 2</m>.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2in">
+      <title>Step 2</title>
+      <statement>
+        <p>
+          Hide everything but <m>S</m>, <m>M</m>, and
+          <m>\overleftrightarrow{SM}</m> in your preceding figure.
+          Now, construct three additional line segments: the altitude
+          from <m>A</m> to <m>\overline{BC}</m>, the median from
+          <m>A</m> to <m>\overline{BC}</m>, and the perpendicular
+          bisector of <m>\overline{BC}</m>. Let <m>Y</m> denote the
+          midpoint of <m>\overline{BC}</m>. Once you do so, your
+          figure should look something like this:
+        </p>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-22-euler-line-2">
+            <xi:include href="prefigure/euler-line-2.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          Let <m>Q</m> be the point where
+          <m>\overleftrightarrow{SM}</m> intersects the altitude from
+          <m>A</m>. Our ultimate goal is to show that <m>Q</m> is in
+          fact the orthocenter of the triangle.
+        </p>
+        <p>
+          Prove that <m>\frac{QM}{MS} = 2</m>.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <title>Step 3</title>
+      <statement>
+        <p>
+          Why must <m>P</m> and <m>Q</m> be the same point? And why
+          then must that single point be the orthocenter of
+          <m>\triangle ABC</m>? Explain.
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <title>To explore in GeoGebra</title>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you say about the Euler line in the case where
+          <m>\triangle ABC</m> is a right triangle? What is surprising
+          or unusual about one or more of the special points of the
+          triangle in this case?
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you say about the Euler line in the case where
+          <m>\triangle ABC</m> is isosceles? Where does the incenter
+          of the triangle lie in this situation?
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you say about the Euler line in the case where
+          <m>\triangle ABC</m> is equilateral?
+        </p>
+      </statement>
+      <solution component="22">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    For Thursday, 4/9: DP handout + discussion of how class will
+    operate while I'm away
+  </p>
+</handout>

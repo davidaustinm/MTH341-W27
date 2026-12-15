@@ -1,0 +1,48 @@
+<prefigure xmlns="https://prefigure.org"
+           label="11-180">
+  <diagram dimensions="(650,373)" margins="5">
+    <coordinates bbox="(0,0,6.50,3.73)">
+      <definition>B=(0.31,0.70)</definition>
+      <definition>A=(1.82,3.16)</definition>
+      <definition>C=(4.11,0.70)</definition>
+      <!-- D on ray BC beyond C, so that B-C-D -->
+      <definition>D=(6.10,0.70)</definition>
+      <!-- point s units from P along the bisector of angle QPR -->
+      <definition>
+        mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+      </definition>
+
+      <!-- interior angles 1, 2, 3 and exterior angle 4 -->
+      <arc points="(B,A,C)" radius="0.6" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <arc points="(C,B,A)" radius="0.7" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <arc points="(A,C,B)" radius="0.7" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <arc points="(D,C,A)" radius="0.7" sector="yes"
+           fill="lightyellow" stroke="none"/>
+      <arc points="(B,A,C)" radius="0.6" stroke="dimgray"/>
+      <repeat parameter="r in (0.63,0.7)">
+        <arc points="(C,B,A)" radius="r" stroke="dimgray"/>
+      </repeat>
+      <repeat parameter="r in (0.56,0.63,0.7)">
+        <arc points="(A,C,B)" radius="r" stroke="dimgray"/>
+      </repeat>
+      <arc points="(D,C,A)" radius="0.7" stroke="dimgray" arrows="1"/>
+
+      <line endpoints="(A,B)" stroke="darkslategray"/>
+      <line endpoints="(A,C)" stroke="darkslategray"/>
+      <line endpoints="(B,D)" stroke="darkslategray"/>
+
+      <label anchor="mid(A,B,C,0.4)"><m>1</m></label>
+      <label anchor="mid(B,C,A,0.45)"><m>2</m></label>
+      <label anchor="mid(C,A,B,0.35)"><m>3</m></label>
+      <label anchor="mid(C,D,A,0.4)"><m>4</m></label>
+
+      <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="south"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="south"><m>C</m></point>
+      <point p="D" fill="royalblue" alignment="south"><m>D</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

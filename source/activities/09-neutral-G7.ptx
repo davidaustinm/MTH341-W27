@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-09">
+  <title>More Neutral Geometry (Day 7)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry: thinking about
+            parallel lines
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 2/17
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    Notes on presentations
+  </p>
+
+  <p>
+    We now use the ideas in today's DP to prove the important
+    Alternate Interior Angle Theorem.
+  </p>
+  <p>
+    <term>Theorem N19</term> (Alternate Interior Angle Theorem: AIAT).
+    For any two lines <m>l</m> and <m>m</m> that are intersected by
+    any transversal <m>t</m>, if a pair of the resulting alternate
+    interior angles is congruent, then the lines <m>l</m> and <m>m</m>
+    are parallel.
+  </p>
+  <p workspace="1in">
+    <em>Proof</em>.
+  </p>
+
+  <p workspace="2in">
+    Three key kinds of angles are created by a transversal that
+    intersects two lines: <em>alternate interior</em>,
+    <em>corresponding</em>, and <em>same side interior</em> angles.
+  </p>
+
+  <exercise>
+    <introduction>
+      <p>
+        Working with peers at the whiteboard, prove one or more of the
+        following results, as directed.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <term>Theorem N20.</term> If two lines <m>l</m> and <m>m</m>
+          are perpendicular to the same line <m>t</m>, then <m>l</m>
+          and <m>m</m> are parallel.
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <term>Theorem N21.</term> If two lines <m>l</m> and <m>m</m>
+          are intersected by a transversal <m>t</m> in such a way that
+          a pair of corresponding angles are congruent, then <m>l</m>
+          and <m>m</m> are parallel.
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <term>Theorem N22.</term> If two lines <m>l</m> and <m>m</m>
+          are intersected by a transversal <m>t</m> in such a way that
+          a pair of same side interior angles are supplementary, then
+          <m>l</m> and <m>m</m> are parallel.
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p workspace="1in">
+    <term>Theorem N23.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists at least one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+
+  <p>
+    For Tuesday, 2/17
+  </p>
+</handout>

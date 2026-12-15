@@ -1,0 +1,30 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(499,408)" margins="5">
+  <coordinates bbox="(0,0,4.99,4.08)">
+    <definition>B=(1.85,3.63)</definition>
+    <definition>A=(0.69,0.61)</definition>
+    <definition>C=(4.32,0.61)</definition>
+    <!-- D on AB with A-D-B; E where the parallel to AC meets BC -->
+    <definition>D=A+0.28*(B-A)</definition>
+    <definition>E=line_line(parallel_through(D,A,C),(B,C))</definition>
+    <!-- G is the foot of the perpendicular from D to BC -->
+    <definition>G=foot(D,B,C)</definition>
+
+    <polygon points="(D,B,E)" closed="yes" fill="lavender"
+             stroke="steelblue"/>
+    <polygon points="(C,D,E)" closed="yes" fill="mistyrose"
+             stroke="rosybrown"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(D,B)" stroke="steelblue"/>
+    <line endpoints="(B,E)" stroke="steelblue"/>
+    <line endpoints="(D,G)" stroke="darkslategray" dash="5 4"/>
+    <angle-marker points="(B,G,D)" radius="10"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="nw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="nw"><m>D</m></point>
+    <point p="E" fill="mediumpurple" alignment="ne"><m>E</m></point>
+    <point p="G" fill="mediumpurple" alignment="ne"><m>G</m></point>
+  </coordinates>
+</diagram>

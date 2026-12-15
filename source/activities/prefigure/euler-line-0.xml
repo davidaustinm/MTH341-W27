@@ -1,0 +1,22 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(580,435)" margins="5">
+  <coordinates bbox="(0,0,5.80,4.35)">
+    <!-- orthocenter H, centroid M, circumcenter S -->
+    <definition>A=(0.62,0.59)</definition>
+    <definition>B=(1.95,3.94)</definition>
+    <definition>C=(5.29,0.59)</definition>
+    <definition>H=orthocenter(A,B,C)</definition>
+    <definition>M=centroid(A,B,C)</definition>
+    <definition>S=circumcenter(A,B,C)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(H,S)" stroke="red"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="H" fill="red" alignment="north"><m>H</m></point>
+    <point p="M" fill="red" alignment="north"><m>M</m></point>
+    <point p="S" fill="red" alignment="ne"><m>S</m></point>
+  </coordinates>
+</diagram>

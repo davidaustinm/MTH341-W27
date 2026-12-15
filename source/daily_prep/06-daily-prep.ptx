@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-06">
+  <title>Daily Prep for Thursday, 2.05</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Continued work in Neutral Geometry: more congruence criteria for
+      triangles
+    </title>
+    <p>
+      Recall Axiom 10 (SAS): <em>If two sides and the included angle
+      of a triangle are congruent to the corresponding parts of a
+      second triangle, then the triangles are congruent.</em>
+    </p>
+    <p>
+      SAS is the only triangle congruence criterion that we assume;
+      all of the others we can deduce (that is, prove) as a result of
+      SAS, other axioms, and other theorems we have proven to date.
+      For instance, in class on Tuesday, 2/3, we will have established
+      ASA:
+    </p>
+    <p>
+      <term>Theorem N9</term> (ASA). If two angles and the included
+      side of one triangle are congruent to the corresponding parts of
+      a second triangle, then the triangles are congruent.
+    </p>
+    <p>
+      In addition, we did some preliminary work on AAS in our 2/3
+      class meeting. The first task in today's DP is to formally prove
+      AAS.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Write a formal proof of Theorem N11 (AAS). Remember that at
+        <url href="https://gvsu.edu/s/3vj">gvsu.edu/s/3vj</url>
+        there's a Google doc that includes photos of work we do on the
+        board during class.
+      </p>
+      <p>
+        <term>Theorem N11</term> (AAS). If two angles and the side
+        opposite one of them in one triangle are congruent to the
+        corresponding parts of a second triangle, then the triangles
+        are congruent.
+      </p>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Next, we are going to start exploring another possible congruence
+    criterion.
+  </p>
+  <p>
+    Suppose that we have <m>\triangle ABC</m> and
+    <m>\triangle EFG</m> and we know that two sides and the angle
+    opposite one of them are congruent. In particular, suppose we know
+    that <m>\overline{AC} \cong \overline{EG}</m>,
+    <m>\overline{CB} \cong \overline{GF}</m>, and
+    <m>\angle CBA \cong \angle GFE</m>, as pictured below; assume that
+    the figure is accurate and drawn to scale.
+  </p>
+  <image width="70%">
+    <xi:include href="prefigure/06-SSA.xml"/>
+  </image>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        Are <m>\triangle ABC</m> and <m>\triangle EFG</m> congruent?
+        Why or why not? Explain.
+      </p>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    A <em>circle</em> is defined to be the set of all points that lie
+    a fixed distance, say <m>r</m> (the radius), from a single point
+    (the center).
+  </p>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        In the lefthand triangle above, sketch the circle centered at
+        <m>C</m> whose radius is <m>CA</m>. How does this circle help
+        explain the phenomenon observed in <m>\triangle ABC</m> and
+        <m>\triangle EFG</m> above? Discuss.
+      </p>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Is the following conjecture a theorem or not? Explain.
+      </p>
+      <blockquote>
+        <p>
+          <term>Conjecture.</term> If two sides and the angle opposite
+          one of them in one triangle are congruent to the
+          corresponding parts of a second triangle, then the triangles
+          are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="06">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

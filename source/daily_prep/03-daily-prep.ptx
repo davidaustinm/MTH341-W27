@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-03">
+  <title>Daily Prep for Tuesday, 1.27</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 90 minutes working on this assignment. If you
+            have worked for 90 minutes and don't finish, just write
+            <q>I worked for 90 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Continued work in Neutral Geometry</title>
+    <p>
+      At the end of class on Thursday 1.22, we discussed the
+      following:
+    </p>
+    <p>
+      <term>Def 15.</term> When two distinct lines intersect at a
+      point, four angles are formed; the angles opposite one another
+      are called <em>vertical angles</em>.
+    </p>
+    <image width="50%">
+      <xi:include href="prefigure/03-vertical-angles.xml"/>
+    </image>
+    <p>
+      <term>Theorem N3</term> (The Vertical Angle Theorem). Vertical
+      angles are congruent.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Write a complete proof of the Vertical Angle Theorem, Theorem
+        N3. Complete your handwritten work below, writing in your best
+        <q>Math 210 style</q>.
+      </p>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    In our upcoming class meeting on Tuesday, 1.27, we will begin
+    proving some theorems about triangles, ones that rely particularly
+    on notions of congruence. Recall how we have defined what it means
+    for segments and angles to be <em>congruent</em>:
+  </p>
+  <blockquote>
+    <p>
+      <term>Def 4.</term> Two line segments are <em>congruent</em> if
+      and only if the distances between their respective endpoints are
+      equal. In notation, we write that
+      <m>\overline{AB} \cong \overline{CD}</m> if and only if
+      <m>AB = CD</m>.
+    </p>
+    <p>
+      <term>Def 9.</term> Two angles are <em>congruent</em> if and
+      only if their measures are equal. In notation, we write that
+      <m>\angle ABC \cong \angle DEF</m> if and only if
+      <m>m \angle ABC = m \angle DEF</m>.
+    </p>
+  </blockquote>
+  <p>
+    In addition, consider Axiom 10 from Neutral Geometry, which we
+    have not yet discussed nor used:
+  </p>
+  <blockquote>
+    <p>
+      <term>Axiom 10.</term> (SAS) If two sides and the included angle
+      of a triangle are congruent to the corresponding parts of a
+      second triangle, then the triangles are congruent.
+    </p>
+  </blockquote>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        How should we define the phrase
+        <q><em>Two triangles are congruent</em></q>? In your own
+        words, write to complete the following definition:
+      </p>
+      <p>
+        We say that <em>two triangles are congruent</em> provided that
+      </p>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        Sketch a labeled diagram that demonstrates how you interpret
+        Axiom 10 (SAS), and write a couple of careful sentences to
+        explain what this axiom means to you.
+      </p>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Consider the following situation, and then respond to the
+        provided prompts.
+      </p>
+      <p>
+        Suppose we know that <m>\triangle ABC</m> has the property
+        that <m>AB = BC</m>.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Draw (and label) three different triangles that have this
+          property. For instance, one might be <q>tall and skinny</q>,
+          while another one might be <q>short and wide</q>.
+        </p>
+      </statement>
+      <solution component="03">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Choose one of your three diagrams, and construct the angle
+          bisector of <m>\angle ABC</m> (that is, draw the angle
+          bisector on your chosen figure); let <m>X</m> denote the
+          point where the angle bisector meets side
+          <m>\overline{AC}</m>.
+        </p>
+      </statement>
+      <solution component="03">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you prove about the resulting figure? (There are
+          lots of things you can say here; say and justify as many as
+          you can.)
+        </p>
+      </statement>
+      <solution component="03">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

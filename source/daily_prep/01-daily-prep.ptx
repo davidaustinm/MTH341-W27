@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-01">
+  <title>Daily Prep for Thursday, 1.15</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 90 minutes to reading and responding to the
+            questions in Section 0.1, Axiomatic systems and a new
+            geometry.
+          </p>
+        </li>
+        <li>
+          <p>
+            Devote up to 60 minutes to responding to the other
+            questions posted on Blackboard that are part of the Daily
+            Prep for Thursday 1.15.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked (this will be a prompt in the
+            Blackboard submission).
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Axiomatic systems and a new geometry</title>
+    <p>
+      In our next meeting, we will start to consider some of the
+      foundational aspects of geometry. One of these is the notion of
+      an <em>axiomatic system</em> and the key role that
+      mathematicians eventually realized that axioms play in the study
+      of any area of mathematics. There are four components to an
+      axiomatic system: <em>undefined terms</em>,
+      <em>definitions</em>, <em>axioms</em>, and <em>theorems</em>.
+    </p>
+    <p>
+      In more detail, an axiomatic system consists of four components:
+      <ol>
+        <li>
+          <p>
+            An <em>undefined term</em> is a word that we intentionally
+            don't define, but that we interpret through a model that
+            we develop.
+          </p>
+        </li>
+        <li>
+          <p>
+            A <em>defined term</em> is a word that we describe using
+            familiar language, other defined terms, and/or undefined
+            terms.
+          </p>
+        </li>
+        <li>
+          <p>
+            An <em>axiom</em> is a statement we accept as true and
+            without proof. Such a statement can involve defined and/or
+            undefined terms.
+          </p>
+        </li>
+        <li>
+          <p>
+            A <em>theorem</em> is a statement that can be logically
+            deduced from the axioms and/or other theorems that have
+            been deduced (proven).
+          </p>
+        </li>
+      </ol>
+    </p>
+    <p>
+      For example, in familiar Euclidean geometry, <q>point</q>,
+      <q>line</q>, and <q>on</q> are undefined terms, and one of the
+      axioms is <q>any two points determine a unique line on which
+      both points lie.</q> You might also be familiar with some
+      results that can be proven from the axioms, such as the Vertical
+      Angle Theorem: <q>at the point where two lines intersect, the
+      angles opposite one another are congruent.</q> In the near
+      future, we'll consider a collection of axioms we'll use for
+      Euclidean geometry and start proving some basic theorems.
+    </p>
+    <p>
+      For this assignment and for class on Thursday, we are going to
+      focus on a simpler geometry. Consider the following geometry
+      that has the stated undefined terms and axioms.
+    </p>
+    <p>
+      The undefined terms are <q>Fe</q>, <q>Fo</q>, and <q>on</q>. We
+      will use a model to represent the geometry we consider and
+      interpret a <q>Fe</q> as a paper clip, a <q>Fo</q> as a piece of
+      string, and <q>on</q> as meaning that a paper clip is attached
+      to a piece of string. We can say either that
+      <q><m>\text{Fe}_1</m> lies on <m>\text{Fo}_2</m></q> or vice
+      versa that <q><m>\text{Fo}_2</m> lies on <m>\text{Fe}_1</m></q>.
+    </p>
+    <p>
+      Here are the axioms for the geometry, which we'll call
+      <q>Fe-Fo Geometry</q>, that we'll now consider:
+    </p>
+    <blockquote>
+      <p>
+        Axiom 1. <em>There are exactly four Fes.</em>
+      </p>
+      <p>
+        Axiom 2. <em>Given any two distinct Fes, there exists exactly
+        one Fo on which both Fes lie.</em>
+      </p>
+      <p>
+        Axiom 3. <em>Every Fo has exactly two Fes on it.</em>
+      </p>
+    </blockquote>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Questions</title>
+    <p>
+      Respond to the following questions on this or separate paper, as
+      briefly explained in the document that describes guidelines and
+      expectations for Daily Prep assignments. Scan and upload your
+      work to the corresponding Daily Prep assignment location on
+      Blackboard by 1 pm on the day the assignment is due.
+    </p>
+  </paragraphs>
+
+  <exercise>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Use the provided paper clips and pieces of string to build
+          at least one configuration satisfying the three axioms
+          above. Sketch a picture of the configuration you build.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Do you think that other configurations are possible? If yes,
+          show one; if not, write a sentence or two to say why.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        How many Fos are there in your configuration? Is there a way
+        to build another configuration with a different number of Fos?
+        What theorem does this suggest in this particular geometry?
+      </p>
+    </statement>
+    <solution component="01">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        Do you think the following is true or false in Fe-Fo Geometry?
+      </p>
+      <blockquote>
+        <p>
+          Given any Fo (labeled <m>m</m>) and any Fe not on <m>m</m>
+          (labeled <m>P</m>), there is another Fo that (a) has no Fe
+          in common with <m>m</m>, and (b) on which <m>P</m> lies.
+        </p>
+      </blockquote>
+      <p>
+        Commit to whether you think the statement is true or false,
+        and write 1-2 sentences to explain your thinking.
+      </p>
+    </statement>
+    <solution component="01">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Conjecture and attempt to prove the following theorem.
+      </p>
+      <p>
+        <term>Theorem FeFo1.</term> In Fe-Fo geometry, any Fe lies on
+        exactly <fillin/> Fos.
+      </p>
+      <p>
+        (Remember, a proof is simply a convincing argument. Strive to
+        develop an argument that you think will convince your peers in
+        class.)
+      </p>
+    </statement>
+    <solution component="01">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

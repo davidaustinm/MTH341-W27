@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-04">
+  <title>Daily Prep for Thursday, 1.29</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 90 minutes working on this assignment. If you
+            have worked for 90 minutes and don't finish, just write
+            <q>I worked for 90 minutes</q> wherever you stop working.
+            <term>Note:</term> Don't spend more than 45 minutes
+            working on Question #1; if you're not done with that
+            question after 45 minutes, stop where you are, and spend
+            up to 45 minutes on Questions #2 and #3.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard as part of your submission.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Continued work in Neutral Geometry</title>
+    <p>
+      In our class meeting on Tuesday, 1.27, we started working on the
+      forward direction of Theorem N7, the Perpendicular Bisector
+      Equidistance Theorem:
+    </p>
+    <blockquote>
+      <p>
+        <term>Theorem N7 (forward).</term> If a point <m>P</m> lies on
+        the perpendicular bisector of <m>\overline{AB}</m>, then
+        <m>PA = PB</m>.
+      </p>
+    </blockquote>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Write a formal proof of the forward direction of Theorem N7.
+      </p>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now let <m>\triangle ABC</m> be given, and extend side
+    <m>\overline{AC}</m> and construct a point <m>D</m> such that
+    <m>A-C-D</m>, as shown in the following image.
+  </p>
+  <image width="60%">
+    <xi:include href="prefigure/04-EAT-start.xml"/>
+  </image>
+  <p>
+    Do the following constructions and show/label them on the diagram
+    above:
+    <ul>
+      <li>
+        <p>
+          Construct the midpoint <m>E</m> of <m>\overline{BC}</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct ray <m>\overrightarrow{AE}</m>, and on that ray
+          identify point <m>F</m> such that <m>A-E-F</m> and
+          <m>\overline{AE} \cong \overline{EF}</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct line segment <m>\overline{CF}</m>.
+        </p>
+      </li>
+    </ul>
+  </p>
+
+  <exercise workspace="2.5in">
+    <statement>
+      <p>
+        Notice that this construction has led to several new
+        triangles. Which two triangles are congruent, and why? Clearly
+        identify the triangles and give a convincing argument.
+      </p>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    We define an <em>exterior angle</em> of a triangle as follows: Any
+    angle that is both supplementary and adjacent to an angle of a
+    triangle is called an <em>exterior angle</em>.
+  </p>
+  <p>
+    For example, in the figure above, <m>\angle BCD</m> is an exterior
+    angle of <m>\triangle ABC</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        How many other exterior angles does <m>\triangle ABC</m> have?
+        Show them in the figure below, and label each by name.
+      </p>
+      <image width="50%">
+        <xi:include href="prefigure/04-EAT-start-copy.xml"/>
+      </image>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

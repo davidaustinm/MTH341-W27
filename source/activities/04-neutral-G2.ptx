@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-04">
+  <title>More Neutral Geometry (Day 2)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations: Proving VAT
+            and thinking about isosceles triangles
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday 1/29
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    (Notes on presentations)
+  </p>
+
+  <p>
+    Some recent definitions (which are stated in full in our class
+    textbook, which is available on BB or directly from
+    <url href="https://gvsu.edu/s/3uu">gvsu.edu/s/3uu</url>):
+    <ul>
+      <li>
+        <p>
+          <term>Def 10.</term> <q>midpoint of a segment</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 11.</term> <q>Linear pair</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 12.</term> <q>Supplementary angles</q> (are
+          defined in Axiom 9)
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 13.</term> <q>Complementary angles</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 14.</term> <q>Angle bisector</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 15.</term> When two distinct lines intersect at a
+          point, four angles are formed; the angles opposite one
+          another are called <em>vertical angles</em>.
+        </p>
+      </li>
+    </ul>
+  </p>
+  <p>
+    Some recent theorems:
+    <ul>
+      <li>
+        <p>
+          <term>Theorem N1.</term> (i) Every line segment has a unique
+          midpoint. (ii) Every angle has a unique bisector.
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Theorem N2.</term> (i) Complements of the same angle
+          or of congruent angles are congruent. (ii) Supplements of
+          the same angle or of congruent angles are congruent.
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Theorem N3</term> (The Vertical Angle Theorem).
+          Vertical angles are congruent.
+        </p>
+      </li>
+    </ul>
+  </p>
+
+  <p>
+    <term>Theorem N4</term> (Pasch's Theorem). If a line <m>\ell</m>
+    intersects <m>\triangle PQR</m> at a point <m>S</m> such that
+    <m>P-S-Q</m>, then <m>\ell</m> intersects <m>\overline{PR}</m> or
+    <m>\overline{RQ}</m>.
+  </p>
+  <p workspace="4in">
+    <em>Proof</em>. (Working all together)
+  </p>
+
+  <p>
+    <term>Theorem N5</term> (The Crossbar Theorem). If <m>X</m> is a
+    point in the interior of <m>\triangle PQR</m>, then
+    <m>\overrightarrow{PX}</m> intersects <m>\overline{QR}</m> at a
+    point <m>Y</m> such that <m>Q-Y-R</m>.
+  </p>
+  <p workspace="1in">
+    <em>Picture</em>.
+  </p>
+  <p>
+    We will accept the Crossbar Theorem without proof since doing so
+    requires a detailed discussion of both <q>separation</q> and
+    <q>convexity</q> that don't shed a lot of insight and that are
+    beyond the scope of MTH 331.
+  </p>
+
+  <p workspace="1in">
+    <term>Def 16.</term> We say that two triangles are
+    <em>congruent</em> provided that
+  </p>
+
+  <exercise workspace="1.75in">
+    <statement>
+      <p>
+        We haven't yet used <term>Axiom 10</term> (SAS): <q>If two
+        sides and the included angle of a triangle are congruent to
+        the corresponding parts of a second triangle, then the
+        triangles are congruent.</q> If we use this axiom to conclude
+        two triangles are congruent, what else can we then conclude?
+      </p>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work at the board with 2-3 peers to establish an argument for
+        the following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N6</term> (The Isosceles Triangle Theorem). If
+          two sides of a triangle are congruent, then the angles
+          opposite those sides are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <term>Def 17.</term> Given a line segment <m>\overline{AB}</m>,
+    the segment's <em>perpendicular bisector</em> is the unique line
+    <m>\ell</m> that passes through the midpoint of
+    <m>\overline{AB}</m> and that forms an angle of <m>90^\circ</m>
+    with <m>\overline{AB}</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work at the board with 2-3 peers to establish an argument
+        <em>for the forward direction</em> of the following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N7</term> (The Perpendicular Bisector
+          Equidistance Theorem). A point <m>P</m> lies on the
+          perpendicular bisector of <m>\overline{AB}</m> if and only
+          if <m>PA = PB</m>.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="04">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

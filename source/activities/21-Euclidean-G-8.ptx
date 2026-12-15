@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-21">
+  <title>
+    Building Euclidean Geometry: inscribed angles in circles
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: inscribed angles
+          </p>
+        </li>
+        <li>
+          <p>
+            More theorems about circles
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 4/7
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.25in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-21-central-angle-circle-2">
+      <xi:include href="prefigure/central-angle-circle-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="0.25in">
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-21-circle-inscribed-angle">
+      <xi:include href="prefigure/circle-inscribed-angle.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Key recent ideas:
+  </p>
+  <p>
+    <term>Def 36.</term> Given a circle, any angle whose vertex is the
+    circle's center is called a <em>central angle</em> of the circle.
+  </p>
+  <p>
+    In addition, recall that the measure of a minor arc of a circle is
+    the same as the measure of the corresponding central angle. Now,
+    suppose that we have a circle with center <m>O</m> and diameter
+    <m>\overline{AC}</m>, as pictured above. Note that in the figure,
+    both <m>\angle AOB</m> and <m>\angle COB</m> are central angles.
+  </p>
+
+  <p>
+    Today's Daily Prep establishes two theorems:
+  </p>
+  <p>
+    <term>Theorem E34.</term> If <m>\overline{AC}</m> is a diameter of
+    a circle and <m>B</m> is any other point on the circle, then
+    <m>\triangle ABC</m> is a right triangle with hypotenuse
+    <m>\overline{AC}</m>.
+  </p>
+  <p>
+    <term>Theorem E35.</term> If <m>A</m>, <m>B</m>, and <m>C</m> are
+    points on a circle whose center is <m>O</m>, then the measure of
+    the inscribed angle <m>\angle ABC</m> is one half the measure of
+    the arc of the circle that the angle intercepts.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Consider a circle centered at <m>O</m>, and let points
+        <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m> lie on the circle.
+        The resulting quadrilateral, which we say is <q>inscribed in
+        the circle</q>, is called a <em>cyclic quadrilateral</em>.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-21-circle-cyclic">
+          <xi:include href="prefigure/circle-cyclic.xml"/>
+        </prefigure>
+      </image>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-21-circle-cyclic-use2">
+          <xi:include href="prefigure/circle-cyclic.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          What can you prove about the relationship between <m>m
+          \angle ABC</m> and <m>m \angle CDA</m>? What about the other
+          pair of <q>opposite</q> angles? State your result as a
+          theorem and prove it.
+        </p>
+      </statement>
+      <solution component="21">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you prove about the perpendicular bisectors of the
+          four sides of the quadrilateral? State your result as a
+          theorem and prove it.
+        </p>
+      </statement>
+      <solution component="21">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Consider a cyclic quadrilateral <m>ABCD</m> (that is, all four
+        vertices of the quadrilateral lie on a circle), and consider
+        the diagonals <m>\overline{AC}</m> and <m>\overline{BD}</m>.
+        Say the two diagonals intersect at <m>E</m>, as pictured
+        below, and note the vertical angles <m>\angle 1</m> and
+        <m>\angle 2</m> that are congruent.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-21-circle-two-chords">
+          <xi:include href="prefigure/circle-two-chords.xml"/>
+        </prefigure>
+      </image>
+      <p>
+        Prove that the measure of <m>\angle 1</m> is the average of
+        the measures of the two intercepted arcs <m>DYA</m> and
+        <m>CXB</m> on the circle.
+      </p>
+    </statement>
+    <solution component="21">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Working together</title>
+    <statement>
+      <p>
+        Now consider a quadrilateral <m>ABCD</m> with the property
+        that its opposite angles are supplementary. We will prove that
+        such a quadrilateral can be inscribed in a circle. Said
+        differently, we'll prove the result that states, <q>if
+        quadrilateral <m>ABCD</m> has the property that its opposite
+        angles are supplementary, then there exists a circle on which
+        <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m> lie.</q>
+      </p>
+      <p>
+        To get started, explain why there exists a circle on which
+        <m>A</m>, <m>B</m>, and <m>C</m> lie. Call the center of this
+        particular circle <m>S</m>. What are then the possibilities
+        for the fourth vertex of the quadrilateral, <m>D</m>?
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-21-non-cyclic-quadilateral">
+          <xi:include href="prefigure/non-cyclic-quadilateral.xml"/>
+        </prefigure>
+      </image>
+    </statement>
+    <solution component="21">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Our work in today's activities has proved the following theorems
+    (and introduced the following definition as well).
+  </p>
+  <p>
+    <term>Def 37.</term> A quadrilateral <m>ABCD</m> that has all four
+    of its vertices lying on a single circle is called a <em>cyclic
+    quadrilateral</em>.
+  </p>
+  <p>
+    <term>Theorem E36</term> (Cyclic Quadrilaterals). A quadrilateral
+    <m>ABCD</m> can be inscribed in a circle if and only if both pairs
+    of opposite angles in the quadrilateral are supplementary. In
+    addition, the perpendicular bisectors of the four sides of a
+    cyclic quadrilateral are concurrent at the center of the
+    circumscribing circle.
+  </p>
+  <p>
+    <term>Theorem E37</term> (The Two Chord Angle Theorem). If two
+    chords intersect in the interior of a circle to determine an
+    angle, the measure of that angle is the average of the measures of
+    the two arcs of the circle that are intercepted by the angle and
+    its corresponding vertical angle.
+  </p>
+
+  <p>
+    For Tuesday, 4/7; more conversation about 4/9
+  </p>
+</handout>

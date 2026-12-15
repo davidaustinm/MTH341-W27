@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(507,420)" margins="5">
+  <coordinates bbox="(0,0,5.07,4.20)">
+    <!-- medians CF and BE meet at R -->
+    <definition>A=(0.66,1.45)</definition>
+    <definition>B=(2.10,3.73)</definition>
+    <definition>C=(4.42,0.46)</definition>
+    <definition>F=(A+B)/2</definition>
+    <definition>E=(A+C)/2</definition>
+    <definition>R=line_line((C,F),(B,E))</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(C,F)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(B,E)" stroke="darkslategray" dash="5 4"/>
+
+    <point p="A" fill="royalblue" alignment="west"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="E" fill="gray" alignment="south"><m>E</m></point>
+    <point p="F" fill="gray" alignment="nw"><m>F</m></point>
+    <point p="R" fill="red" alignment="sw"><m>R</m></point>
+  </coordinates>
+</diagram>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-18">
+  <title>Daily Prep for Tuesday, 3.31</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Circles and chords</title>
+    <p>
+      We have encountered two results so far this semester in which
+      the concept of a <em>circle</em> has naturally arisen, though we
+      have not yet formally stated the definition of a circle. We do
+      so now:
+    </p>
+    <p>
+      <term>Def 33.</term> A <em>circle</em> is the set of all points
+      equidistant from a fixed point. The fixed point is called the
+      <em>center</em> of the circle, and the distance from the center
+      to any point on the circle is called the <em>radius</em> of the
+      circle.
+    </p>
+    <p>
+      The two results we have proven so far that involve circles are
+      connected to our work with concurrency.
+    </p>
+    <p>
+      <term>Theorem N33</term> (Concurrency of Angle Bisectors). The
+      angle bisectors of any triangle are concurrent at a point called
+      the <em>incenter</em> of the triangle.
+    </p>
+    <p>
+      <term>Theorem E13</term> (Concurrency of Perpendicular
+      Bisectors). In any triangle, the perpendicular bisectors of its
+      three sides are concurrent at a point called the
+      <em>circumcenter</em>. The circumcenter is the center of the
+      unique circle that passes through all three vertices of the
+      triangle.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Below, two copies of <m>\triangle ABC</m> are shown. On the
+        left figure, carefully construct the incenter, and then draw
+        the <em>incircle</em>, which is the circle centered at the
+        incenter for which three different radii will be perpendicular
+        to the sides of the triangle. On the right figure, carefully
+        construct the circumcenter, and then draw the
+        <em>circumcircle</em>, which is the circle centered at the
+        circumcenter and which passes through each of the three
+        vertices of the triangle.
+      </p>
+      <sidebyside widths="45% 45%">
+        <image>
+          <xi:include href="prefigure/18-incenter-circumcenter.xml"/>
+        </image>
+        <image>
+          <xi:include
+            href="prefigure/18-incenter-circumcenter-copy.xml"/>
+        </image>
+      </sidebyside>
+    </statement>
+    <solution component="18">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Theorem N33 tells us that every (neutral) triangle has an
+    <em>inscribed</em> circle, while Theorem E13 tells us that every
+    (Euclidean) triangle has a <em>circumscribed</em> circle. The
+    latter result is distinctly Euclidean, because in hyperbolic
+    geometry it's possible for the perpendicular bisectors of two
+    sides of a triangle to fail to intersect.
+  </p>
+  <p>
+    While each triangle leads naturally to the inscribed and
+    circumscribed circles, we can study circles for their own sake,
+    and there are many interesting results to feature. Our first
+    theorems will be connected to <em>diameters</em> and
+    <em>chords</em>.
+  </p>
+  <p>
+    <term>Def 34.</term> Given a circle, a <em>chord</em> is a line
+    segment that connects two points that lie on the circle.
+  </p>
+  <p>
+    <term>Def 35.</term> Given a circle, a <em>diameter</em> is a
+    chord that contains the center of the circle.
+  </p>
+  <p>
+    For example, in the figure below, both <m>\overline{AB}</m> and
+    <m>\overline{CD}</m> are chords, but only <m>\overline{AB}</m> is
+    a diameter. Note that for a chord to be a diameter, the circle's
+    center must be collinear with the endpoints of the chord.
+  </p>
+  <image width="45%">
+    <xi:include href="prefigure/18-circle-diameter-chord.xml"/>
+  </image>
+
+  <exercise>
+    <introduction>
+      <p>
+        In the figure above with the circle centered at <m>O</m> and
+        diameter <m>\overline{AB}</m> and chord <m>\overline{CD}</m>,
+        construct segments <m>\overline{OC}</m> and
+        <m>\overline{OD}</m>, and then consider <m>\triangle DOC</m>.
+      </p>
+    </introduction>
+    <task workspace="0.45in">
+      <statement>
+        <p>
+          What does the Triangle Inequality tell us is true about the
+          relationship between <m>DO + OC</m> and <m>DC</m>?
+        </p>
+      </statement>
+      <solution component="18">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.45in">
+      <statement>
+        <p>
+          How are <m>DO</m> and <m>OC</m> related to <m>AO</m> and
+          <m>OB</m>, respectively? Why?
+        </p>
+      </statement>
+      <solution component="18">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.45in">
+      <statement>
+        <p>
+          What does our work in (a) and (b) show about the
+          relationship between <m>CD</m> and <m>AB</m>?
+        </p>
+      </statement>
+      <solution component="18">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          In general, if <m>AB</m> is a diameter of a circle and
+          <m>CD</m> is a chord that is not a diameter, what must be
+          true about the relationship between <m>CD</m> and <m>AB</m>?
+          State your result as a theorem.
+        </p>
+      </statement>
+      <solution component="18">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Suppose we have a given circle with center <m>O</m> and
+        diameter <m>\overline{AB}</m>. Sketch a chord
+        <m>\overline{CD}</m> that is not a diameter of the circle and
+        that is perpendicular to the given diameter. Say the chord you
+        draw and the diameter <m>\overline{AB}</m> intersect at point
+        <m>P</m>.
+      </p>
+      <image width="45%">
+        <xi:include href="prefigure/18-circle-diameter.xml"/>
+      </image>
+      <p>
+        Now construct <m>\overline{OC}</m> and <m>\overline{OD}</m>.
+        What relationships can you find in this figure? What is
+        <q>special</q> about the situation where a chord is
+        perpendicular to a diameter of a circle? Explain and justify
+        your conclusions.
+      </p>
+    </statement>
+    <solution component="18">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

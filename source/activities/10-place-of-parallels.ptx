@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-10">
+  <title>The Place of Parallels</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            Some implications of Euclid's Fifth Axiom
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 2/19
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    Notes on presentations
+  </p>
+
+  <p>
+    Key recent results and reminders
+  </p>
+  <p>
+    <term>Theorem N20</term> (Alternate Interior Angle Theorem: AIAT).
+    For any two lines <m>l</m> and <m>m</m> that are intersected by
+    any transversal <m>t</m>, if a pair of the resulting alternate
+    interior angles is congruent, then the lines <m>l</m> and <m>m</m>
+    are parallel.
+  </p>
+  <p>
+    <term>Theorem N24.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists at least one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    <term>Euclid's Fifth Axiom.</term> If a straight line falls on two
+    straight lines in such a way that it makes the interior angles on
+    the same side less than two right angles, then the two straight
+    lines, if produced indefinitely, meet on that side on which are
+    the angles less than the two right angles.
+  </p>
+  <p>
+    <term>Playfair's Axiom.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists at most one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+
+  <p>
+    We now use the ideas in today's DP to prove our first
+    <q>equivalence</q> theorem.
+  </p>
+  <p>
+    <term>Theorem E5E1.</term> Euclid's Fifth Axiom is true if and
+    only if Playfair's Axiom is true.
+  </p>
+  <p workspace="1in">
+    <em>Proof</em>.
+  </p>
+
+  <p>
+    The converse of the Alternate Interior Angle Theorem (CAIAT) is a
+    central result in geometry that turns out to <em>not</em> be
+    neutral. Let's remind ourselves of its statement:
+  </p>
+  <p workspace="0.5in">
+    (CAIAT)
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Working with peers at the whiteboard, prove the forward or
+        backward portion of the following theorem, as directed.
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem E5E2.</term> Playfair's Axiom is true if and
+          only if CAIAT is true.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="10">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    There are several other equivalence theorems that we won't prove
+    in class, but that may be considered in some of our homework proof
+    exercises.
+  </p>
+  <p>
+    <term>Theorem E5E3.</term> Playfair's Axiom is true if and only if
+    the statement <q>if a line intersects one of two parallel lines,
+    then it intersects the other</q> is true.
+  </p>
+  <p>
+    <term>Theorem E5E4.</term> Playfair's Axiom is true if and only if
+    the statement <q>if a line is perpendicular to one of two parallel
+    lines, then it is perpendicular to the other</q> is true.
+  </p>
+
+  <p>
+    For Thursday, 2/19
+  </p>
+</handout>

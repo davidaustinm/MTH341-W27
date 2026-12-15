@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(474,435)" margins="5">
+  <coordinates bbox="(0,0,4.74,4.35)">
+    <!-- central angles AOB and BOD in a circle centered at O -->
+    <definition>O=(2.37,2.19)</definition>
+    <definition>r=1.82</definition>
+    <!-- point on the circle with center O and radius r at angle t (degrees) -->
+    <definition>on(t)=O+r*(cos(t*pi/180),sin(t*pi/180))</definition>
+    <definition>A=on(200.2)</definition>
+    <definition>B=on(-7.9)</definition>
+    <definition>D=on(19.9)</definition>
+
+    <circle center="O" radius="r" stroke="darkslategray"/>
+    <line endpoints="(O,A)" stroke="darkslategray"/>
+    <line endpoints="(O,B)" stroke="darkslategray"/>
+    <line endpoints="(O,D)" stroke="darkslategray" dash="5 4"/>
+
+    <point p="O" fill="royalblue" alignment="north"><m>O</m></point>
+    <point p="A" fill="royalblue" alignment="west"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="east"><m>B</m></point>
+    <point p="D" fill="royalblue" alignment="ne"><m>D</m></point>
+  </coordinates>
+</diagram>

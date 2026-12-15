@@ -1,0 +1,17 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(567,513)" margins="5">
+  <coordinates bbox="(0,0,11.34,10.26)">
+    <!-- right angle at C, with BC = a and AC = b -->
+    <definition>C=(1.06,1.13)</definition>
+    <definition>A=(7.49,1.13)</definition>
+    <definition>B=(1.06,4.30)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <label anchor="(B+C)/2" alignment="west" offset="(-6,0)"><m>a</m></label>
+    <label anchor="(A+C)/2" alignment="south" offset="(0,-6)"><m>b</m></label>
+
+    <point p="A" fill="royalblue" alignment="se"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="nw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="sw"><m>C</m></point>
+  </coordinates>
+</diagram>

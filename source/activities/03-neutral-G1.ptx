@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-03">
+  <title>Starting Neutral Geometry (Day 1)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations: Fo-Fe Geometry
+            revisited, first axioms and result in Neutral Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            More Axioms in Neutral Geometry and further investigations
+          </p>
+        </li>
+        <li>
+          <p>
+            First proof exercises to work on
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday 1/27; first proofs exercises
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    (Notes on presentations)
+  </p>
+
+  <p>
+    The last presentation establishes part of our first result in
+    Neutral Geometry:
+  </p>
+  <p>
+    <term>Theorem N1(i).</term> Every line segment has a unique
+    midpoint.
+  </p>
+  <p>
+    In today's DP, you encountered the first five axioms of Neutral
+    Geometry along with a few definitions. These statements are
+    collected on a separate handout on which we also provide the other
+    five axioms of Neutral Geometry and several more definitions. Take
+    a few minutes to read Axioms 6-9 (ignore Axiom 10 for the time
+    being), and read Definitions 5-9 as well.
+  </p>
+
+  <exercise workspace="0.5in">
+    <title>Question</title>
+    <statement>
+      <p>
+        How should we define the term <q><em>linear pair</em></q>?
+        That is, what do we mean when we say that <q>two angles form a
+        linear pair</q> in Axiom 9?
+      </p>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work at the board with 2-3 peers to establish an argument for
+        the following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N1(ii).</term> Every angle has a unique
+          bisector.
+        </p>
+      </blockquote>
+      <p>
+        In addition, discuss and decide how we should define the term
+        <q><em>angle bisector</em></q>.
+      </p>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Familiar definitions that will be formally stated in a separate
+    document:
+    <ul>
+      <li>
+        <p>
+          <term>Def 10.</term> <q>midpoint of a segment</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 11.</term> <q>linear pair</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 12.</term> <q>supplementary angles</q> (are
+          defined in Axiom 9)
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 13.</term> <q>complementary angles</q>
+        </p>
+      </li>
+      <li>
+        <p>
+          <term>Def 14.</term> <q>angle bisector</q>
+        </p>
+      </li>
+    </ul>
+  </p>
+
+  <exercise workspace="4.5in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work at the board with 2-3 peers to establish an argument for
+        the following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N2(ii).</term> Supplements of the same angle
+          or of congruent angles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    In a similar way to how we said in Axiom 9 that two angles whose
+    measures sum to <m>180^\circ</m> are <em>supplementary</em>, we
+    say that two angles whose measures sum to <m>90^\circ</m> are
+    complementary. A corresponding part of <term>Theorem N2</term>
+    states: (i) Complements of the same angle or of congruent angles
+    are congruent.
+  </p>
+
+  <p>
+    <term>Def 15.</term> When two distinct lines intersect at a point,
+    four angles are formed; the angles opposite one another are called
+    <em>vertical angles</em>.
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-03-vertical-angles">
+      <xi:include href="prefigure/vertical-angles.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    For example, in the figure above, <m>\angle AEC</m> and <m>\angle
+    BED</m> are vertical angles, as are <m>\angle CEB</m> and
+    <m>\angle DEA</m>; we will often use lower-case Greek letters to
+    represent angles, such as the vertical angles <m>\alpha</m> and
+    <m>\gamma</m>, and the vertical angles <m>\beta</m> and
+    <m>\delta</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work at the board with 2-3 peers to establish an argument for
+        the following result:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem N3</term> (The Vertical Angle Theorem).
+          Vertical angles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="03">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Tuesday, 1/27: see provided handout, also posted
+    electronically on Blackboard. Note that our first two proof
+    exercises are due by midnight on January 31.
+  </p>
+</handout>

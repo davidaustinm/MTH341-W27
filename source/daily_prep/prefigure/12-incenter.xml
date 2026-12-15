@@ -1,0 +1,23 @@
+<prefigure xmlns="https://prefigure.org"
+           label="12-incenter">
+  <diagram dimensions="(479,398)" margins="5">
+    <coordinates bbox="(0,0,4.79,3.98)">
+      <definition>B=(1.03,0.62)</definition>
+      <definition>A=(4.03,0.62)</definition>
+      <definition>C=(1.64,3.46)</definition>
+      <!-- the bisectors of angles B and A meet at I -->
+      <definition>I=incenter(B,A,C)</definition>
+
+      <line endpoints="(B,I)" extent="(0,2.58)" stroke="gray"
+            thickness="1"/>
+      <line endpoints="(A,I)" extent="(0,1.96)" stroke="gray"
+            thickness="1"/>
+      <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="se"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="nw"><m>C</m></point>
+      <point p="I" fill="gray" alignment="north"><m>I</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

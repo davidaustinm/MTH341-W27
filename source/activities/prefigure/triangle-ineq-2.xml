@@ -1,0 +1,14 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(455,251)" margins="5">
+  <coordinates bbox="(0,0,4.55,2.51)">
+    <definition>P=(0.42,0.39)</definition>
+    <definition>Q=(2.83,2.00)</definition>
+    <definition>R=(4.20,0.38)</definition>
+
+    <polygon points="(P,Q,R)" closed="yes" stroke="darkslategray"/>
+
+    <point p="P" fill="royalblue" alignment="sw"><m>P</m></point>
+    <point p="Q" fill="royalblue" alignment="north"><m>Q</m></point>
+    <point p="R" fill="royalblue" alignment="ne"><m>R</m></point>
+  </coordinates>
+</diagram>

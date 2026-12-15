@@ -1,0 +1,34 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(554,434)" margins="5">
+  <coordinates bbox="(0,0,5.54,4.34)">
+    <!-- Step 2: line SM, and the altitude, median and perpendicular
+         bisector for side BC; Q is where SM meets the altitude from A -->
+    <definition>A=(0.43,0.68)</definition>
+    <definition>B=(1.76,4.01)</definition>
+    <definition>C=(5.10,0.68)</definition>
+    <definition>M=centroid(A,B,C)</definition>
+    <definition>S=circumcenter(A,B,C)</definition>
+    <definition>Y=(B+C)/2</definition>
+    <definition>Q=line_line((S,M),altitude(A,B,C))</definition>
+    <definition>
+      SM=(line_line((S,M),((0,0),(0,1))),line_line((S,M),((5.54,0),(5.54,1))))
+    </definition>
+    <definition>
+      pb=(line_line(perp_bisector(B,C),((0,0.18),(1,0.18))),line_line(perp_bisector(B,C),((0,2.97),(1,2.97))))
+    </definition>
+
+    <line endpoints="SM" stroke="darkslategray"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="altitude(A,B,C)" stroke="darkslategray"/>
+    <line endpoints="median(A,B,C)" stroke="darkslategray"/>
+    <line endpoints="pb" stroke="black" thickness="3"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="Y" fill="gray" alignment="east"><m>Y</m></point>
+    <point p="Q" fill="gray" alignment="north"><m>Q</m></point>
+    <point p="M" fill="red" alignment="north"><m>M</m></point>
+    <point p="S" fill="red" alignment="south"><m>S</m></point>
+  </coordinates>
+</diagram>

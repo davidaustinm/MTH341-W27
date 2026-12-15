@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-14">
+  <title>Daily Prep for Thursday, 3.5</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Investigating multiple parallel lines</title>
+    <p>
+      To begin, recall a few of our early results in Euclidean
+      Geometry that involve parallel lines, including Axiom 11.
+    </p>
+    <p>
+      <term>Axiom 11</term> (Playfair's Axiom). For any line <m>l</m>
+      and any point <m>P</m> not on <m>l</m>, there exists at most one
+      line through <m>P</m> parallel to <m>l</m>.
+    </p>
+    <p>
+      <term>Theorem E1.</term> For any line <m>l</m> and any point
+      <m>P</m> not on <m>l</m>, there exists exactly one line through
+      <m>P</m> parallel to <m>l</m>.
+    </p>
+    <p>
+      <term>Theorem E2.</term> If a line intersects one of two
+      parallel lines, then it also intersects the other.
+    </p>
+    <p>
+      <term>Theorem E3</term> (CAIAT). For any lines <m>l</m> and
+      <m>m</m> intersected by a transversal <m>t</m>, if the lines
+      <m>l</m> and <m>m</m> are parallel, then the resulting alternate
+      interior angles are congruent.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Explain why <q>being parallel</q> is a property of lines that
+        is <em>transitive</em>. That is, explain why the following
+        statement is true:
+      </p>
+      <blockquote>
+        <p>
+          If <m>l \parallel m</m> and <m>m \parallel n</m>, then <m>l
+          \parallel n</m>.
+        </p>
+      </blockquote>
+      <image width="50%">
+        <xi:include
+          href="prefigure/14-transitivity-of-parallels.xml"/>
+      </image>
+    </statement>
+    <solution component="14">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now consider the following situation where we have three parallel
+    lines with a special property: the parallel lines cut a single
+    transversal into two congruent segments. In the lefthand figure
+    below, this means we are assuming <m>l \parallel m \parallel n</m>
+    and <m>AB = BC</m>. Now, in addition, suppose we consider another
+    transversal to the three parallel lines and that this transversal
+    intersects the lines at points <m>P</m>, <m>Q</m>, and <m>R</m>,
+    as shown in the righthand figure.
+  </p>
+  <sidebyside widths="45% 45%">
+    <image>
+      <xi:include href="prefigure/14-3-parallels.xml"/>
+    </image>
+    <image>
+      <xi:include href="prefigure/14-3-parallels-2.xml"/>
+    </image>
+  </sidebyside>
+  <p>
+    On the righthand figure, use Theorem E1 to construct the unique
+    line through <m>Q</m> that is parallel to
+    <m>\overleftrightarrow{AC}</m>. Let <m>X</m> be the point where
+    this new line intersects <m>l</m>, and <m>Y</m> be the point where
+    this new line meets <m>n</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Notice that there are now several different quadrilaterals and
+        also some triangles in the updated figure. What are some
+        things you can prove are true about those quadrilaterals
+        and/or triangles? Why? (There are many possible conclusions to
+        make. State yours clearly, and provide justification for your
+        claims.)
+      </p>
+    </statement>
+    <solution component="14">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-16">
+  <title>Daily Prep for Tuesday, 3.24</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about similarity</title>
+    <p>
+      To date in the course, we have regularly used
+      <em>congruence</em> as a property of geometric figures in order
+      to make conclusions about angles and line segments that are
+      congruent. Informally, we might say that two geometric figures
+      are congruent <q>provided they have the same size and the same
+      shape</q>. If we remove the <q>same size</q> restriction and
+      focus instead on only <q>same shape</q>, this leads to the
+      notion of <em>similarity</em>. Informally, we say that two
+      geometric figures are <em>similar</em> <q>provided they have the
+      same shape</q>.
+    </p>
+    <p>
+      A natural question is: what is a set of minimal conditions that
+      leads to two quadrilaterals being similar?
+    </p>
+  </paragraphs>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        In the space below, draw a square and draw a rectangle that is
+        not a square. What geometric characteristics do the square and
+        rectangle share? What characteristics do they not share?
+        Should we say that the square and the rectangle are
+        <em>similar</em> in the sense that they have the same shape?
+        Why or why not?
+      </p>
+    </statement>
+    <solution component="16">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        In the space below, now draw a rectangle and a parallelogram
+        in such a way that, under a correspondence, the sides of the
+        rectangle are congruent to the corresponding sides of the
+        parallelogram. Should we say that the rectangle and the
+        parallelogram are <em>similar</em> in the sense that they have
+        the same shape? Why or why not?
+      </p>
+    </statement>
+    <solution component="16">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Next, we are going to think about the role that
+    <em>proportionality</em> plays within <em>similarity</em>. To have
+    two figures have the same shape, under some correspondence between
+    vertices, we need corresponding angles to be congruent and
+    corresponding sides to be <em>proportional</em>. We have already
+    seen the special role that a certain parallel line within a
+    triangle can play in the Midpoint Triangle Theorem, which states
+  </p>
+  <blockquote>
+    <p>
+      <term>Theorem E10.</term> For any triangle <m>ABC</m>, a line
+      <m>l</m> passes through the midpoint of one side and is parallel
+      to the opposite side if and only if the line <m>l</m> passes
+      through the midpoints of two sides of the triangle. Moreover,
+      the length of the segment connecting the two midpoints is half
+      the length of the third side.
+    </p>
+  </blockquote>
+  <p>
+    The parallel line through the midpoint of one side creates a
+    smaller triangle that is, in some sense, <q>half the size of the
+    original, but having the same shape.</q>
+  </p>
+  <p>
+    Now we consider a related situation but where a line parallel to
+    one side of a triangle passes through an arbitrary point.
+    Specifically, suppose that we are given <m>\triangle ABC</m> and
+    we construct an arbitrary point <m>D</m> on <m>\overline{AB}</m>
+    such that <m>A-D-B</m>, as shown in the first figure at left
+    below. Then construct (by Theorem E1) the unique line through
+    <m>D</m> parallel to <m>\overleftrightarrow{AC}</m>, and let
+    <m>E</m> be the point where this new line meets
+    <m>\overline{BC}</m>.
+  </p>
+  <sidebyside widths="45% 45%">
+    <image>
+      <xi:include href="prefigure/16-BPT-1a.xml"/>
+    </image>
+    <image>
+      <xi:include href="prefigure/16-BPT-1b.xml"/>
+    </image>
+  </sidebyside>
+  <p>
+    Ultimately, we want to investigate what we can prove about two key
+    ratios: <m>\frac{BD}{DA}</m> and <m>\frac{BE}{EC}</m>. To do so,
+    we construct two more line segments: construct
+    <m>\overline{AE}</m> and construct (by Theorem N15) the unique
+    perpendicular line from <m>E</m> to <m>\overline{AB}</m> and let
+    <m>F</m> be the point where this perpendicular line intersects
+    <m>\overline{AB}</m>, as pictured in the righthand image above.
+  </p>
+
+  <exercise>
+    <introduction>
+      <p>
+        Notice that we can focus on two triangles: <m>\triangle
+        DEB</m> and <m>\triangle AED</m>. Using segment lengths in the
+        diagram, find expressions for the following quantities.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <m>\text{Area}(\triangle DEB) =</m>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <m>\text{Area}(\triangle AED) =</m>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          In addition, determine the most simplified expression you
+          can for the ratio
+          <md>
+            \frac{\text{Area}(\triangle DEB)}
+            {\text{Area}(\triangle AED)} =
+          </md>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Now we change perspective on the diagram. Rather than constructing
+    the perpendicular from <m>E</m> to <m>\overline{AB}</m>, we
+    construct a perpendicular from <m>D</m> to <m>\overline{BC}</m>,
+    plus we construct <m>\overline{CD}</m>. This results in the figure
+    at right below.
+  </p>
+  <sidebyside widths="45% 45%">
+    <image>
+      <xi:include href="prefigure/16-BPT-1a-copy.xml"/>
+    </image>
+    <image>
+      <xi:include href="prefigure/16-BPT-1c.xml"/>
+    </image>
+  </sidebyside>
+
+  <exercise>
+    <introduction>
+      <p>
+        Notice that we can focus on two triangles: again <m>\triangle
+        DEB</m>, but now <m>\triangle CDE</m>. Using segment lengths
+        in the diagram, find expressions for the following quantities.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <m>\text{Area}(\triangle DEB) =</m>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <m>\text{Area}(\triangle CDE) =</m>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          In addition, determine the most simplified expression you
+          can for the ratio
+          <md>
+            \frac{\text{Area}(\triangle DEB)}
+            {\text{Area}(\triangle CDE)} =
+          </md>
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Finally, what can you prove about the relationship between
+        <m>\text{Area}(\triangle AED)</m> and <m>\text{Area}(\triangle
+        CDE)</m>? Why?
+      </p>
+    </statement>
+    <solution component="16">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

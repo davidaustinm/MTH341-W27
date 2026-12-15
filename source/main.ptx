@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- This is the main course file for ... . It is used to generate all the public facing course materials so those can be hosted online.  -->
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- Include common macros etc: -->
+  <xi:include href="./docinfo.ptx" />
+  <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
+  <book>
+    <title>Course Name (change me)</title>
+
+    <subtitle>MATH xxx Semester 20xx</subtitle>
+
+    <!-- Optional: include frontmatter with author info and date -->
+    <xi:include href="./frontmatter.ptx" />
+
+    <chapter xml:id="course-documents">
+      <title>Course Documents</title>
+
+      <!-- Course syllabus -->
+      <xi:include href="./syllabus/syllabus.ptx" />
+      <!-- Other documents could go here, like a schedule, project description, etc. -->
+    </chapter>
+
+    <chapter xml:id="course-notes">
+      <title>Course Notes</title>
+
+      <introduction>
+        <p>
+          The following notes are intended to remind you what we covered each week.
+          They are not a substitute for attending class and not a substitute for reading the textbook.
+        </p>
+      </introduction>
+
+      <xi:include href="./handouts/smsg-axioms.ptx"/>
+
+    </chapter>
+
+
+    <chapter xml:id="daily-preps">
+      <title>Daily preps</title>
+
+      <introduction>
+        <p>
+          For most class meetings, there will be an activity for you
+          to complete before coming to class.
+        </p>
+      </introduction>
+
+      <xi:include href="./daily_prep/01-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/02-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/03-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/04-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/05-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/06-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/07-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/08-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/09-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/10-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/11-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/12-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/13-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/14-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/15-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/16-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/17-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/18-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/19-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/20-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/21-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/22-daily-prep.ptx"/>
+      <xi:include href="./daily_prep/23-daily-prep.ptx"/>
+      <!-- etc. -->
+
+    </chapter>
+
+
+    <chapter xml:id="activities">
+      <title>In-Class Activities</title>
+
+      <introduction>
+        <p>
+          These are copies of the in-class activities distributed during the semester.
+        </p>
+      </introduction>
+
+      <xi:include href="./activities/01-intro.ptx"/>
+      <xi:include href="./activities/02-finite-G.ptx"/>
+      <xi:include href="./activities/03-neutral-G1.ptx"/>
+      <xi:include href="./activities/04-neutral-G2.ptx"/>
+      <xi:include href="./activities/05-neutral-G3.ptx"/>
+      <xi:include href="./activities/06-neutral-G4.ptx"/>
+      <xi:include href="./activities/07-neutral-G5.ptx"/>
+      <xi:include href="./activities/08-neutral-G6.ptx"/>
+      <xi:include href="./activities/09-neutral-G7.ptx"/>
+      <xi:include href="./activities/10-place-of-parallels.ptx"/>
+      <xi:include href="./activities/11-Saccheri.ptx"/>
+      <xi:include href="./activities/12-toward-Euclidean-G.ptx"/>
+      <xi:include href="./activities/13-last-neutral-G.ptx"/>
+      <xi:include href="./activities/14-Euclidean-G-1.ptx"/>
+      <xi:include href="./activities/15-Euclidean-G-2.ptx"/>
+      <xi:include href="./activities/16-Euclidean-G-3.ptx"/>
+      <xi:include href="./activities/17-Euclidean-G-4.ptx"/>
+      <xi:include href="./activities/18-Euclidean-G-5.ptx"/>
+      <xi:include href="./activities/19-Euclidean-G-6.ptx"/>
+      <xi:include href="./activities/20-Euclidean-G-7.ptx"/>
+      <xi:include href="./activities/21-Euclidean-G-8.ptx"/>
+      <xi:include href="./activities/22-Euclidean-G-9.ptx"/>
+      <xi:include href="./activities/23-Euler-line.ptx"/>
+      <xi:include href="./activities/24-Euclidean-G-10.ptx"/>
+      <xi:include href="./activities/25-Euclidean-G-11.ptx"/>
+      <xi:include href="./activities/26-Euclidean-G-12.ptx"/>
+
+      <!-- Add more xi:include files here to include them in the main course -->
+    </chapter>
+
+    <!--
+    <chapter xml:id="handouts">
+      <title>Handouts</title>
+    </chapter>
+    -->
+
+    <chapter xml:id="homework">
+      <title>Homework</title>
+
+      <!-- Include homework files -->
+      <!--<xi:include href="./homework/homework01.ptx"/>-->
+
+    </chapter>
+
+    <!-- Include additional chapters for other categories -->
+
+    </book>
+  </pretext>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-13">
+  <title>
+    A last big Neutral result; starting Euclidean Geometry
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            Concurrency and angle bisectors
+          </p>
+        </li>
+        <li>
+          <p>
+            Starting Euclidean Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 3/3
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Notes on presentations
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-13-angle-bisector">
+      <xi:include href="prefigure/angle-bisector.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-13-incenter">
+      <xi:include href="prefigure/incenter.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Today's Daily Prep work proves the following results (we also
+    include a reminder of Definition 21 and add Definition 22):
+  </p>
+  <p>
+    <term>Def 21.</term> The <em>distance</em> from a point <m>P</m>
+    to a line <m>l</m> is the length of the line segment that connects
+    <m>P</m> to the point where the unique perpendicular through
+    <m>P</m> meets line <m>l</m>.
+  </p>
+  <p>
+    <term>Theorem N32.</term> A point lies on the bisector of a given
+    angle if and only if the point is equidistant from the sides of
+    the angle.
+  </p>
+  <p>
+    <term>Def 22.</term> We say that three or more lines are
+    <em>concurrent</em> at a point <m>X</m> if all of the lines pass
+    through point <m>X</m>.
+  </p>
+  <p>
+    <term>Theorem N33.</term> The angle bisectors of any triangle are
+    concurrent. We call this point of concurrency the
+    <em>incenter</em> of the triangle.
+  </p>
+
+  <p>
+    It turns out that there aren't many more substantial results that
+    we can prove in Neutral Geometry, but that if we assume Euclid's
+    Fifth Axiom (or one of its equivalents), then we can prove many,
+    many more results. And a lot of those results are interesting,
+    beautiful, and fun. One of those theorems is analogous to Theorem
+    N33, and we'll mention it aloud, but save its formal statement for
+    the not-distant future.
+  </p>
+  <p>
+    Recall that we have proved that Euclid's Fifth Axiom is equivalent
+    to Playfair's Axiom in Theorem E5E1. We now formally make the
+    assumption that moves us from Neutral Geometry into Euclidean
+    Geometry by taking Playfair's Axiom as <q>Axiom 11</q>.
+  </p>
+  <p>
+    <term>Axiom 11</term> (Playfair's Axiom). For any line <m>l</m>
+    and any point <m>P</m> not on <m>l</m>, there exists at most one
+    line through <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    Recall that earlier in Neutral Geometry, we proved Theorem N24.
+    Together, Playfair's Axiom and Theorem N24 provide us with the
+    very first Euclidean theorem of the course.
+  </p>
+  <p workspace="0.5in">
+    <term>Theorem E1.</term>
+  </p>
+  <p workspace="1in">
+    Going forward, anytime in the course that we need to use Axiom 11,
+    we may do so. We will always acknowledge our use of Axiom 11, one
+    of its equivalents, or other theorems that require Axiom 11 by
+    labeling the theorem with an <q>E</q> to indicate the result is
+    <q>strictly Euclidean and not Neutral.</q> Do note: every Neutral
+    result is also a result in Euclidean geometry, because
+  </p>
+  <p>
+    <term>Theorem E2.</term> If a line <m>t</m> intersects one of two
+    parallel lines <m>l</m> and <m>m</m>, then
+    <fillin characters="30"/>
+  </p>
+  <p>
+    <em>Proof</em>. The proof of Theorem E2 is part of Homework Proof
+    #6.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Working with peers at the board, prove the Converse of the
+        Alternate Interior Angle Theorem, using a labeled diagram
+        similar to the following:
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-13-CAIAT">
+          <xi:include href="prefigure/CAIAT.xml"/>
+        </prefigure>
+      </image>
+      <blockquote>
+        <p>
+          <term>Theorem E3</term> (CAIAT). For any lines <m>l</m> and
+          <m>m</m> intersected by a transversal <m>t</m>, if the lines
+          <m>l</m> and <m>m</m> are parallel, then the resulting
+          alternate interior angles are congruent.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="13">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Challenge</title>
+    <statement>
+      <p>
+        Prove the statement, <q>If CAIAT is true, then Playfair's
+        Axiom is true.</q>
+      </p>
+    </statement>
+    <solution component="13">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Working with peers at the board, prove that the angle sum of
+        any Euclidean triangle is <m>180^\circ</m>.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-13-angle-sum">
+          <xi:include href="prefigure/angle-sum.xml"/>
+        </prefigure>
+      </image>
+      <blockquote>
+        <p>
+          <term>Theorem E4.</term> In any triangle, the sum of the
+          measures of its interior angles is <m>180^\circ</m>.
+        </p>
+      </blockquote>
+      <p>
+        <term>Hint</term>: use Theorem E1 to construct an important
+        line through <m>A</m>.
+      </p>
+    </statement>
+    <solution component="13">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Tuesday, 3/3
+  </p>
+</handout>

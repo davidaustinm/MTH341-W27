@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-11">
+  <title>
+    Saccheri Quadrilaterals and The Saccheri-Legendre Theorem
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Euclid's Fifth Axiom and Playfair's Axiom revisited
+          </p>
+        </li>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            Some history: Girolamo Saccheri
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 2/24
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Key recent results and reminders
+  </p>
+  <p>
+    <term>Theorem N20</term> (Alternate Interior Angle Theorem: AIAT).
+    For any two lines <m>l</m> and <m>m</m> that are intersected by
+    any transversal <m>t</m>, if a pair of the resulting alternate
+    interior angles is congruent, then the lines <m>l</m> and <m>m</m>
+    are parallel.
+  </p>
+  <p>
+    <term>Theorem N24.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists at least one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    <term>Euclid's Fifth Axiom.</term> If a straight line falls on two
+    straight lines in such a way that it makes the interior angles on
+    the same side less than two right angles, then the two straight
+    lines, if produced indefinitely, meet on that side on which are
+    the angles less than the two right angles.
+  </p>
+  <p>
+    <term>Playfair's Axiom.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists at most one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    <term>Theorem E5E1.</term> Euclid's Fifth Axiom is true if and
+    only if Playfair's Axiom is true.
+  </p>
+  <p>
+    We also reminded ourselves last time that a conditional statement
+    <m>P \implies Q</m> and its converse <m>Q \implies P</m> are not
+    equivalent. This is always important to remember, but especially
+    so with the Converse of the Alternate Interior Angle Theorem:
+    CAIAT.
+  </p>
+  <p workspace="0.5in">
+    (CAIAT)
+  </p>
+  <p>
+    The following result turns out to be true, and we will revisit it
+    later in the course:
+  </p>
+  <p workspace="1in">
+    <term>Theorem E5E2.</term>
+  </p>
+  <p>
+    <term>Caution!</term> AIAT is neutral; CAIAT is not. Strive not to
+    confuse them: it is easy to confuse them!
+  </p>
+
+  <p>
+    Notes on presentations
+  </p>
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Consider a quadrilateral <m>ABCD</m> about which we make the
+        following assumptions:
+        <ul>
+          <li>
+            <p>
+              <m>\overline{AC} \cong \overline{BD}</m> (that is, the
+              diagonals of the quadrilateral are congruent)
+            </p>
+          </li>
+          <li>
+            <p>
+              Diagonals <m>\overline{AC}</m> and <m>\overline{BD}</m>
+              bisect one another (that is, in the following figure,
+              <m>AO = OC</m> and <m>BO = OD</m>)
+            </p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        <em>Using only axioms and theorems from Neutral Geometry,
+        prove as many things as you can about quadrilateral
+        <m>ABCD</m>.</em>
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-11-rect">
+          <xi:include href="prefigure/rect.xml"/>
+        </prefigure>
+      </image>
+    </statement>
+    <solution component="11">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Today's Daily Prep work proves the following result:
+  </p>
+  <p>
+    <term>Theorem N25.</term> If a quadrilateral has diagonals that
+    are congruent and bisect each other, then the quadrilateral has
+    four congruent angles.
+  </p>
+  <p>
+    Girolamo Saccheri was an Italian priest who lived in the early
+    1700s. Saccheri wrote a book titled <pubtitle>Euclid Freed from
+    all Flaws</pubtitle> (!!) as part of his commitment to <q>validate
+    Euclid's geometry by pursuing the logical consequences of negating
+    Euclid's Fifth Axiom.</q>
+  </p>
+  <p>
+    Saccheri knew that Euclid's Fifth Axiom was equivalent to what we
+    today call Playfair's Axiom, as we saw recently in Theorem E5E1:
+  </p>
+  <p>
+    <term>Theorem E5E1.</term> Euclid's Fifth Axiom is true if and
+    only if Playfair's Axiom is true.
+  </p>
+  <p workspace="0.5in">
+    And we have seen that <alert><em>if</em></alert> Playfair's Axiom
+    is true, then Playfair's Axiom and neutral Theorem N23 show that:
+  </p>
+  <p>
+    Again, Saccheri was interested in <q>the logical consequences of
+    negating Euclid's Fifth Axiom</q> which is equivalent to thinking
+    about <q>the logical consequences of negating Playfair's
+    Axiom</q>.
+  </p>
+
+  <exercise workspace="1.25in">
+    <statement>
+      <p>
+        What are two possible negations of the following statement?
+      </p>
+      <blockquote>
+        <p>
+          For any line <m>l</m> and any point <m>P</m> not on
+          <m>l</m>, there exists exactly one line through <m>P</m>
+          that is parallel to <m>l</m>.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="11">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Again, Saccheri's ultimate goal was to show that if he assumed the
+    negation of Playfair's Axiom, then he could deduce from the axioms
+    and theorems of Neutral Geometry that a contradiction followed.
+    One way that Saccheri pursued his investigations was through
+    quadrilaterals that have come to be called <q>Saccheri
+    quadrilaterals</q>.
+  </p>
+  <p workspace="1in">
+    To construct a Saccheri quadrilateral, take the following steps:
+    <ul>
+      <li>
+        <p>
+          Construct a line segment <m>\overline{AB}</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          At each endpoint, construct a line through the endpoint that
+          is perpendicular to the segment
+        </p>
+      </li>
+      <li>
+        <p>
+          Choose a point <m>D</m> that lies on the perpendicular line
+          through <m>A</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct a point <m>C</m> on the perpendicular line through
+          <m>B</m> that lies on the same side of
+          <m>\overleftrightarrow{AB}</m> as <m>D</m> and that
+          satisfies <m>BC = AD</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct <m>\overline{CD}</m>
+        </p>
+      </li>
+    </ul>
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Work with peers at the board to respond to the following
+        prompts regarding a given Saccheri quadrilateral.
+      </p>
+      <p>
+        Let <m>ABCD</m> be a Saccheri quadrilateral, as pictured
+        below: we know we have two right angles, and two sides that
+        are congruent, as shown.
+      </p>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-11-saccheri">
+          <xi:include href="prefigure/saccheri.xml"/>
+        </prefigure>
+      </image>
+      <p>
+        Prove that
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          The diagonals of a Saccheri quadrilateral are congruent.
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          The summit angles of a Saccheri quadrilateral (<m>\angle
+          ADC</m> and <m>\angle BCD</m> in the figure above) are
+          congruent.
+        </p>
+      </statement>
+      <solution component="11">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our most recent work proves two important results about Saccheri
+    quadrilaterals; we also formally define a Saccheri quadrilateral.
+  </p>
+  <p>
+    <term>Def 21.</term> A quadrilateral <m>ABCD</m> is a <em>Saccheri
+    quadrilateral</em> provided that <m>\overline{AD} \perp
+    \overline{AB}</m>, <m>\overline{BC} \perp \overline{AB}</m>, and
+    <m>\overline{AD} \cong \overline{BC}</m>.
+  </p>
+  <p>
+    <term>Theorem N26.</term> The diagonals of a Saccheri
+    quadrilateral are congruent.
+  </p>
+  <p>
+    <term>Theorem N27.</term> The summit angles of a Saccheri
+    quadrilateral are congruent.
+  </p>
+  <p>
+    <term>Theorem N28.</term> (Theorem N28 is a homework exercise
+    about Saccheri quadrilaterals)
+  </p>
+
+  <p>
+    For Tuesday 2/24
+  </p>
+</handout>

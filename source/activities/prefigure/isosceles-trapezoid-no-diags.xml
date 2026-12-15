@@ -1,0 +1,18 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(406,247)" margins="5">
+  <coordinates bbox="(0,0,4.06,2.47)">
+    <!-- isosceles trapezoid: AB parallel to DC, angle DAB = angle CBA -->
+    <definition>A=(0.46,0.53)</definition>
+    <definition>B=(3.46,0.53)</definition>
+    <definition>D=(0.95,2.02)</definition>
+    <definition>C=(A[0]+B[0]-D[0],D[1])</definition>
+
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"
+             thickness="3"/>
+
+    <point p="A" fill="royalblue" size="5" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" size="5" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" size="5" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" size="5" alignment="nw"><m>D</m></point>
+  </coordinates>
+</diagram>

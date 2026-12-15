@@ -1,0 +1,21 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(454,407)" margins="5">
+  <coordinates bbox="(0,0,4.54,4.07)">
+    <!-- the circle through A, B, C has center S; D need not lie on it -->
+    <definition>A=(0.73,1.05)</definition>
+    <definition>B=(3.91,1.32)</definition>
+    <definition>C=(3.99,2.58)</definition>
+    <definition>D=(1.27,3.40)</definition>
+    <definition>S=circumcenter(A,B,C)</definition>
+
+    <circle center="S" radius="circumradius(A,B,C)"
+            stroke="darkslategray"/>
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"/>
+
+    <point p="S" fill="royalblue" alignment="north"><m>S</m></point>
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="ne"><m>D</m></point>
+  </coordinates>
+</diagram>

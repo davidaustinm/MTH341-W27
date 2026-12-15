@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-18">
+  <title>
+    Building Euclidean Geometry: proportionality and similarity
+  </title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: ideas of proportionality
+            through area
+          </p>
+        </li>
+        <li>
+          <p>
+            Several key results on proportionality in triangles
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 3/26
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.5in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1a">
+      <xi:include href="prefigure/BPT-1a.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1b">
+      <xi:include href="prefigure/BPT-1b.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="0.5in">
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1a-use2">
+      <xi:include href="prefigure/BPT-1a.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1c">
+      <xi:include href="prefigure/BPT-1c.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Our work in today's Daily Prep developed the big ideas of the
+    proof of the following theorem.
+  </p>
+  <p>
+    <term>Theorem E19</term> (The Basic Proportionality Theorem I). If
+    a line parallel to one side of a triangle intersects the other two
+    sides in two different points, then it divides these sides into
+    segments that are proportional. That is, in triangle <m>ABC</m>,
+    if line <m>l</m> is parallel to <m>\overline{AC}</m> and meets
+    <m>\overline{AB}</m> at <m>D</m> and <m>\overline{BC}</m> at
+    <m>E</m>, then
+    <md>
+      \frac{BD}{DA} = \frac{BE}{EC}
+    </md>.
+  </p>
+  <p workspace="0.5in">
+    <em>Big ideas of the proof</em>.
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1a-use3">
+      <xi:include href="prefigure/BPT-1a.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1b-use2">
+      <xi:include href="prefigure/BPT-1b.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="0.5in">
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1a-use4">
+      <xi:include href="prefigure/BPT-1a.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-18-BPT-1c-use2">
+      <xi:include href="prefigure/BPT-1c.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    A comparable result holds when we think about the ratios of the
+    sides in a slightly different way.
+  </p>
+  <p>
+    <term>Theorem E20</term> (The Basic Proportionality Theorem II).
+    If a line parallel to one side of a triangle intersects the other
+    two sides in two different points, then it cuts off segments that
+    are proportional to the sides of the triangle. That is, in
+    triangle <m>ABC</m>, if line <m>l</m> is parallel to
+    <m>\overline{AC}</m> and meets <m>\overline{AB}</m> at <m>D</m>
+    and <m>\overline{BC}</m> at <m>E</m>, then
+    <md>
+      \frac{BD}{BA} = \frac{BE}{BC}
+    </md>.
+  </p>
+  <p workspace="2.5in">
+    <em>Proof</em>.
+  </p>
+
+  <p workspace="1in">
+    <term>Def 32.</term> We say that two triangles <m>ABC</m> and
+    <m>DEF</m> are similar, and write <m>\triangle ABC \sim \triangle
+    DEF</m> provided that
+  </p>
+  <p workspace="1in">
+    Thus, one way to interpret what Theorem E20 is saying is:
+  </p>
+  <p>
+    <term>Theorem E21</term> (The Converse of the Basic
+    Proportionality Theorem). If a line <m>l</m> intersects two sides
+    of a triangle in different points so that it cuts off segments
+    that are proportional to the sides, then the line is parallel to
+    the third side.
+  </p>
+  <p>
+    <em>Proof</em>. (We will omit this proof, but the basic idea is
+    <q>Suppose not. Apply Theorem E20 and find a contradiction.</q>)
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        In this activity, we explore how the bisector of one of the
+        angles of a triangle divides the side opposite the angle.
+      </p>
+    </introduction>
+    <task workspace="2in">
+      <statement>
+        <p>
+          First, suppose that <m>\triangle ABC</m> is isosceles with
+          <m>AB = BC</m>. Construct the bisector of <m>\angle ABC</m>,
+          and let <m>D</m> be the point where the angle bisector meets
+          the side opposite the angle.
+        </p>
+        <p>
+          What can you prove about the ratios <m>\frac{AD}{DC}</m> and
+          <m>\frac{AB}{BC}</m>?
+        </p>
+      </statement>
+      <solution component="18">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <introduction>
+        <p>
+          Now suppose that <m>\triangle ABC</m> is given and such that
+          <m>AB \lt BC</m>. Construct the bisector of <m>\angle
+          ABC</m>, and let <m>D</m> be the point where the angle
+          bisector meets the side opposite the angle.
+        </p>
+        <p>
+          In addition, construct the unique line <m>\ell</m> through
+          <m>C</m> that is parallel to the angle bisector, and extend
+          <m>\overline{AB}</m> to the point <m>X</m> where <m>\ell</m>
+          intersects <m>\overleftrightarrow{AB}</m>.
+        </p>
+      </introduction>
+      <task workspace="1.5in">
+        <statement>
+          <p>
+            Notice <m>\triangle BXC</m>. What can you prove about
+            <m>\angle BXC</m> and <m>\angle BCX</m>?
+          </p>
+        </statement>
+        <solution component="18">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What can you prove about the ratios <m>\frac{AD}{DC}</m>
+            and <m>\frac{AB}{BC}</m>? Why?
+          </p>
+        </statement>
+        <solution component="18">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <p>
+    Our work in this activity proves the following theorem.
+  </p>
+  <p>
+    <term>Theorem E22.</term> The bisector of any angle of a triangle
+    divides the opposite side of the triangle into segments whose
+    lengths have the same ratio as the lengths of the sides of the
+    angle being bisected.
+  </p>
+
+  <p>
+    For Thursday, 3/26
+  </p>
+</handout>

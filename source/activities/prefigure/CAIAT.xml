@@ -1,0 +1,34 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(533,335)" margins="5">
+  <coordinates bbox="(0,0,5.33,3.35)">
+    <!-- parallel lines through P and Q cut by transversal t -->
+    <definition>P=(3.32,2.70)</definition>
+    <definition>Q=(2.00,0.70)</definition>
+    <!-- point s units from P along the bisector of angle QPR -->
+    <definition>
+      mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+    </definition>
+    <!-- chevron marking a line as parallel, pointing right at X -->
+    <definition>chev(X)=((X+(-0.09,0.06)),X,(X+(-0.09,-0.06)))</definition>
+
+    <arc points="(P+(-1,0),P,Q)" radius="0.55" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(Q+(1,0),Q,P)" radius="0.55" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(P+(-1,0),P,Q)" radius="0.55" stroke="dimgray"/>
+    <arc points="(Q+(1,0),Q,P)" radius="0.55" stroke="dimgray"/>
+
+    <line endpoints="((0.65,2.70),(5.15,2.70))" stroke="darkslategray"/>
+    <line endpoints="((0.15,0.70),(4.65,0.70))" stroke="darkslategray"/>
+    <line endpoints="(Q,P)" extent="(-0.4,1.25)" stroke="darkslategray"/>
+    <polygon points="chev((3.0,2.70))" stroke="darkslategray"/>
+    <polygon points="chev((2.42,0.70))" stroke="darkslategray"/>
+
+    <label anchor="mid(P,P+(-1,0),Q,0.35)"><m>1</m></label>
+    <label anchor="mid(Q,Q+(1,0),P,0.35)"><m>2</m></label>
+    <label anchor="(P+Q)/2" alignment="se"><m>t</m></label>
+
+    <point p="P" fill="gray" alignment="se"><m>P</m></point>
+    <point p="Q" fill="gray" alignment="nw"><m>Q</m></point>
+  </coordinates>
+</diagram>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-20">
+  <title>Building Euclidean Geometry: circles</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: circles
+          </p>
+        </li>
+        <li>
+          <p>
+            First results on circles
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 4/2
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.75in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-20-circle-diameter-chord">
+      <xi:include href="prefigure/circle-diameter-chord.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-20-circle-diameter">
+      <xi:include href="prefigure/circle-diameter.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Key recent ideas:
+  </p>
+  <p>
+    <term>Def 33.</term> A <em>circle</em> is the set of all points
+    equidistant from a fixed point. The fixed point is called the
+    <em>center</em> of the circle, and the distance from the center to
+    any point on the circle is called the <em>radius</em> of the
+    circle.
+  </p>
+  <p>
+    <term>Theorem N33</term> (Concurrency of Angle Bisectors). The
+    angle bisectors of any triangle are concurrent at a point called
+    the <em>incenter</em> of the triangle.
+  </p>
+  <p>
+    <term>Theorem E13</term> (Concurrency of Perpendicular Bisectors).
+    In any triangle, the perpendicular bisectors of its three sides
+    are concurrent at a point called the <em>circumcenter</em>. The
+    circumcenter is the center of the unique circle that passes
+    through all three vertices of the triangle.
+  </p>
+  <p>
+    <term>Def 34.</term> Given a circle, a <em>chord</em> is a line
+    segment that connects two points that lie on the circle.
+  </p>
+  <p>
+    <term>Def 35.</term> Given a circle, a <em>diameter</em> is a
+    chord that contains the center of the circle.
+  </p>
+
+  <p>
+    Today's Daily Prep establishes two theorems:
+  </p>
+  <p>
+    <term>Theorem E29*.</term> If <m>\overline{AB}</m> is a diameter
+    of a circle and if <m>\overline{CD}</m> is a chord of the same
+    circle that is not a diameter, then <m>AB \gt CD</m>.
+  </p>
+  <p>
+    <term>Theorem E30*.</term> If a diameter <m>\overline{AB}</m> of a
+    circle is perpendicular to a chord <m>\overline{CD}</m> of the
+    same circle, then the diameter bisects the chord.
+  </p>
+  <p>
+    * Note that Theorems E26, 27, and 28 are recently proven or
+    upcoming homework proofs that have been included in our book for
+    completion and easy reference.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Suppose you have a given circle, and diameter
+        <m>\overline{AB}</m> bisects chord <m>\overline{CD}</m>, where
+        <m>\overline{CD}</m> is not a diameter. What can you prove
+        about the relationship between <m>\overline{AB}</m> and
+        <m>\overline{CD}</m>? State your result as a theorem, and
+        fully justify your argument.
+      </p>
+      <image width="40%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-20-circle-diameter-use2">
+          <xi:include href="prefigure/circle-diameter.xml"/>
+        </prefigure>
+      </image>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Suppose you have a given circle along with chord
+        <m>\overline{CD}</m>. Construct the perpendicular bisector of
+        <m>\overline{CD}</m>. What can you prove about the
+        relationship between the perpendicular bisector of the chord
+        and the given circle? State your result as a theorem, and
+        fully justify your argument.
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Our work on the two most recent activities establishes two
+    additional theorems:
+  </p>
+  <p>
+    <term>Theorem E31.</term> If a diameter <m>\overline{AB}</m> of a
+    circle bisects a chord <m>\overline{CD}</m> of the same circle
+    that is not a diameter, then the diameter is perpendicular to the
+    chord.
+  </p>
+  <p>
+    <term>Theorem E32.</term> If <m>\overline{CD}</m> is a chord of a
+    circle, then the perpendicular bisector of the chord contains a
+    diameter of the circle.
+  </p>
+
+  <p>
+    There is a natural connection between angle measures and how we
+    measure an arc on a circle:
+  </p>
+  <image width="35%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-20-central-angle-circle">
+      <xi:include href="prefigure/central-angle-circle.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    <term>Def 36.</term> Given a circle, any angle whose vertex is the
+    circle's center is called a <em>central angle</em> of the circle.
+  </p>
+  <p>
+    We also use terms like <em>semicircle</em>, <em>minor arc</em>,
+    and <em>major arc</em> (though we won't state formal definitions
+    of these). The measure of an arc of a circle is closely tied to
+    the measure of the corresponding central angle; note that any
+    angle's measure (by the Angle Measurement Postulate) is a real
+    number between <m>0^\circ</m> and <m>180^\circ</m>.
+  </p>
+  <p>
+    Indeed, we say that the measure of any minor arc of a circle is
+    the measure of the corresponding <fillin characters="10"/>
+    <fillin characters="10"/>.
+  </p>
+  <p>
+    There is a close relationship between <em>chords</em> and
+    corresponding <em>arcs</em>.
+  </p>
+  <p>
+    <term>Theorem E33.</term> Two chords of a circle are congruent if
+    and only if their corresponding minor arcs have the same measure.
+  </p>
+  <p>
+    <em>Idea of proof</em>.
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-20-two-chords-two-arcs">
+      <xi:include href="prefigure/two-chords-two-arcs.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    For Thursday, 4/2 + discussion about next week Thursday
+  </p>
+</handout>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-12">
+  <title>Toward Euclidean Geometry</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            Some more history: The Saccheri-Legendre Theorem
+          </p>
+        </li>
+        <li>
+          <p>
+            The distance from a point to a line; angle bisectors
+            revisited
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 2/26
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Notes on presentations
+  </p>
+  <image source="images/disk-model.jpg" width="35%">
+    <shortdescription>
+      A screenshot of a disk model of hyperbolic geometry, in which
+      arcs through the disk act as lines, with a small triangle whose
+      sides are curved
+    </shortdescription>
+  </image>
+  <p workspace="1in">
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-12-180">
+      <xi:include href="prefigure/180.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Today's Daily Prep work on Question 3 proves the following result:
+  </p>
+  <p>
+    <term>Theorem N29.</term> The sum of the measures of any two
+    angles of a triangle is less than <m>180^\circ</m>.
+  </p>
+  <p>
+    We can also use the construction we developed in proving Theorem
+    N8 (the Exterior Angle Theorem) to prove the following interesting
+    result.
+  </p>
+  <p>
+    <term>Theorem N30.</term> For any <m>\triangle ABC</m>, there
+    exists a related triangle with the same angle sum but for which
+    one of the angles in the related triangle measures at most half of
+    <m>m \angle A</m>.
+  </p>
+  <p>
+    <em>Idea of the proof</em>
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-12-EAT-2">
+      <xi:include href="prefigure/EAT-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="2.5in">
+  </p>
+
+  <p>
+    Theorems N29 and N30 can be used to prove the following important
+    result that offers considerable insight into Neutral Geometry.
+  </p>
+  <p>
+    <term>Theorem N31</term> (The Saccheri-Legendre Theorem). In
+    Neutral Geometry, the angle sum of any triangle is less than or
+    equal to <m>180^\circ</m>.
+  </p>
+  <p workspace="1in">
+    <em>Idea of the proof</em>
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Work with peers at the board to respond to the following
+        prompts.
+      </p>
+    </introduction>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          In Neutral Geometry, what are some conditions that allow us
+          to conclude <q>two lines are parallel</q>? From what
+          theorems do these conditions come?
+        </p>
+      </statement>
+      <solution component="12">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          In Neutral Geometry, what are some things we can say for
+          certain if we are given line <m>\ell</m> and a point
+          <m>P</m> not on <m>\ell</m>? What theorems allow us to make
+          these conclusions?
+        </p>
+      </statement>
+      <solution component="12">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2.5in">
+      <statement>
+        <p>
+          In Neutral Geometry, what are some results we can conclude
+          about angles in triangles? What theorems are relevant?
+          (There is a lot you can say here, certainly about angle
+          sums, but even more than that.)
+        </p>
+      </statement>
+      <solution component="12">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What is a question that you have about what we know or don't
+          know in Neutral Geometry at this point in the course?
+        </p>
+      </statement>
+      <solution component="12">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="3.5in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Work with peers at the board to respond to the following
+        prompt.
+      </p>
+      <p>
+        Consider <m>\angle ABC</m>. Construct the bisector of this
+        angle, and let <m>P</m> be a point on the angle bisector.
+      </p>
+      <p>
+        We know by Theorem N15 that for any line <m>l</m> and any
+        point <m>P</m> not on <m>l</m>, there exists a line through
+        <m>P</m> perpendicular to <m>l</m>. It also turns out that
+        this line through <m>P</m> perpendicular to <m>l</m> is
+        unique. We use this line to make the following definition:
+      </p>
+      <p>
+        <term>Def 21.</term> The <em>distance</em> from a point
+        <m>P</m> to a line <m>l</m> is the length of the line segment
+        that connects <m>P</m> to the point where the unique
+        perpendicular through <m>P</m> meets line <m>l</m>.
+      </p>
+      <p>
+        When <m>P</m> is a point on the bisector of <m>\angle ABC</m>,
+        what can you prove about the distance from <m>P</m> to
+        <m>\overline{AB}</m> and the distance from <m>P</m> to
+        <m>\overline{CB}</m>?
+      </p>
+    </statement>
+    <solution component="12">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Thursday 2/26
+  </p>
+</handout>

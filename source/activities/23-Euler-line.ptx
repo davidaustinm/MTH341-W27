@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-23">
+  <title>Euler and Geometry (continued)</title>
+
+  <p>
+    After his amazing work with a new proof for Heron's formula, Euler
+    went on to prove a result that is his geometrical namesake. We
+    will start exploring this result in class today using
+    <em>GeoGebra</em>; you'll read about Euler's proof for class on
+    Wednesday, and then in class on Wednesday, we'll discuss his proof
+    and consider a modern proof of his result.
+  </p>
+  <p>
+    First, we'll work together in <em>GeoGebra</em> to do some
+    important constructions. Let's work together to construct and
+    label the orthocenter (<m>E</m>), centroid (<m>F</m>), and
+    circumcenter (<m>H</m>) of an arbitrary triangle. Point your
+    browser to <url href="https://geogebra.org">geogebra.org</url>,
+    click <q>start graphing,</q> and choose the circle/triangle icon
+    next to the calculator icon.
+  </p>
+  <p>
+    After we work for a while together, you should have generated an
+    image like the following:
+  </p>
+  <p>
+    <alert>Image missing:</alert> a GeoGebra screenshot
+    (<c>GGB-E-L.png</c>) of a triangle with its orthocenter, centroid,
+    and circumcenter.
+  </p>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        What is remarkable about what happens with the three special
+        points?
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        By exploring in <em>GeoGebra</em>, investigate the following
+        questions.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Is it ever possible for one of the three special points of
+          the triangle to be one of the vertices of the triangle? If
+          so, which? What do you think you can say about the Euler
+          line in this case?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Does the incenter of a triangle ever lie on the Euler line?
+          If so, for which types of triangles does this appear to
+          hold? Is there a pattern for how the incenter is situated
+          relative to the other three points?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Is there an upper bound on how long the Euler line (segment)
+          can be? That is, is there a restriction, relative to the
+          area of <m>\triangle ABC</m>, for how large <m>PS</m> can
+          be? What other patterns can you find or observations can you
+          make here?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What determines whether the orthocenter lies to the
+          <q>left</q> of the centroid and the centroid lies to the
+          <q>right</q>? Are other arrangements possible?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Choose one or more of your conjectures from above, and strive
+        to prove the result.
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Keep in mind how special concurrency is: given three lines, it is
+    rare for them to meet in a single point. This is partly why the
+    theorems we've discussed on concurrency are so important. E.g.,
+    the perpendicular bisectors of any Euclidean triangle are
+    concurrent.
+  </p>
+  <p>
+    In the same way, given three points in the plane, it is
+    <em>rare</em> for these three points to actually lie on a line.
+    Thus, if we have three seemingly independent points that seem to
+    be related by a line, something special must be happening. In this
+    case, we say that the three points are <em>collinear</em>.
+  </p>
+  <p>
+    Now we work through a modern argument for why the Euler line
+    exists and the key relationship among the orthocenter (<m>E</m>),
+    centroid (<m>F</m>), and circumcenter (<m>H</m>) holds. To begin,
+    <em>hide the Euler line and hide the orthocenter in GeoGebra</em>.
+    We do this because we will work only with the centroid and
+    circumcenter initially.
+    <ul>
+      <li>
+        <p>
+          Choose one side of the triangle and draw the altitude,
+          perpendicular bisector and median to that side.
+        </p>
+      </li>
+      <li>
+        <p>
+          Construct the line through the circumcenter <m>H</m> and
+          centroid <m>F</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          Let <m>P</m> be the point where this line intersects the
+          altitude. Do NOT assume that <m>P</m> is the orthocenter of
+          the triangle! This, of course, is what we must ultimately
+          prove: <m>P</m> is the orthocenter.
+        </p>
+      </li>
+    </ul>
+  </p>
+  <p>
+    Our diagram now looks something like the following:
+  </p>
+  <p>
+    <alert>Image missing:</alert> a GeoGebra screenshot
+    (<c>GGB-E-L-2.png</c>) of the triangle with the altitude,
+    perpendicular bisector and median to one side, and the line
+    through <m>H</m> and <m>F</m> meeting the altitude at <m>P</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        How can we prove that <m>\frac{PF}{FH} = 2</m>?
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What is a natural thing to do next? How is this connected to a
+        key idea we saw in the arguments for why the three individual
+        special points of a triangle exist?
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        If we do this construction, and let <m>Q</m> be the point
+        where the line through <m>H</m> and <m>F</m> meets the new
+        altitude, we see a figure something like the following. What
+        can we then show?
+      </p>
+      <p>
+        <alert>Image missing:</alert> a GeoGebra screenshot
+        (<c>GGB-E-L-3.png</c>) of the triangle with a second altitude,
+        meeting the line through <m>H</m> and <m>F</m> at <m>Q</m>.
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Why must <m>P</m> and <m>Q</m> be the same point? And why,
+        then, must this point be the triangle's orthocenter?
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        What does the Euler line have to teach us about the nature of
+        mathematics?
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          In approximately 300 BCE, the Greeks knew of the existence
+          of the circumcenter, centroid, and orthocenter of a
+          triangle. As best we can tell, no human being knew of the
+          Euler line until Euler's work in the mid-1700s, some 2000
+          years later. Did Euler invent or discover the Euler line?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Which proof of the Euler line is better: Euler's original or
+          the one we've just discussed? Why?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What role can computational technology play in proving
+          theorems? How does <em>GeoGebra</em> make our life easier
+          than Euler's?
+        </p>
+      </statement>
+      <solution component="23">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+</handout>

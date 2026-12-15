@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-12">
+  <title>Daily Prep for Thursday, 2.26</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Angle bisectors, revisited</title>
+    <p>
+      The first part (Questions #1 and #2) of today's Daily Prep
+      continues work that we (likely) started toward the end of our
+      class meeting on Tuesday, 2/24.
+    </p>
+    <p>
+      Consider <m>\angle ABC</m>. Construct the bisector of this
+      angle, and let <m>P</m> be a point on the angle bisector.
+    </p>
+    <p>
+      We know by Theorem N15 that for any line <m>l</m> and any point
+      <m>P</m> not on <m>l</m>, there exists a line through <m>P</m>
+      perpendicular to <m>l</m>. It also turns out that this line
+      through <m>P</m> perpendicular to <m>l</m> is unique. We use
+      this line to make the following definition:
+    </p>
+    <p>
+      <term>Def 21.</term> The <em>distance</em> from a point <m>P</m>
+      to a line <m>l</m> is the length of the line segment that
+      connects <m>P</m> to the point where the unique perpendicular
+      through <m>P</m> meets line <m>l</m>.
+    </p>
+    <p>
+      In the figure below, <m>\overline{PX} \perp \overline{BC}</m>,
+      so <m>PX</m> is the distance from <m>P</m> to
+      <m>\overleftrightarrow{BC}</m>.
+    </p>
+    <image width="45%">
+      <xi:include href="prefigure/12-angle-bisector.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Prove the following statement:
+      </p>
+      <blockquote>
+        <p>
+          If a point <m>P</m> in the interior of <m>\angle ABC</m>
+          lies on the bisector of <m>\angle ABC</m>, then <m>P</m> is
+          equidistant from both sides of the angle.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="12">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2.75in">
+    <statement>
+      <p>
+        Prove the following statement:
+      </p>
+      <blockquote>
+        <p>
+          If a point <m>P</m> in the interior of <m>\angle ABC</m> is
+          equidistant from both sides of the angle, then <m>P</m> lies
+          on the bisector of <m>\angle ABC</m>.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="12">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now consider an arbitrary neutral triangle, <m>\triangle ABC</m>.
+    If we construct the angle bisectors of two of those angles, say
+    <m>\angle B</m> and <m>\angle C</m>, those angle bisectors must
+    intersect by the Crossbar Theorem. Say they do so at a point
+    <m>I</m>, as pictured in the following figure:
+  </p>
+  <image width="45%">
+    <xi:include href="prefigure/12-incenter.xml"/>
+  </image>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you prove about point <m>I</m>? Conjecture at least
+        one possible statement (there are several things that can be
+        proved) and argue for the truth of your conjecture.
+      </p>
+    </statement>
+    <solution component="12">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

@@ -1,0 +1,42 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(475,468)" margins="5">
+  <coordinates bbox="(0,0,9.50,9.36)">
+    <definition>A=(2.74,8.49)</definition>
+    <definition>B=(0.79,1.16)</definition>
+    <definition>C=(8.31,5.01)</definition>
+    <definition>H=orthocenter(A,B,C)</definition>
+    <!-- midpoints of the sides -->
+    <definition>A1=(B+C)/2</definition>
+    <definition>B1=(A+C)/2</definition>
+    <definition>C1=(A+B)/2</definition>
+    <!-- feet of the altitudes from A, B, C -->
+    <definition>D=foot(A,B,C)</definition>
+    <definition>E=foot(B,C,A)</definition>
+    <definition>F=foot(C,A,B)</definition>
+    <!-- midpoints of AH, BH, CH -->
+    <definition>P=(A+H)/2</definition>
+    <definition>Q=(B+H)/2</definition>
+    <definition>R=(C+H)/2</definition>
+    <!-- the nine-point circle has diameter B1 Q -->
+    <definition>N=(B1+Q)/2</definition>
+
+    <line endpoints="altitude(A,B,C)" stroke="dimgray" thickness="1"/>
+    <line endpoints="altitude(B,C,A)" stroke="dimgray" thickness="1"/>
+    <line endpoints="altitude(C,A,B)" stroke="dimgray" thickness="1"/>
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="ne"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="D" fill="gray" alignment="se"><m>D</m></point>
+    <point p="E" fill="gray" alignment="north"><m>E</m></point>
+    <point p="F" fill="gray" alignment="nw"><m>F</m></point>
+    <point p="P" fill="gray" alignment="ne"><m>P</m></point>
+    <point p="Q" fill="gray" alignment="west"><m>Q</m></point>
+    <point p="R" fill="gray" alignment="ne"><m>R</m></point>
+    <point p="A1" fill="gray" alignment="south"><m>A'</m></point>
+    <point p="B1" fill="gray" alignment="ne"><m>B'</m></point>
+    <point p="C1" fill="gray" alignment="nw"><m>C'</m></point>
+    <point p="H" fill="red" alignment="ne"><m>H</m></point>
+  </coordinates>
+</diagram>

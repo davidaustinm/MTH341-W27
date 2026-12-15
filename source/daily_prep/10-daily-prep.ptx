@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-10">
+  <title>Daily Prep for Thursday, 2.19</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>The search for a rectangle</title>
+    <p>
+      For people like us who live in the 21st century, it seems like
+      the statement <q>Rectangles exist</q> is obvious and
+      uncontroversial. But in the rigorous development of geometry, as
+      mathematicians tried to prove that Euclid's Fifth Axiom was a
+      theorem, it became evident to some mathematicians that if they
+      could show that even a single rectangle existed, they could then
+      prove Euclid's Fifth Axiom as a consequence. The question then
+      became: in <em>Neutral Geometry</em>, is it possible to show
+      that a rectangle exists?
+    </p>
+    <p>
+      One question you should be asking is: <q>what do we mean by the
+      word <q>rectangle</q>?</q> Later in the course, we will
+      investigate quadrilaterals from several different perspectives
+      and think about how we might define them, but for this
+      assignment, we'll use the following definition:
+    </p>
+    <blockquote>
+      <p>
+        A <em>rectangle</em> is a quadrilateral with four right
+        angles.
+      </p>
+    </blockquote>
+  </paragraphs>
+
+  <p>
+    Consider a quadrilateral <m>ABCD</m> about which we make the
+    following assumptions:
+    <ul>
+      <li>
+        <p>
+          <m>\overline{AC} \cong \overline{BD}</m> (that is, the
+          diagonals of the quadrilateral are congruent)
+        </p>
+      </li>
+      <li>
+        <p>
+          Diagonals <m>\overline{AC}</m> and <m>\overline{BD}</m>
+          bisect one another (that is, in the following figure, <m>AO
+          = OC</m> and <m>BO = OD</m>)
+        </p>
+      </li>
+    </ul>
+  </p>
+  <image width="45%">
+    <xi:include href="prefigure/10-rect.xml"/>
+  </image>
+  <p>
+    You can find a moveable version of the figure (for which you can
+    drag either of points <m>A</m> or <m>B</m>) at
+    <url href="https://gvsu.edu/s/3we">gvsu.edu/s/3we</url>.
+  </p>
+  <p>
+    Here are two more copies of the figure for you to use as you see
+    fit.
+  </p>
+  <sidebyside widths="40% 40%">
+    <image>
+      <xi:include href="prefigure/10-rect-copy2.xml"/>
+    </image>
+    <image>
+      <xi:include href="prefigure/10-rect-copy3.xml"/>
+    </image>
+  </sidebyside>
+  <p>
+    Spend up to 60 minutes on Question 1.
+  </p>
+
+  <exercise workspace="4in">
+    <statement>
+      <p>
+        Again, assume only that <m>\overline{AC} \cong
+        \overline{BD}</m> and that diagonals <m>\overline{AC}</m> and
+        <m>\overline{BD}</m> bisect one another. Using only axioms and
+        theorems from Neutral Geometry, prove as many things as you
+        can about quadrilateral <m>ABCD</m>. State your conclusions
+        clearly and provide a rough proof of each claim, clearly
+        citing relevant axioms and theorems in Neutral Geometry.
+      </p>
+      <sidebyside widths="40% 40%">
+        <image>
+          <xi:include href="prefigure/10-rect-copy4.xml"/>
+        </image>
+        <image>
+          <xi:include href="prefigure/10-rect-copy5.xml"/>
+        </image>
+      </sidebyside>
+    </statement>
+    <solution component="10">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Is quadrilateral <m>ABCD</m> a rectangle? Why or why not?
+      </p>
+    </statement>
+    <solution component="10">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

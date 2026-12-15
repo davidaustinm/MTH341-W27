@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(472,446)" margins="5">
+  <coordinates bbox="(0,0,4.72,4.46)">
+    <!-- medians AD and BE meet at P -->
+    <definition>A=(0.45,1.67)</definition>
+    <definition>B=(1.89,3.96)</definition>
+    <definition>C=(4.21,0.68)</definition>
+    <definition>D=(B+C)/2</definition>
+    <definition>E=(A+C)/2</definition>
+    <definition>P=line_line((A,D),(B,E))</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(A,D)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="(B,E)" stroke="darkslategray" dash="5 4"/>
+
+    <point p="A" fill="royalblue" alignment="west"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="D" fill="gray" alignment="ne"><m>D</m></point>
+    <point p="E" fill="gray" alignment="south"><m>E</m></point>
+    <point p="P" fill="red" alignment="sw"><m>P</m></point>
+  </coordinates>
+</diagram>

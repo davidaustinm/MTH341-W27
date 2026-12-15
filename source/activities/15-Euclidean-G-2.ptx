@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-15">
+  <title>Building Euclidean Geometry: key results on parallels</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Student presentations and debriefing on today's Daily Prep
+          </p>
+        </li>
+        <li>
+          <p>
+            The Three Parallels Theorem
+          </p>
+        </li>
+        <li>
+          <p>
+            The <em>medians</em> of a triangle
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 3/17: <em>have a delightful spring break</em>
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Notes on presentations
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-15-3-parallels">
+      <xi:include href="prefigure/3-parallels.xml"/>
+    </prefigure>
+  </image>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-15-3-parallels-2">
+      <xi:include href="prefigure/3-parallels-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    Today's Daily Prep identified the big ideas in the proof of the
+    <q>Three Parallels Theorem</q>, which we will now prove more fully
+    and formally together.
+  </p>
+  <p>
+    <term>Theorem E8</term> (Three Parallels). If lines <m>l</m>,
+    <m>m</m>, and <m>n</m> are parallel and are intersected by a
+    transversal in such a way that the two resulting finite segments
+    of the transversal are congruent, then any transversal that
+    intersects <m>l</m>, <m>m</m>, and <m>n</m> is also cut into two
+    congruent segments.
+  </p>
+  <p>
+    <em>Proof</em>.
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-15-3-parallels-use2">
+      <xi:include href="prefigure/3-parallels.xml"/>
+    </prefigure>
+  </image>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-15-3-parallels-2-use2">
+      <xi:include href="prefigure/3-parallels-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    By a similar argument, the following result is also true.
+  </p>
+  <p>
+    <term>Theorem E9</term> (<m>n</m> Parallels). If <m>n</m> parallel
+    lines intersect the same transversal in such a way that the
+    transversal is cut into <m>n-1</m> congruent segments, then the
+    <m>n</m> parallel lines cut any transversal into <m>n-1</m>
+    congruent segments.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Work at the board with 2-3 peers to investigate the following
+        scenario:
+      </p>
+      <p>
+        Let <m>\triangle ABC</m> be given and assume that <m>M</m> is
+        the midpoint of <m>\overline{AB}</m>. By Theorem E1, construct
+        the unique line <m>\ell</m> through <m>M</m> that is parallel
+        to <m>\overleftrightarrow{BC}</m>. Note that by Pasch's
+        Theorem, <m>\ell</m> must intersect one of the other two sides
+        of the triangle; since <m>\ell</m> is parallel to
+        <m>\overleftrightarrow{BC}</m>, <m>\ell</m> must intersect
+        <m>\overline{AC}</m> at some point, say <m>N</m>.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-15-MTT-forward">
+          <xi:include href="prefigure/MTT-forward.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="2in">
+      <statement>
+        <p>
+          What can you prove about point <m>N</m>?
+        </p>
+      </statement>
+      <solution component="15">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Now construct the unique line <m>m</m> through <m>N</m> that
+          is parallel to <m>\overleftrightarrow{AB}</m>. What can you
+          prove about the point <m>P</m> where line <m>m</m>
+          intersects <m>\overline{BC}</m>?
+        </p>
+      </statement>
+      <solution component="15">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <title>Activity (continued)</title>
+    <introduction>
+      <p>
+        Let <m>\triangle ABC</m> be given and still assume that
+        <m>M</m> is the midpoint of <m>\overline{AB}</m>, but now also
+        assume that <m>N</m> is the midpoint of <m>\overline{AC}</m>.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-15-MTT-backward">
+          <xi:include href="prefigure/MTT-backward.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="2.5in">
+      <statement>
+        <p>
+          What can you prove about <m>\overleftrightarrow{MN}</m>
+          relative to <m>\overleftrightarrow{BC}</m>?
+        </p>
+        <p>
+          <term>Hint:</term> What would happen if the natural
+          conclusion you want to make <em>was not</em> true?
+        </p>
+      </statement>
+      <solution component="15">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Suppose we take any triangle and construct the three
+          midpoints of its sides, and then construct the three line
+          segments that join those three midpoints. What can you prove
+          about the various triangles that arise in the resulting
+          figure?
+        </p>
+      </statement>
+      <solution component="15">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our work on the most recent activity provides the big ideas that
+    prove the following theorem:
+  </p>
+  <p>
+    <term>Theorem E10</term> (Midpoint Triangle Theorem). For any
+    triangle <m>ABC</m>, a line <m>l</m> passes through the midpoint
+    of one side and is parallel to the opposite side if and only if
+    the line <m>l</m> passes through the midpoints of two sides of the
+    triangle. Moreover, the length of the segment connecting the two
+    midpoints is half the length of the third side.
+  </p>
+  <p>
+    <term>Def 25.</term> Given any triangle <m>ABC</m>, its <em>medial
+    triangle</em> is the triangle formed by the midpoints of the sides
+    of the original triangle.
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-15-medial-triangle">
+      <xi:include href="prefigure/medial-triangle.xml"/>
+    </prefigure>
+  </image>
+
+  <p>
+    For spring break, <ellipsis/>
+  </p>
+</handout>

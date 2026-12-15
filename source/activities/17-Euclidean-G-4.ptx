@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-17">
+  <title>Building Euclidean Geometry: the concept of area</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Presentations on today's DP: area axioms and the area of a
+            parallelogram
+          </p>
+        </li>
+        <li>
+          <p>
+            Several key results on area for triangles and
+            quadrilaterals
+          </p>
+        </li>
+        <li>
+          <p>
+            For Tuesday, 3/24
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1.75in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-17-parallelogram-area">
+      <xi:include href="prefigure/parallelogram-area.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    <term>Axiom 12</term> (Polygonal Area). To every polygon, there
+    corresponds a unique positive real number called its
+    <em>area</em>.
+  </p>
+  <p>
+    <term>Axiom 13</term> (Area of Congruent Triangles). If two
+    triangles are congruent, then they enclose the same area.
+  </p>
+  <p>
+    <term>Axiom 14</term> (Area Addition Axiom). If a region <m>R</m>
+    in the plane can be expressed as the union of two other regions
+    <m>R_1</m> and <m>R_2</m> (that is, <m>R = R_1 \cup R_2</m>), and
+    <m>R_1</m> and <m>R_2</m> intersect at most in a finite number of
+    points and segments, then the area of <m>R</m> is equal to the sum
+    of the areas of <m>R_1</m> and <m>R_2</m>.
+  </p>
+  <p>
+    <term>Axiom 15</term> (Rectangular Area). The area of a rectangle
+    is equal to the product of the lengths of two consecutive sides
+    (which we often call the <q>base</q> and <q>height</q> of the
+    rectangle).
+  </p>
+
+  <p>
+    <term>Def 28.</term> A <em>height</em> of a parallelogram is the
+    length of a line segment that connects one vertex to the side of
+    the parallelogram opposite the vertex in such a way that the line
+    segment is perpendicular to the opposite side. When we do this
+    construction, we call the opposite side a <em>base</em> of the
+    parallelogram.
+  </p>
+  <p>
+    Our work in today's Daily Prep developed the big ideas of the
+    proof of the following theorem.
+  </p>
+  <p>
+    <term>Theorem E15.</term> The area of a parallelogram is the
+    product of the lengths of one of its bases and the corresponding
+    height.
+  </p>
+  <p workspace="1.75in">
+    <em>Proof</em>.
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-17-parallelogram-area-use2">
+      <xi:include href="prefigure/parallelogram-area.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    <term>Def 29.</term> An <em>altitude</em> of a triangle is the
+    unique line segment from one vertex to the (possibly extended)
+    opposite side of the triangle where the line segment is
+    perpendicular to the opposite side. We call the length of an
+    altitude a <em>height</em> of the triangle and call the length of
+    the side to which the altitude is perpendicular a <em>base</em> of
+    the triangle.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Using any axiom or theorem we have established so far in the
+        course, prove:
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          the area, <m>A</m>, of a right triangle with legs of length
+          <m>b</m> and <m>h</m> is <m>A = \frac{1}{2}bh</m>
+        </p>
+        <image width="35%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-17-area-right">
+            <xi:include href="prefigure/area-right.xml"/>
+          </prefigure>
+        </image>
+      </statement>
+      <solution component="17">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          the area, <m>A</m>, of a triangle all of whose angles
+          measure less than <m>90^\circ</m> is given by <m>A =
+          \frac{1}{2}bh</m>, where <m>h</m> is a height and <m>b</m>
+          is the corresponding base
+        </p>
+        <image width="35%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-17-area-acute">
+            <xi:include href="prefigure/area-acute.xml"/>
+          </prefigure>
+        </image>
+      </statement>
+      <solution component="17">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          the area, <m>A</m>, of a triangle with one angle whose
+          measure is greater than <m>90^\circ</m> is given by <m>A =
+          \frac{1}{2}bh</m>, where <m>h</m> is a height and <m>b</m>
+          is the corresponding base
+        </p>
+        <image width="35%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-17-area-obtuse">
+            <xi:include href="prefigure/area-obtuse.xml"/>
+          </prefigure>
+        </image>
+      </statement>
+      <solution component="17">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    <term>Def 30.</term> A <em>trapezoid</em> is a quadrilateral with
+    a pair of opposite parallel sides. The lengths of the opposite
+    parallel sides are called the <em>bases</em> of the trapezoid, and
+    the length of a line segment that is perpendicular to both
+    parallel sides is called the trapezoid's height.
+  </p>
+
+  <exercise workspace="2.75in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Using any axiom or theorem we have established so far in the
+        course, prove:
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem.</term> The area of a trapezoid is the product
+          of the average of its bases with its height.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <term>Def 31.</term> A <em>rhombus</em> is a quadrilateral with
+    four congruent sides.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Determine, with proof, how the area of a rhombus is related to
+        the lengths of its diagonals. State your result as a theorem.
+      </p>
+    </statement>
+    <solution component="17">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Our work in the activities today has proved the following results:
+  </p>
+  <p>
+    <term>Theorem E16</term> (Area of a Triangle). The area, <m>A</m>,
+    of any triangle is given by <m>A = \frac{1}{2}bh</m>, where
+    <m>h</m> is a height and <m>b</m> is the corresponding base.
+  </p>
+  <p>
+    <term>Theorem E17</term> (Area of a Trapezoid). The area of a
+    trapezoid is the product of the average of its bases with its
+    height.
+  </p>
+  <p>
+    <term>Theorem E18</term> (Area of a Rhombus). The area of a
+    rhombus is one half of the product of the lengths of its
+    diagonals.
+  </p>
+
+  <p>
+    For Tuesday, 3/24
+  </p>
+</handout>

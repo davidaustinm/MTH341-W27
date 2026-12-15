@@ -1,0 +1,46 @@
+<prefigure xmlns="https://prefigure.org"
+           label="06-SSA">
+  <diagram dimensions="(731,242)" margins="5">
+    <coordinates bbox="(0,0,7.31,2.42)">
+      <definition>A=(0.66,0.44)</definition>
+      <definition>B=(3.16,0.44)</definition>
+      <definition>C=(1.16,1.94)</definition>
+      <!-- GF is congruent to CB and angle GFE to angle CBA -->
+      <definition>v=(3.50,0)</definition>
+      <definition>F=B+v</definition>
+      <definition>G=C+v</definition>
+      <!-- E: the other point on line FE at distance CA from G -->
+      <definition>E=line_circle((F,F-(1,0)),(G,distance(A,C)))[0]</definition>
+      <!-- tick mark across PQ, shifted d along PQ from the midpoint -->
+      <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+      <definition>tk(P,Q,d)=perp_bisector(P+d*u(P,Q),Q+d*u(P,Q))</definition>
+      <definition>tx=(0.465,0.535)</definition>
+
+      <arc points="(C,B,A)" radius="0.56" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <arc points="(G,F,E)" radius="0.56" sector="yes"
+           fill="gainsboro" stroke="none"/>
+      <repeat parameter="r in (0.5,0.56)">
+        <arc points="(C,B,A)" radius="r" stroke="dimgray"/>
+        <arc points="(G,F,E)" radius="r" stroke="dimgray"/>
+      </repeat>
+
+      <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+      <polygon points="(E,F,G)" closed="yes" stroke="darkslategray"/>
+
+      <repeat parameter="d in (-0.04,0.04)">
+        <line endpoints="tk(A,C,d)" extent="tx" stroke="darkslategray"/>
+        <line endpoints="tk(E,G,d)" extent="tx" stroke="darkslategray"/>
+      </repeat>
+      <line endpoints="tk(C,B,0)" extent="tx" stroke="darkslategray"/>
+      <line endpoints="tk(G,F,0)" extent="tx" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="south"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="nw"><m>C</m></point>
+      <point p="E" fill="royalblue" alignment="nw"><m>E</m></point>
+      <point p="F" fill="royalblue" alignment="ne"><m>F</m></point>
+      <point p="G" fill="royalblue" alignment="nw"><m>G</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>

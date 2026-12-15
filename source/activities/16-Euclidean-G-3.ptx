@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-16">
+  <title>Building Euclidean Geometry: concurrency</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Overview of where we are: some key recent results and the
+            differences between Neutral and Euclidean Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            More concurrency results
+          </p>
+        </li>
+        <li>
+          <p>
+            Announcements about important upcoming work
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    <term>Theorem N20</term> (Alternate Interior Angle Theorem: AIAT).
+    For any two lines <m>l</m> and <m>m</m> that are intersected by
+    any transversal <m>t</m>, if a pair of the resulting alternate
+    interior angles is congruent, then the lines <m>l</m> and <m>m</m>
+    are parallel.
+  </p>
+  <p>
+    <term>Def 21.</term> A quadrilateral <m>ABCD</m> is a <em>Saccheri
+    quadrilateral</em> provided that <m>\overline{AD} \perp
+    \overline{AB}</m>, <m>\overline{BC} \perp \overline{AB}</m>, and
+    <m>\overline{AD} \cong \overline{BC}</m>.
+  </p>
+  <image width="40%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-16-saccheri">
+      <xi:include href="prefigure/saccheri.xml"/>
+    </prefigure>
+  </image>
+  <p>
+    <term>Theorem N27.</term> The summit angles of a Saccheri
+    quadrilateral are congruent.
+  </p>
+  <p>
+    <term>Theorem E1.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists exactly one line through
+    <m>P</m> parallel to <m>l</m>.
+  </p>
+  <p>
+    <term>Theorem E2.</term> If a line <m>t</m> intersects one of two
+    parallel lines <m>l</m> and <m>m</m>, then <m>t</m> also
+    intersects the other line.
+  </p>
+  <p>
+    <term>Theorem E3</term> (CAIAT). For any lines <m>l</m> and
+    <m>m</m> intersected by a transversal <m>t</m>, if the lines
+    <m>l</m> and <m>m</m> are parallel, then the resulting alternate
+    interior angles are congruent.
+  </p>
+  <p>
+    <term>Theorem E5</term> (Angle Sum of Euclidean Quadrilaterals).
+    In any quadrilateral, the sum of the measures of its interior
+    angles is <m>360^\circ</m>.
+  </p>
+  <p workspace="0.25in">
+    <term>Def 26.</term> A <em>rectangle</em> is a quadrilateral with
+  </p>
+  <p>
+    <term>Theorem E11.</term> A <fillin characters="15"/> exists.
+  </p>
+  <p workspace="1in">
+    <em>Proof</em>.
+  </p>
+
+  <p>
+    From our most recent class meeting right before spring break, two
+    key results:
+  </p>
+  <p>
+    <term>Theorem E9</term> (<m>n</m> Parallels). If <m>n</m> parallel
+    lines intersect the same transversal in such a way that the
+    transversal is cut into <m>n-1</m> congruent segments, then the
+    <m>n</m> parallel lines cut any transversal into <m>n-1</m>
+    congruent segments.
+  </p>
+  <p>
+    <term>Theorem E10</term> (Midpoint Triangle Theorem). For any
+    triangle <m>ABC</m>, a line <m>l</m> passes through the midpoint
+    of one side and is parallel to the opposite side if and only if
+    the line <m>l</m> passes through the midpoints of two sides of the
+    triangle. Moreover, the length of the segment connecting the two
+    midpoints is half the length of the third side.
+  </p>
+  <p>
+    <term>Def 25.</term> Given any triangle <m>ABC</m>, its <em>medial
+    triangle</em> is the triangle formed by the midpoints of the sides
+    of the original triangle.
+  </p>
+  <image width="35%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-16-medial-triangle">
+      <xi:include href="prefigure/medial-triangle.xml"/>
+    </prefigure>
+  </image>
+
+  <p>
+    Today we are going to consider two more concurrency results.
+    Recall what it means for three (or more) lines to be
+    <em>concurrent</em>, along with the one key result we've already
+    proved:
+  </p>
+  <p>
+    <term>Def 22.</term> We say that three or more lines are
+    <em>concurrent</em> at a point <m>X</m> if all of the lines pass
+    through point <m>X</m>.
+  </p>
+  <p>
+    <term>Theorem N33.</term> The angle bisectors of any triangle are
+    concurrent. We call this point of concurrency the
+    <em>incenter</em> of the triangle.
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-16-incircle">
+      <xi:include href="prefigure/incircle.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p>
+    One more key Euclidean result that is essential to the proof of
+    our next big result:
+  </p>
+  <p>
+    <term>Theorem E12.</term> In any triangle, the perpendicular
+    bisectors of two of the sides must intersect.
+  </p>
+  <p workspace="2in">
+    <em>Idea of proof</em>
+  </p>
+  <p>
+    Recall a key theorem from early in the course:
+  </p>
+  <p>
+    <term>Theorem N7</term> (The Perpendicular Bisector Equidistance
+    Theorem). A point <m>P</m> lies on the perpendicular bisector of
+    <m>\overline{AB}</m> if and only if <m>PA = PB</m>.
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        Prove the following theorem.
+      </p>
+      <blockquote>
+        <p>
+          <term>Theorem E13.</term> In any triangle, the perpendicular
+          bisectors of its three sides are concurrent.
+        </p>
+      </blockquote>
+      <p>
+        <term>Hint</term>: Start with two perpendicular bisectors and
+        find an important property of the point <m>S</m> where those
+        two lines intersect.
+      </p>
+    </statement>
+    <solution component="16">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        The point where the perpendicular bisectors of a triangle
+        intersect is called the triangle's <em>circumcenter</em>. Why
+        do you think we use this name for this special point?
+      </p>
+    </statement>
+    <solution component="16">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    <term>Def 27.</term> A <em>median</em> of a triangle is a line
+    segment that joins one vertex to the midpoint of the side opposite
+    that vertex.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        In this activity, you'll work through the big ideas that prove
+        that the medians of any triangle are concurrent.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <title>Step 1</title>
+      <statement>
+        <p>
+          Let an arbitrary triangle <m>ABC</m> be given. Construct the
+          midpoint <m>D</m> of side <m>\overline{BC}</m> and the
+          midpoint <m>E</m> of side <m>\overline{AC}</m>, and the two
+          medians <m>\overline{AD}</m> and <m>\overline{BE}</m> that
+          correspond to these midpoints. Let <m>P</m> be the point
+          where these two medians meet, as pictured below (note that
+          <m>P</m> exists by the Crossbar Theorem).
+        </p>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-16-centroid-1">
+            <xi:include href="prefigure/centroid-1.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          Now construct two more midpoints: the midpoint <m>M</m> of
+          <m>\overline{BD}</m> and the midpoint <m>N</m> of
+          <m>\overline{DC}</m>.
+        </p>
+        <p>
+          Finally, construct 4 lines that are each parallel to median
+          <m>\overline{AD}</m>:
+          <ul>
+            <li>
+              <p>
+                Line <m>l_1</m> through <m>B</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>l_2</m> through <m>M</m> (say that <m>Q</m> is
+                the point where <m>l_2</m> intersects median
+                <m>\overline{BE}</m>)
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>l_3</m> through <m>N</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>l_4</m> through <m>C</m>
+              </p>
+            </li>
+          </ul>
+        </p>
+        <p>
+          What can you prove about the points where <m>l_2</m> and
+          <m>l_3</m> hit <m>\overline{BE}</m> and the other two sides
+          of <m>\triangle ABC</m>? What is true about where <m>P</m>
+          is situated along median <m>\overline{BE}</m>?
+        </p>
+        <p>
+          Notice the key role that both the <m>n</m> Parallels Theorem
+          and the Midpoint Triangle Theorem play in this argument.
+        </p>
+      </statement>
+      <solution component="16">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <title>Step 2</title>
+      <introduction>
+        <p>
+          Now change perspective. Construct the midpoint <m>F</m> of
+          side <m>\overline{AB}</m> and the median
+          <m>\overline{CF}</m> that corresponds to this midpoint. Let
+          <m>R</m> be the point where medians <m>\overline{CF}</m> and
+          <m>\overline{BE}</m> intersect, as pictured below (note that
+          <m>R</m> exists by the Crossbar Theorem).
+        </p>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-16-centroid-2">
+            <xi:include href="prefigure/centroid-2.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          Now construct two more midpoints: the midpoint <m>X</m> of
+          <m>\overline{AF}</m> and the midpoint <m>Y</m> of
+          <m>\overline{FB}</m>.
+        </p>
+        <p>
+          Finally, construct 4 lines that are each parallel to median
+          <m>\overline{CF}</m>:
+          <ul>
+            <li>
+              <p>
+                Line <m>m_1</m> through <m>B</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>m_2</m> through <m>Y</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>m_3</m> through <m>X</m>
+              </p>
+            </li>
+            <li>
+              <p>
+                Line <m>m_4</m> through <m>A</m>
+              </p>
+            </li>
+          </ul>
+        </p>
+      </introduction>
+      <task workspace="1.75in">
+        <statement>
+          <p>
+            If you apply the exact same argument that you used in Step
+            1, what can you prove about point <m>R</m>?
+          </p>
+        </statement>
+        <solution component="16">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What does your work in Step 1 and Step 2 together prove
+            about points <m>P</m> and <m>R</m>?
+          </p>
+        </statement>
+        <solution component="16">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+  </exercise>
+
+  <p>
+    Our work in the two activities today has proved the following
+    results:
+  </p>
+  <p>
+    <term>Theorem E13</term> (Concurrency of Perpendicular Bisectors).
+    In any triangle, the perpendicular bisectors of its three sides
+    are concurrent at a point called the <em>circumcenter</em>. The
+    circumcenter is the center of the unique circle that passes
+    through all three vertices of the triangle.
+  </p>
+  <p>
+    <term>Theorem E14</term> (Concurrency of Medians). In any
+    triangle, the medians are concurrent at a point called the
+    <em>centroid</em>. Moreover, the centroid lies <m>\frac{2}{3}</m>
+    of the way along any median from the chosen vertex.
+  </p>
+
+  <p>
+    For Thursday, 3/19
+  </p>
+</handout>

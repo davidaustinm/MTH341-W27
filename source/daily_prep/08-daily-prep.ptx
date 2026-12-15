@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-08">
+  <title>Daily Prep for Thursday, 2.12</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Continued work in Neutral Geometry: starting to think about
+      parallels
+    </title>
+    <p>
+      Early in the course, we referenced Euclid's original work (from
+      c. 300 BCE) and noted that the statement of his final axiom was
+      different:
+    </p>
+    <blockquote>
+      <p>
+        Euclid's Fifth Postulate: <em>That, if a straight line falling
+        on two straight lines makes the interior angles on the same
+        side less than two right angles, the two straight lines, if
+        produced indefinitely, meet on that side on which are the
+        angles less than the two right angles.</em>
+      </p>
+    </blockquote>
+    <p>
+      In our own work so far, we have made no axiomatic assumptions
+      that involve parallel lines. That is, we have taken a
+      <em>neutral</em> stance on Euclid's Fifth Postulate. While we
+      are going to hold onto that neutral stance as long as possible,
+      in our next couple of class meetings, we are going to start
+      considering issues related to parallel lines.
+    </p>
+    <p>
+      When one line intersects two other lines, we often call the
+      first line a <em>transversal</em>. For instance, in the
+      following diagram, the line <m>t</m> is a transversal to lines
+      <m>l</m> and <m>m</m>:
+    </p>
+    <image width="45%">
+      <xi:include href="prefigure/08-EPP.xml"/>
+    </image>
+    <p>
+      In the figure, we call <m>\angle 1</m> and <m>\angle 2</m>
+      <em>same side interior angles</em> created by the transversal.
+    </p>
+  </paragraphs>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        Sketch your own figure that demonstrates your understanding of
+        Euclid's Fifth Postulate, and write a sentence in your own
+        words that explains what it means to you.
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        How would you define the word <q>parallel</q>? That is,
+        complete the following phrase:
+      </p>
+      <p>
+        We say that two lines <m>l</m> and <m>m</m> are
+        <em>parallel</em> provided that <ellipsis/>
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Rephrase Euclid's Fifth Postulate so that its statement
+        actually uses the word <q>parallel</q>. Write your updated
+        phrasing in the space below.
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    When a transversal intersects two lines, multiple pairs of angles
+    are formed. Previously, we noted <q>same side interior angles</q>;
+    another pair of angles we can consider are <q>alternate interior
+    angles</q>. In the following figure (where transversal <m>t</m>
+    intersects lines <m>l</m> and <m>m</m>), <m>\angle 1</m> and
+    <m>\angle 3</m> are alternate interior angles.
+  </p>
+  <image width="50%">
+    <xi:include href="prefigure/08-alt-int.xml"/>
+  </image>
+  <p>
+    In our next class meeting, we will prove the following important
+    result, called <q>The Alternate Interior Angle Theorem</q>:
+  </p>
+  <blockquote>
+    <p>
+      <term>Theorem N19</term> (Alternate Interior Angle Theorem,
+      AIAT). For any two lines <m>l</m> and <m>m</m> that are
+      intersected by any transversal <m>t</m>, if a pair of the
+      resulting alternate interior angles is congruent, then the lines
+      <m>l</m> and <m>m</m> are parallel.
+    </p>
+  </blockquote>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        State the <alert>contrapositive</alert> of the Alternate
+        Interior Angle Theorem. In addition, state how the truth value
+        of the contrapositive of a statement is related to the truth
+        value of the original statement.
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Suppose we want to start a proof of the Alternate Interior
+        Angle Theorem where we use <q>direct proof by
+        contraposition</q>; that is, we choose to prove that the
+        theorem's contrapositive is true.
+      </p>
+      <p>
+        Clearly state what you would assume to start such a proof, and
+        draw a figure (in the spirit of the most recent figure that
+        defines <m>\angle 1</m> and <m>\angle 3</m> as alternate
+        interior angles) that demonstrates your assumptions. In
+        addition, what would your goal be to show in the proof? What
+        ideas do you have about how you might accomplish that goal?
+      </p>
+    </statement>
+    <solution component="08">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

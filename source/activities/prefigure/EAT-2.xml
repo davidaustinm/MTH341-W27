@@ -1,0 +1,26 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(625,313)" margins="5">
+  <coordinates bbox="(0,0,6.25,3.13)">
+    <definition>A=(0.48,0.66)</definition>
+    <definition>B=(1.67,2.66)</definition>
+    <definition>C=(3.98,0.66)</definition>
+    <!-- D on ray AC beyond C, so that A-C-D -->
+    <definition>D=A+1.374*(C-A)</definition>
+    <!-- E is the midpoint of BC; F on ray AE with AE = EF -->
+    <definition>E=(B+C)/2</definition>
+    <definition>F=2*E-A</definition>
+
+    <line endpoints="(A,B)" stroke="darkslategray"/>
+    <line endpoints="(B,C)" stroke="darkslategray"/>
+    <line endpoints="(A,C)" extent="(0,1.571)" stroke="darkslategray"/>
+    <line endpoints="(A,F)" stroke="dimgray" dash="5 4"/>
+    <line endpoints="(C,F)" stroke="dimgray" dash="5 4"/>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="south"><m>C</m></point>
+    <point p="D" fill="royalblue" alignment="south"><m>D</m></point>
+    <point p="E" fill="red" alignment="north"><m>E</m></point>
+    <point p="F" fill="red" alignment="north"><m>F</m></point>
+  </coordinates>
+</diagram>

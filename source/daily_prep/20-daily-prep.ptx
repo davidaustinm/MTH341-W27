@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-20">
+  <title>Daily Prep for Tuesday, 4.7</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Another special point of a triangle</title>
+    <p>
+      So far this semester, we have proved 3 different concurrency
+      results:
+    </p>
+    <p>
+      <term>Theorem N33</term> (Concurrency of Angle Bisectors). The
+      angle bisectors of any triangle are concurrent at a point called
+      the <em>incenter</em> of the triangle.
+    </p>
+    <p>
+      <term>Theorem E13</term> (Concurrency of Perpendicular
+      Bisectors). In any triangle, the perpendicular bisectors of its
+      three sides are concurrent at a point called the
+      <em>circumcenter</em>. The circumcenter is the center of the
+      unique circle that passes through all three vertices of the
+      triangle.
+    </p>
+    <p>
+      <term>Theorem E14</term> (Concurrency of Medians). In any
+      triangle, the medians are concurrent at a point called the
+      <em>centroid</em>. Moreover, the centroid lies
+      <m>\frac{2}{3}</m> of the way along any median from the chosen
+      vertex.
+    </p>
+    <p>
+      The goal of this Daily Prep is to understand why it's also true
+      that the <em>altitudes</em> of a triangle are concurrent (at a
+      point called the <em>orthocenter</em>).
+    </p>
+    <p>
+      To start, let <m>\triangle ABC</m> be given, and use Theorem E1
+      to construct three lines in the figure below: line <m>\ell</m>
+      through <m>C</m> parallel to <m>\overline{AB}</m>; line <m>m</m>
+      through <m>B</m> parallel to <m>\overline{AC}</m>; and line
+      <m>n</m> through <m>A</m> parallel to <m>\overline{BC}</m>.
+    </p>
+    <image width="50%">
+      <xi:include href="prefigure/20-orthocenter-1.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        In the space above to the right of the figure, explain why
+        there exists a point <m>P</m> where lines <m>\ell</m> and
+        <m>m</m> must intersect. Similarly, call <m>Q</m> the point
+        where <m>\ell</m> and <m>n</m> intersect, and <m>R</m> the
+        point where <m>m</m> and <m>n</m> intersect.
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    At this point, your figure should look like the following:
+  </p>
+  <image width="50%">
+    <xi:include href="prefigure/20-orthocenter-2.xml"/>
+  </image>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        What can you prove about quadrilateral <m>ARBC</m>? about
+        quadrilateral <m>AQCB</m>? State your claims clearly to the
+        right of the figure and justify them briefly.
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        Notice that you can make comparable arguments about other
+        quadrilaterals in the figure, such as <m>CABP</m> and
+        <m>CBAQ</m>. What do these arguments allow us to conclude
+        about how points <m>A</m>, <m>B</m>, and <m>C</m> from the
+        original triangle lie on the sides of constructed triangle
+        <m>PQR</m>? Explain.
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        In the figure below, construct the altitude of triangle
+        <m>ABC</m> that is the line through <m>A</m> perpendicular to
+        <m>\overline{BC}</m>. Explain (in the space to the right of
+        the figure) why this altitude is also perpendicular to
+        <m>\overline{RQ}</m>.
+      </p>
+      <image width="50%">
+        <xi:include href="prefigure/20-orthocenter-2-copy.xml"/>
+      </image>
+      <p>
+        In addition, construct the altitude of triangle <m>ABC</m>
+        that is the line through <m>B</m> perpendicular to
+        <m>\overline{AC}</m>.
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1.5in">
+    <statement>
+      <p>
+        From the perspective of <m>\triangle PQR</m>, what special
+        lines are the altitudes of <m>\triangle ABC</m>? How does this
+        observation combined with an earlier theorem we proved
+        establish that the altitudes of <m>\triangle ABC</m> are
+        concurrent?
+      </p>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        How would you complete the following sentence?
+      </p>
+      <blockquote>
+        <p>
+          For any triangle, the triangle's <fillin/>center is the same
+          point as the <fillin/>center of its medial triangle.
+        </p>
+      </blockquote>
+    </statement>
+    <solution component="20">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

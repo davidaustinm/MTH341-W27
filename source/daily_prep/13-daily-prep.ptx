@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-13">
+  <title>Daily Prep for Tuesday, 3.3</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Investigating quadrilaterals with certain properties
+    </title>
+    <p>
+      Consider the following quadrilateral <m>ABCD</m> in which
+      <m>\overleftrightarrow{AB} \parallel \overleftrightarrow{CD}</m>
+      and <m>\overleftrightarrow{AD} \parallel
+      \overleftrightarrow{BC}</m>, with diagonal <m>\overline{AC}</m>
+      included. You can also find a moveable version of the figure
+      (where the location of <m>C</m> can be changed) at
+      <url href="https://gvsu.edu/s/3xk">gvsu.edu/s/3xk</url>.
+    </p>
+    <image width="50%">
+      <xi:include href="prefigure/13-parallelogram.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Conjecture and prove two different statements that are true
+        about quadrilateral <m>ABCD</m>, given only that the opposite
+        sides are subsets of parallel lines. Clearly indicate the
+        statements you are proving.
+      </p>
+    </statement>
+    <solution component="13">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    Now consider the following quadrilateral <m>ABCD</m> in which its
+    diagonals bisect each other; that is, point <m>X</m> is the
+    midpoint of <m>\overline{AC}</m> and the midpoint of
+    <m>\overline{BD}</m>. You can also find a moveable version of the
+    figure (where the location of <m>C</m> can be changed) at
+    <url href="https://gvsu.edu/s/3xl">gvsu.edu/s/3xl</url> (3-x-ell).
+  </p>
+  <image width="55%">
+    <xi:include href="prefigure/13-parallelogram-2.xml"/>
+  </image>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Conjecture and prove two different statements that are true
+        about quadrilateral <m>ABCD</m>, given only that the diagonals
+        bisect each other. Clearly indicate the statements you are
+        proving.
+      </p>
+    </statement>
+    <solution component="13">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

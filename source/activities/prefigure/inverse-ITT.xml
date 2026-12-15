@@ -1,0 +1,34 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(441,307)" margins="5">
+  <coordinates bbox="(0,0,4.41,3.07)">
+    <!-- triangle ACB with CA > CB -->
+    <definition>A=(0.40,0.26)</definition>
+    <definition>B=(4.01,1.19)</definition>
+    <definition>C=(2.37,2.67)</definition>
+    <!-- point s units from P along the bisector of angle QPR -->
+    <definition>
+      mid(P,Q,R,s)=P+s*(angle_bisector(P,Q,R)[1]-P)/distance(P,angle_bisector(P,Q,R)[1])
+    </definition>
+
+    <!-- angle 1 = angle CAB, angle 2 = angle CBA -->
+    <arc points="(B,A,C)" radius="0.6" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(C,B,A)" radius="0.6" sector="yes"
+         fill="gainsboro" stroke="none"/>
+    <arc points="(B,A,C)" radius="0.6" stroke="dimgray"/>
+    <repeat parameter="r in (0.53,0.6)">
+      <arc points="(C,B,A)" radius="r" stroke="dimgray"/>
+    </repeat>
+
+    <line endpoints="(A,B)" stroke="darkslategray"/>
+    <line endpoints="(B,C)" stroke="darkslategray"/>
+    <line endpoints="(C,A)" stroke="darkslategray"/>
+
+    <label anchor="mid(A,B,C,0.4)"><m>1</m></label>
+    <label anchor="mid(B,C,A,0.38)"><m>2</m></label>
+
+    <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="east"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="north"><m>C</m></point>
+  </coordinates>
+</diagram>

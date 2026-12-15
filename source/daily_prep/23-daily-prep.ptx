@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-23">
+  <title>Daily Prep for Thursday, 4.16</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Thinking about right triangles</title>
+    <p>
+      Consider a right triangle <m>\triangle ABC</m> where the right
+      angle occurs at vertex <m>C</m>. Suppose that <m>BC = a</m> and
+      <m>AC = b</m>, as pictured below.
+    </p>
+    <p>
+      Do the following constructions:
+      <ul>
+        <li>
+          <p>
+            Extend <m>\overline{CA}</m> to point <m>P</m> such that
+            <m>C-A-P</m> and <m>AP = a</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            Extend <m>\overline{CB}</m> to point <m>R</m> such that
+            <m>C-B-R</m> and <m>BR = b</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            At <m>P</m>, construct a line <m>l</m> perpendicular to
+            <m>\overline{CP}</m>; at <m>R</m>, construct a line
+            <m>m</m> perpendicular to <m>\overline{CR}</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain why the two lines <m>l</m> and <m>m</m> must
+            intersect, and call the resulting point <m>Q</m>.
+          </p>
+        </li>
+      </ul>
+    </p>
+    <image width="60%">
+      <xi:include href="prefigure/23-pyth-1.xml"/>
+    </image>
+  </paragraphs>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you prove about quadrilateral <m>CPQR</m>? State as
+        much as you can, and justify your claims.
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <image width="60%">
+    <xi:include href="prefigure/23-pyth-1-copy.xml"/>
+  </image>
+  <p>
+    Using the triangle above, copy your figure from Question #1 so
+    that you can update it with the following additional
+    constructions:
+    <ul>
+      <li>
+        <p>
+          construct point <m>X</m> on <m>\overline{PQ}</m> such that
+          <m>P-X-Q</m> and <m>PX = b</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          construct point <m>Y</m> on <m>\overline{RQ}</m> such that
+          <m>R-Y-Q</m> and <m>RY = a</m>
+        </p>
+      </li>
+    </ul>
+  </p>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        What can you prove about quadrilateral <m>BAXY</m>? State as
+        much as you can, and justify your claims.
+      </p>
+    </statement>
+    <solution component="23">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

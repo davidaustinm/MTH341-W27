@@ -1,0 +1,23 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(431,261)" margins="5">
+  <coordinates bbox="(0,0,4.31,2.61)">
+    <!-- isosceles trapezoid: AB parallel to DC, symmetric about the
+         perpendicular bisector of AB; diagonals meet at E -->
+    <definition>A=(0.66,0.59)</definition>
+    <definition>B=(3.65,0.59)</definition>
+    <definition>D=(1.16,2.10)</definition>
+    <definition>C=(A[0]+B[0]-D[0],D[1])</definition>
+    <definition>E=line_line((A,C),(B,D))</definition>
+
+    <polygon points="(A,B,C,D)" closed="yes" stroke="darkslategray"
+             thickness="3"/>
+    <line endpoints="(A,C)" stroke="dimgray" dash="5 4"/>
+    <line endpoints="(B,D)" stroke="dimgray" dash="5 4"/>
+
+    <point p="A" fill="royalblue" size="5" alignment="sw"><m>A</m></point>
+    <point p="B" fill="royalblue" size="5" alignment="se"><m>B</m></point>
+    <point p="C" fill="royalblue" size="5" alignment="ne"><m>C</m></point>
+    <point p="D" fill="royalblue" size="5" alignment="nw"><m>D</m></point>
+    <point p="E" fill="gray" size="5" alignment="south"><m>E</m></point>
+  </coordinates>
+</diagram>

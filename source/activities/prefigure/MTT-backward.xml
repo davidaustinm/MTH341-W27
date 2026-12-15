@@ -1,0 +1,30 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(480,360)" margins="5">
+  <coordinates bbox="(0,0,4.80,3.60)">
+    <!-- M and N are the midpoints of AB and AC -->
+    <definition>A=(2.06,3.02)</definition>
+    <definition>B=(0.55,0.55)</definition>
+    <definition>C=(4.36,0.54)</definition>
+    <definition>M=(A+B)/2</definition>
+    <definition>N=(A+C)/2</definition>
+    <!-- tick mark across PQ, shifted d along PQ from the midpoint -->
+    <definition>u(P,Q)=(Q-P)/distance(P,Q)</definition>
+    <definition>tk(P,Q,d)=perp_bisector(P+d*u(P,Q),Q+d*u(P,Q))</definition>
+    <definition>tx=(0.465,0.535)</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+    <line endpoints="(M,N)" stroke="darkslategray" dash="5 4"/>
+    <line endpoints="tk(A,M,0)" extent="tx" stroke="darkslategray"/>
+    <line endpoints="tk(M,B,0)" extent="tx" stroke="darkslategray"/>
+    <repeat parameter="d in (-0.04,0.04)">
+      <line endpoints="tk(A,N,d)" extent="tx" stroke="darkslategray"/>
+      <line endpoints="tk(N,C,d)" extent="tx" stroke="darkslategray"/>
+    </repeat>
+
+    <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="M" fill="red" alignment="nw"><m>M</m></point>
+    <point p="N" fill="red" alignment="ne"><m>N</m></point>
+  </coordinates>
+</diagram>

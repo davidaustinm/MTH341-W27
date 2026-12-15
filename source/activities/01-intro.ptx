@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-01">
+  <title>Course Intro</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Welcome!
+          </p>
+        </li>
+        <li>
+          <p>
+            A first activity: The Wind and Mr. Ug
+          </p>
+        </li>
+        <li>
+          <p>
+            Some big picture things that impact our collective work
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 1/15
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p>
+    Let's watch about 6.5 minutes of this video by ViHart:
+    <url href="https://vimeo.com/147906386">vimeo.com/147906386</url>.
+    The link is provided so you can watch it again outside of class if
+    you wish.
+  </p>
+
+  <exercise workspace="0.5in">
+    <title>First Questions</title>
+    <statement>
+      <p>
+        Who is Mr. Ug? How would you build Wind's world?
+      </p>
+    </statement>
+    <solution component="01">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.25in">
+    <title>Big Question</title>
+    <statement>
+      <p>
+        Will Wind ever see her dog again after the earthquake? (Think
+        for a moment, don't discuss with others, and then commit to a
+        position by circling one of the two options.)
+      </p>
+      <sidebyside widths="15% 15%">
+        <p>
+          YES
+        </p>
+        <p>
+          NO
+        </p>
+      </sidebyside>
+    </statement>
+    <solution component="01">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Working with peers at your table, respond to the following
+        prompts and questions. I may occasionally interrupt you to
+        give suggestions, ask for ideas and perspectives, or ask you
+        to wait for others to catch up.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          First, <alert>draw a triangle to represent Wind and a circle
+          to represent her dog</alert>. These drawings should be
+          positioned as they are in the video, so that the start of a
+          quake-line could appear in the middle of the strip between
+          them (such as in the figure below). Second, <alert>draw the
+          quake line all the way along the strip <em>without picking
+          up your marker</em></alert>.
+        </p>
+        <p>
+          What happens when you draw the full quake line?
+        </p>
+        <image source="images/mobius-1.jpg" width="40%">
+          <shortdescription>
+            A twisted paper strip with a triangle and a circle
+            drawn on it, separated by a short line
+          </shortdescription>
+        </image>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          <alert>Question</alert>: How many <q>sides</q> does this
+          object have? How would you propose defining the word
+          <q>side</q>?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Now, <alert>take your scissors and cut along the quake
+          line</alert>. First, pinch the strip so you can make a small
+          cut to get started, as shown in the figure below.
+        </p>
+        <p>
+          What happens when you cut along the entire line?
+        </p>
+        <image source="images/mobius-2.jpg" width="30%">
+          <shortdescription>
+            Scissors starting a cut along a line drawn down the
+            middle of a paper strip
+          </shortdescription>
+        </image>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Think back to the Big Question: <em>Will Wind ever see her
+          dog again after the earthquake</em>? Can you draw a line
+          from Wind to her dog? What happens here?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          How many <q>sides</q> does the original strip have? How many
+          <q>sides</q> does the after-the-earthquake strip have? How
+          might we define <q>sides</q>?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <task workspace="1.5in">
+        <statement>
+          <p>
+            What other properties or characteristics of these strips
+            can we investigate and/or define? Let's call the first
+            strip the <q>uncut strip</q> and the second the
+            <q>once-cut strip</q>.
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+      <task workspace="1in">
+        <statement>
+          <p>
+            What did we learn in the video when Wind created her
+            fence?
+          </p>
+        </statement>
+        <solution component="01">
+          <p>
+          </p>
+        </solution>
+      </task>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Use the following definitions of <q>side</q>, <q>twist</q>,
+          and <q>edge</q> to fill in the corresponding columns in the
+          following table, and complete the table as you are best
+          able. View the length of the original strip as <q>1</q>; the
+          final column, <q>dog?</q>, asks the question: can Wind
+          reunite with her dog after a quake?
+        </p>
+        <p>
+          <term>Definition</term>: We compute the number of
+          <em>sides</em> of a twisted strip by drawing quake-lines.
+          Each quake-line is drawn without picking up a pen in a
+          single color. Once a quake-line returns to exactly where it
+          started, we look to see if there are any portions of the
+          (opaque) strip that do not have a quake-line. If we find
+          such a region, we choose a new color, draw a quake-line, and
+          repeat. The number of sides of the object is the number of
+          different colored quake-lines that we drew.
+        </p>
+        <p>
+          <term>Definition</term>: We compute the number of
+          <em>twists</em> of a twisted strip by cutting it open and
+          counting the number of twists needed to turn it into the
+          untwisted bracelet.
+        </p>
+        <p>
+          <term>Definition</term>: We compute the number of
+          <em>edges</em> of a twisted strip by drawing fences. Each
+          fence is drawn in a single color without picking up the pen.
+          Or equivalently, we can color the paper along the cut if our
+          markers allow it. Once a fence returns to exactly where it
+          started, we look to see if there are any portions of the
+          strip that do not have a fence (or a bleed-through image of
+          a fence). If we find such a region, we choose a new color,
+          draw a fence, and repeat. The number of edges of the object
+          is the number of different colored fences that we drew.
+        </p>
+        <tabular halign="center">
+          <row bottom="major">
+            <cell halign="left"/>
+            <cell># sides</cell>
+            <cell># edges</cell>
+            <cell># twists</cell>
+            <cell>length</cell>
+            <cell>dog?</cell>
+          </row>
+          <row bottom="minor">
+            <cell halign="left">uncut strip</cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+          </row>
+          <row>
+            <cell halign="left">once-cut strip</cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+            <cell><fillin/></cell>
+          </row>
+        </tabular>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2.5in">
+      <statement>
+        <p>
+          Additional Questions: Where did the other edge come from?
+          What makes you wonder? What do you want to do next? What
+          other characteristics might you add to the table above?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What are some meta-lessons we might learn from this
+          activity?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <paragraphs>
+    <title>
+      Thinking about some big-picture things that impact our work
+    </title>
+
+    <exercise workspace="1in">
+      <title>On working in small groups with others</title>
+      <statement>
+        <p>
+          For effective group work, (1) what do you need your group
+          mates to do? (2) what do you need your group mates
+          <em>not</em> to do? (3) What do you need Professor Boelkins
+          to do or not do? (On the provided notecard, write your
+          thoughts on each question; then share at least one comment
+          with your group and update as needed, then submit your
+          notecards to Prof B.)
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise workspace="1in">
+      <title>
+        On cell phones, iPad notifications, and other distractions
+      </title>
+      <statement>
+        <p>
+          <term>Thought experiment.</term> Most of you are planning to
+          be teachers.
+          <ul>
+            <li>
+              <p>
+                Imagine your ideal classroom and how it would be
+                physically set up
+              </p>
+            </li>
+            <li>
+              <p>
+                Imagine that you have 25 students in the room
+              </p>
+            </li>
+            <li>
+              <p>
+                Imagine that 24 of them have smart phones in their
+                possession: 8 of them have them in backpacks and
+                turned off; 8 of them have them in their pocket on
+                silent, but notifications make them vibrate; and 8 of
+                them have them sitting on their desk.
+              </p>
+            </li>
+          </ul>
+        </p>
+        <p>
+          <em>How do you think the presence of phones will impact your
+          classroom</em>? <em>If you as the teacher could choose, what
+          would you make for your classroom policy</em>? Think about
+          this situation in silence for 2-3 minutes, and write one
+          idea you have in the space below. When prompted, share one
+          idea at your table.
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </exercise>
+
+    <p>
+      <term>Note</term>: as of December 31, 2025, at least 32 states
+      have restricted cell phones in K12 schools, with 22 of those
+      states having <q>bell-to-bell policies</q>.<fn>
+      <url href="https://www.edweek.org/technology/which-states-ban-or-restrict-cellphones-in-schools/2024/06">
+      Education Week: Which states ban or restrict cellphones in
+      schools?</url> </fn>
+    </p>
+    <p workspace="0.5in">
+      <term>Proposed course policy for MTH 331</term>: <em>Mobile
+      phones will not be seen visibly in class between 2:20 pm and
+      3:50 pm. They should be in your backpack and on silent where you
+      cannot see or feel notifications. In the rare instances where we
+      are using an electronic device to do in-class work, if you are
+      an iPad user (or have another computational device on which you
+      can receive notifications), all notifications will be turned
+      off, and none of us will have a messaging app, email, social
+      media site, or any other internet resource not relevant to the
+      course open on our device(s).</em>
+    </p>
+    <p>
+      As part of your Daily Prep assignment for Thursday, I will ask
+      you for feedback on this proposed policy.
+    </p>
+
+    <exercise workspace="1in">
+      <title>On LLM use (in this course and generally)</title>
+      <statement>
+        <p>
+          <term>Another thought experiment.</term> Most of you are
+          planning to be teachers. But this thought experiment affects
+          any employment setting where someone asks you a question
+          that relies on your expertise and you need to be able to
+          respond aloud.
+          <ul>
+            <li>
+              <p>
+                Imagine you are teaching a class that involves ideas
+                from Euclidean geometry
+              </p>
+            </li>
+            <li>
+              <p>
+                Imagine that you have 25 bright and hard-working
+                students who are engaged with the tasks you've
+                provided them
+              </p>
+            </li>
+            <li>
+              <p>
+                Imagine that 3 of them who are working together
+                propose 3 different ways of reasoning to a conclusion,
+                and they call you over to ask for your feedback
+              </p>
+            </li>
+          </ul>
+        </p>
+        <p>
+          <em>Can you pull out your phone or iPad and ask ChatGPT for
+          help before you respond</em>?
+        </p>
+      </statement>
+      <solution component="01">
+        <p>
+        </p>
+      </solution>
+    </exercise>
+
+    <p>
+      I'll ask you to read two articles about LLMs as part of your
+      Daily Prep for Thursday and to reflect on a proposed AI policy
+      for the course.
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>What this course is about and how it will function</title>
+    <p workspace="0.5in">
+      Euclidean geometry: one of the great intellectual achievements
+      of humanity, the main ideas of which are more than 2300 years
+      old. We are going to develop those ideas basically from scratch,
+      together, and in the process write our own book.
+    </p>
+    <p>
+      Key actions for each of us: read; think (try stuff!);
+      discuss/present (share ideas); after trying and sharing, write;
+      after writing, revise.
+    </p>
+    <p>
+      Throughout: be unafraid to ask for help.
+    </p>
+    <p workspace="0.5in">
+      Key dispositions for each of us: develop intellectual courage,
+      be unafraid of productive failure.
+    </p>
+    <p>
+      Typical day: see Blackboard. There will be something to read,
+      think about, and respond to prior to most class meetings, always
+      due by 90 minutes prior to class.
+    </p>
+    <p>
+      Going forward, <q>For Tuesday</q> announcements will post just
+      after class on Thursdays, 5 days in advance of items being due;
+      <q>For Thursday</q> announcements will post on Saturday
+      mornings, also 5 days in advance of items being due. Note the
+      relatively short timeline for the Daily Prep Assignment for this
+      Thursday, 1/15, which is both posted on Blackboard and is being
+      distributed in print to you.
+    </p>
+    <p workspace="1in">
+      How assessment works: we will discuss in the near future as
+      various tasks are assigned. Daily Prep is graded on effort and
+      completeness.
+    </p>
+    <p>
+      If you've not yet responded to the short survey on questions
+      about the course, please do so this evening. I will create a
+      document that lists your questions and responds to them and will
+      post this on BB by the end of the week. Do you have any
+      questions about the course that you need to know before we stop
+      today?
+    </p>
+  </paragraphs>
+</handout>

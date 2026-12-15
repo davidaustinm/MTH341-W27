@@ -1,0 +1,21 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(466,356)" margins="5">
+  <coordinates bbox="(0,0,4.66,3.56)">
+    <!-- M, N, P are the midpoints of AB, AC, BC -->
+    <definition>A=(1.95,3.02)</definition>
+    <definition>B=(0.42,0.56)</definition>
+    <definition>C=(4.24,0.55)</definition>
+    <definition>M=(A+B)/2</definition>
+    <definition>N=(A+C)/2</definition>
+    <definition>P=(B+C)/2</definition>
+
+    <polygon points="(A,B,C)" closed="yes" stroke="darkslategray"/>
+
+    <point p="A" fill="royalblue" alignment="north"><m>A</m></point>
+    <point p="B" fill="royalblue" alignment="sw"><m>B</m></point>
+    <point p="C" fill="royalblue" alignment="se"><m>C</m></point>
+    <point p="M" fill="red" alignment="nw"><m>M</m></point>
+    <point p="N" fill="red" alignment="ne"><m>N</m></point>
+    <point p="P" fill="red" alignment="south"><m>P</m></point>
+  </coordinates>
+</diagram>

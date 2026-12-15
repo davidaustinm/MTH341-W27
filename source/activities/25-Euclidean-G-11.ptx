@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-25">
+  <title>Euclidean Geometry: an amazing circle</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Debriefing on Thursday, 4/9
+          </p>
+        </li>
+        <li>
+          <p>
+            Presentations on today's DP: two important results
+            involving rectangles
+          </p>
+        </li>
+        <li>
+          <p>
+            An amazing circle
+          </p>
+        </li>
+        <li>
+          <p>
+            For Thursday, 4/16
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="0.4in">
+    <term>Notes on presentations</term>
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-25-rectangle-diags">
+      <xi:include href="prefigure/rectangle-diags.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="0.4in">
+  </p>
+  <image width="60%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-25-9-pt-circle-step-1">
+      <xi:include href="prefigure/9-pt-circle-step-1.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+
+  <p workspace="1in">
+    A key thing to remember about rectangles:
+  </p>
+
+  <p>
+    We'll work together to prove the following theorem.
+  </p>
+  <p>
+    <term>Theorem E44</term> (The Nine Point Circle). In any triangle
+    <m>ABC</m>, the following 9 points all lie on a single circle: the
+    three midpoints of the sides, the three feet of the altitudes, and
+    the three midpoints of the segments joining the orthocenter to the
+    vertices.
+  </p>
+  <p>
+    <em>Proof</em>. As we did in today's Daily Prep, construct the 9
+    points that we will ultimately show lie on a single circle:
+    <ul>
+      <li>
+        <p>
+          the midpoints <m>A'</m>, <m>B'</m>, and <m>C'</m> of the
+          three sides of the triangle
+        </p>
+      </li>
+      <li>
+        <p>
+          the feet of the altitudes, denoted <m>D</m>, <m>E</m>, and
+          <m>F</m>
+        </p>
+      </li>
+      <li>
+        <p>
+          the midpoints of the three line segments that connect the
+          orthocenter, <m>H</m>, to the respective vertices, denoted
+          <m>P</m>, <m>Q</m>, and <m>R</m>
+        </p>
+      </li>
+    </ul>
+  </p>
+  <p>
+    We also know from today's Daily Prep that when we focus on the
+    midpoints of the two sides opposite <m>A</m> and <m>B</m> and the
+    midpoints of the segments that join the orthocenter <m>H</m> to
+    <m>A</m> and <m>B</m>, that the following things are true about
+    <m>A'</m>, <m>B'</m>, <m>P</m>, and <m>Q</m>:
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-25-9-pt-circle-step-1-use2">
+      <xi:include href="prefigure/9-pt-circle-step-1.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+  <p>
+    Next, we change perspective and consider two of the previous
+    points, <m>B'</m> and <m>Q</m>, and two new points we've not yet
+    considered, <m>C'</m> and <m>R</m>. Reasoning similarly to our
+    work in the Daily Prep, we can show that:
+  </p>
+  <image width="45%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-25-9-pt-circle-step-2">
+      <xi:include href="prefigure/9-pt-circle-step-2.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="1in">
+  </p>
+  <p workspace="0.5in">
+    In addition, notice something important about
+    <m>\overline{B'Q}</m>:
+  </p>
+  <p>
+    At this point in our argument, we have shown the following:
+  </p>
+  <image width="50%">
+    <prefigure xmlns="https://prefigure.org"
+               label="activity-25-9-pt-circle-step-3">
+      <xi:include href="prefigure/9-pt-circle-step-3.xml"/>
+    </prefigure>
+  </image>
+  <p workspace="0.5in">
+  </p>
+
+  <exercise>
+    <introduction>
+      <p>
+        It remains to show that the feet of the altitudes, <m>D</m>,
+        <m>E</m>, and <m>F</m> lie on this circle. Consider the
+        following figure that has several of our earlier constructions
+        hidden.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-25-9-pt-circle-step-4">
+          <xi:include href="prefigure/9-pt-circle-step-4.xml"/>
+        </prefigure>
+      </image>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Construct/highlight <m>\triangle RFC'</m>. What can you
+          prove about this triangle, and how does that show that foot
+          <m>F</m> lies on the same circle as <m>A'</m>, <m>B'</m>,
+          <m>C'</m>, <m>P</m>, <m>Q</m>, and <m>R</m>?
+        </p>
+      </statement>
+      <solution component="25">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What other triangles should we consider/construct in order
+          to reason similarly and conclude that the altitude feet
+          <m>E</m> and <m>D</m> also lie on the same circle?
+        </p>
+      </statement>
+      <solution component="25">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Our work so far proves Theorem E44 and shows that all 9 of the
+        noted points lie on a single circle. There is a natural
+        question to ask about this circle. What is it?
+      </p>
+    </statement>
+    <solution component="25">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        The two images below are of a slightly different triangle (I
+        just dragged the vertices in GeoGebra to make this updated
+        figure) in order to make the constructions we'll do next
+        easier to see. In addition, the figure includes not only the
+        orthocenter, <m>H</m>, of <m>\triangle ABC</m>, but also the
+        triangle's circumcenter <m>S</m>.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-25-9-pt-circle-center">
+            <xi:include href="prefigure/9-pt-circle-center.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          On this first figure, construct the medians of <m>\triangle
+          ABC</m> and the corresponding centroid. In addition,
+          construct the medial triangle. What do you notice?
+        </p>
+      </statement>
+      <solution component="25">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <image width="45%">
+          <prefigure xmlns="https://prefigure.org"
+                     label="activity-25-9-pt-circle-center-use2">
+            <xi:include href="prefigure/9-pt-circle-center.xml"/>
+          </prefigure>
+        </image>
+        <p>
+          On this second figure, sketch the Euler line of <m>\triangle
+          ABC</m>. What can you say about the special points of the
+          medial triangle? How does that observation help us answer
+          the natural question about the 9 point circle that we raised
+          above?
+        </p>
+      </statement>
+      <solution component="25">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    We thus update the statement of Theorem E44 to include this
+    additional information/amazing fact.
+  </p>
+  <p workspace="0.5in">
+    <term>Theorem E44</term> (The Nine Point Circle). In any triangle
+    <m>ABC</m>, the following 9 points all lie on a single circle: the
+    three midpoints of the sides, the three feet of the altitudes, and
+    the three midpoints of the segments joining the orthocenter to the
+    vertices. Moreover, <fillin characters="30"/>
+  </p>
+
+  <exercise workspace="1in">
+    <title>Activity</title>
+    <statement>
+      <p>
+        What interesting things happen with the nine point circle when
+        the triangle is isosceles? right? equilateral?
+      </p>
+      <p>
+        For each type of triangle, discuss why these phenomena occur
+        and how many distinct special points of the triangle lie on
+        the nine point circle. In what situations does the incenter
+        arise?
+      </p>
+    </statement>
+    <solution component="25">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+
+  <p>
+    For Thursday, 4/16: Daily Prep handout
+  </p>
+</handout>

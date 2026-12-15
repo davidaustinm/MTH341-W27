@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="activity-07">
+  <title>More Neutral Geometry (Day 5)</title>
+
+  <paragraphs>
+    <title>Agenda for today</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Daily Prep debrief + student presentations: exploring a
+            new triangle congruence criterion
+          </p>
+        </li>
+        <li>
+          <p>
+            More investigations in Neutral Geometry
+          </p>
+        </li>
+        <li>
+          <p>
+            Mastery quiz #1; For Tuesday 2/10
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <p workspace="1in">
+    (Notes on presentations)
+  </p>
+
+  <p>
+    Some recent theorems:
+  </p>
+  <p>
+    <term>Theorem N9</term> (ASA). If two angles and the included side
+    of one triangle are congruent to the corresponding parts of a
+    second triangle, then the triangles are congruent.
+  </p>
+  <p>
+    <term>Theorem N10</term> (AAS). If two angles and the side
+    opposite one of them in one triangle are congruent to the
+    corresponding parts of a second triangle, then the triangles are
+    congruent.
+  </p>
+  <p>
+    <term>Theorem N11</term> (Converse of the Isosceles Triangle
+    Theorem: CITT). If two <alert>angles</alert> of a triangle are
+    congruent, then the <alert>sides</alert> opposite those angles are
+    congruent.
+  </p>
+
+  <p>
+    One outcome of today's daily prep is that we have shown that there
+    is no <q>Side-Side-Angle</q> congruence criterion for arbitrary
+    triangles. So far, we have SAS as an axiom, and have proved ASA
+    and AAS. We have one more criterion to prove, and the next couple
+    of results establish some of the tools that we'll need to do so.
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Working at the board with 2-3 peers, investigate the following
+        situation:
+      </p>
+      <p>
+        Suppose that <m>\triangle ACB</m> has the property that <m>CA
+        \gt CB</m>, as pictured below. Note that we have labeled
+        <m>\angle CAB</m> as <m>\angle 1</m>, and <m>\angle CBA</m> as
+        <m>\angle 2</m>.
+      </p>
+      <image width="45%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="activity-07-inverse-ITT">
+          <xi:include href="prefigure/inverse-ITT.xml"/>
+        </prefigure>
+      </image>
+      <p>
+        By comparing <m>\triangle ACB</m> to a related isosceles
+        triangle, we want to make conclusions about the angles in
+        <m>\triangle ACB</m>.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          Draw a picture on the board that is similar to the image
+          provided above, and label it the same way.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Extend the shorter side of <m>\triangle ACB</m> to a point
+          <m>D</m> so that <m>C-B-D</m> and <m>CD = CA</m>; in
+          addition, construct <m>\overline{AD}</m>.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          What special kind of triangle is <m>\triangle ACD</m>?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          How many triangles are present in our current figure?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          How do angles <m>\angle 1</m> and <m>\angle 2</m> compare to
+          other angles in triangles present in the diagram?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What conclusions can we make about how the lengths of sides
+          in the original <m>\triangle ACB</m> impact the measures of
+          the angles opposite them?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our work in the most recent activity developed the big ideas for
+    the proof of the following theorem.
+  </p>
+  <p>
+    <term>Theorem N12</term> (Inverse of the Isosceles Triangle
+    Theorem: IITT). If two sides of a triangle are not congruent, then
+    the angles opposite those sides are not congruent, and the larger
+    angle is opposite the larger side.
+  </p>
+  <p>
+    A related result is also true and will be proven in Homework Proof
+    #3:
+  </p>
+  <p>
+    <term>Theorem N13</term> (Inverse of the Converse of the Isosceles
+    Triangle Theorem: ICITT). If two angles of a triangle are not
+    congruent, then the sides opposite them are not congruent, and the
+    larger side is opposite the larger angle.
+  </p>
+  <p>
+    Another result (that involves quadrilaterals, that is, 4-sided
+    figures) will be proven in Homework #4.
+  </p>
+  <p>
+    <term>Theorem N14</term> (the statement is found in the homework
+    proof posting)
+  </p>
+
+  <exercise>
+    <title>Activity</title>
+    <introduction>
+      <p>
+        Working at the board with 2-3 peers, complete the following
+        construction and investigate what you've proven:
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          Let a point <m>P</m> and a line <m>l</m> be given such that
+          <m>P</m> does not lie on line <m>l</m>.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Choose two points <m>Q</m> and <m>R</m> on line <m>l</m> and
+          construct <m>\overline{PQ}</m>.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Using <m>Q</m> as the angle vertex, on the other side of
+          <m>l</m> from <m>P</m>, construct a ray so that the measure
+          of the resulting angle is equal to the measure of <m>\angle
+          PQR</m>. What axiom or theorem allows us to make such a
+          construction?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Construct a point <m>X</m> on the ray you just constructed
+          so that <m>PQ = QX</m>. What axiom or theorem allows us to
+          make such a construction?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Construct <m>\overline{PX}</m>.
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What can you conclude about the relationship between
+          <m>\overline{PX}</m> and <m>l</m>?
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          How might you complete this sentence, as a result of your
+          work above?
+        </p>
+        <p>
+          <em>For any line <m>l</m> and any point <m>P</m> not on
+          <m>l</m>, there exists <m>\ldots</m></em>
+        </p>
+      </statement>
+      <solution component="07">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <p>
+    Our work in the most recent activity developed the big ideas for
+    the proof of the following theorem.
+  </p>
+  <p workspace="1in">
+    <term>Theorem N15.</term> For any line <m>l</m> and any point
+    <m>P</m> not on <m>l</m>, there exists a line through <m>P</m>
+    that is perpendicular to <m>l</m>.
+  </p>
+
+  <p>
+    <ul>
+      <li>
+        <p>
+          Mastery Quiz #1
+        </p>
+      </li>
+      <li>
+        <p>
+          For Tuesday, 2/10
+        </p>
+      </li>
+    </ul>
+  </p>
+</handout>

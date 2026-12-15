@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xmlns:xi="http://www.w3.org/2001/XInclude"
+         xml:id="daily-prep-09">
+  <title>Daily Prep for Tuesday, 2.17</title>
+
+  <paragraphs>
+    <title>Directions</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Devote up to 75 minutes working on this assignment. If you
+            have worked for 75 minutes and don't finish, just write
+            <q>I worked for 75 minutes</q> wherever you stop working.
+          </p>
+        </li>
+        <li>
+          <p>
+            You are welcome to collaborate with up to 3 peers on any
+            Daily Prep assignment; if you collaborate, please state
+            with whom you worked in the location provided on
+            Blackboard.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Exploring the impact of Euclid's Fifth Axiom: some history
+    </title>
+    <p>
+      In our work to date in Neutral Geometry, we have carefully
+      avoided assuming that Euclid's Fifth Axiom is true. Recall the
+      statement of this axiom:
+    </p>
+    <blockquote>
+      <p>
+        <term>Euclid's Fifth Axiom.</term> <em>If a straight line
+        falls on two straight lines in such a way that it makes the
+        interior angles on the same side less than two right angles,
+        then the two straight lines, if produced indefinitely, meet on
+        that side on which are the angles less than the two right
+        angles.</em>
+      </p>
+    </blockquote>
+    <p>
+      Many later mathematicians thought that Euclid's Fifth Axiom
+      should be a theorem, not an axiom. As such, many people tried to
+      prove the Fifth Axiom as a consequence of other axioms. In one
+      of the fantastic long-running stories (many centuries long) from
+      the history of mathematics, many mathematicians thought they
+      achieved this! And every single one of these brilliant people
+      was wrong!
+    </p>
+    <p>
+      Each of their arguments had the same overall flaw: in trying to
+      prove that Euclid's Fifth Axiom was a theorem, each person made
+      a subtle implicit assumption that turned out to be
+      <em>equivalent</em> to Euclid's Fifth Axiom. As one example, if
+      somewhere in their argument the person said, <q>Since the
+      interior angle sum of a triangle is <m>180^\circ</m>,
+      <ellipsis/></q>, in that seemingly true phrase, they assumed
+      that Euclid's Fifth Axiom is true, since the following
+      equivalence theorem is true (which we will show later in the
+      course):
+    </p>
+    <p>
+      <term>Theorem.</term> Euclid's Fifth Axiom is true if and only
+      if the angle sum of any triangle is <m>180^\circ</m>.
+    </p>
+    <p>
+      It turns out that Euclid was incredibly insightful to delay
+      using the Fifth Axiom as long as possible. We are arriving at a
+      point in the course where we need to start using Euclid's Fifth
+      Axiom; before doing so, we investigate some of its implications
+      and why the issues surrounding its truth are both subtle and
+      complicated.
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>
+      Exploring the impact of Euclid's Fifth Axiom: the number of
+      parallels through a point
+    </title>
+    <p>
+      John Playfair (1748–1819) was a Scottish mathematician who did
+      considerable work to modernize Euclidean geometry, and he is
+      credited with the statement of an axiom that is likely familiar
+      to you:
+    </p>
+    <blockquote>
+      <p>
+        <term>Playfair's Axiom.</term> <em>For any line <m>l</m> and
+        any point <m>P</m> not on <m>l</m>, there exists at most one
+        line through <m>P</m> parallel to <m>l</m>.</em>
+      </p>
+    </blockquote>
+    <p>
+      One aspect of Playfair's Axiom that is appealing is its relative
+      simplicity compared to Euclid's Fifth Axiom:
+    </p>
+    <blockquote>
+      <p>
+        <term>Euclid's Fifth Axiom.</term> <em>If a straight line
+        falls on two straight lines in such a way that it makes the
+        interior angles on the same side less than two right angles,
+        then the two straight lines, if produced indefinitely, meet on
+        that side on which are the angles less than the two right
+        angles.</em>
+      </p>
+    </blockquote>
+  </paragraphs>
+
+  <exercise>
+    <introduction>
+      <p>
+        This question involves a sequence of prompts that help us
+        think about how we might go about proving Theorem E5E1. (The
+        label <q>E5E1</q> stands for <q>Euclid 5 equivalence number
+        1</q>, as there will be several results that we state and/or
+        prove that lead to equivalent statements to Euclid 5.)
+      </p>
+      <p>
+        <term>Theorem E5E1.</term> Euclid's Fifth Axiom is true if and
+        only if Playfair's Axiom is true.
+      </p>
+    </introduction>
+    <task workspace="2in">
+      <statement>
+        <p>
+          (The goal of this question is to do some Math 210 thinking
+          about what we would assume and what we would try to show in
+          a particular argument.)
+        </p>
+        <p>
+          Suppose that we want to prove the <alert>forward</alert>
+          direction of Theorem E5E1 using a direct argument. What
+          would you assume? What would you want to show? How would you
+          begin to prove your <q>want to show</q>? (By <q>begin</q>, I
+          mean, <q>what would your additional initial assumptions or
+          choices be?</q>)
+        </p>
+        <p>
+          Clearly state the forward direction, and be explicit and
+          precise about your responses to the questions above about
+          assumptions and goals, plus starting your argument.
+          <alert>Do not try to fully prove the forward direction of
+          the statement.</alert>
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2in">
+      <statement>
+        <p>
+          (The goal of this question is to do some Math 210 thinking
+          about what we would assume and what we would try to show in
+          a related, but different argument.) Suppose that we want to
+          prove the <alert>backward</alert> direction of Theorem E5E1
+          using a direct argument. What would you assume? What would
+          you want to show? How would you begin to prove your <q>want
+          to show</q>? (By <q>begin</q>, I mean, <q>what would your
+          additional initial assumptions or choices be?</q>)
+        </p>
+        <p>
+          Clearly state the backward direction, and be explicit and
+          precise about your responses to the questions above about
+          assumptions and goals, plus starting your argument.
+          <alert>Do not try to fully prove the backward direction of
+          the statement.</alert>
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          State the negation of Euclid's Fifth Axiom.
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          State the negation of Playfair's Axiom.
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Recall that in our most recent class meeting, we proved a
+        theorem that we labeled <q>Theorem N23</q>.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Look up Theorem N23 in your class notes or in our textbook
+          (<url href="https://gvsu.edu/s/3uu">gvsu.edu/s/3uu</url>),
+          and state it in the space below.
+        </p>
+        <p>
+          <term>Theorem N23.</term>
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          What can you conclude from Theorem N23 if you also assume
+          that Playfair's Axiom is true? Why?
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        In class, we recently proved Theorem N19, the Alternate
+        Interior Angle Theorem (AIAT).
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Look up that result in your notes from class or in our book,
+          and state it in the provided space below:
+        </p>
+        <p>
+          <term>Theorem N19</term> (AIAT).
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Now, state the <em>converse</em> of the Alternate Interior
+          Angle Theorem, which we will label <q>CAIAT</q>.
+        </p>
+        <p>
+          (CAIAT).
+        </p>
+      </statement>
+      <solution component="09">
+        <p>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        For a given conditional statement of the form <q>If <m>P</m>,
+        then <m>Q</m></q>, how is the truth of its converse related
+        (if at all) to the truth of the given conditional statement?
+        Explain.
+      </p>
+    </statement>
+    <solution component="09">
+      <p>
+      </p>
+    </solution>
+  </exercise>
+</handout>

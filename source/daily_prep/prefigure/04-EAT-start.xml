@@ -1,0 +1,21 @@
+<prefigure xmlns="https://prefigure.org"
+           label="04-EAT-start">
+  <diagram dimensions="(615,294)" margins="5">
+    <coordinates bbox="(0,0,6.15,2.94)">
+      <definition>A=(0.42,0.41)</definition>
+      <definition>B=(1.61,2.41)</definition>
+      <definition>C=(3.92,0.41)</definition>
+      <!-- D on ray AC beyond C, so that A-C-D -->
+      <definition>D=A+1.374*(C-A)</definition>
+
+      <line endpoints="(A,B)" stroke="darkslategray"/>
+      <line endpoints="(B,C)" stroke="darkslategray"/>
+      <line endpoints="(A,C)" extent="(0,1.58)" stroke="darkslategray"/>
+
+      <point p="A" fill="royalblue" alignment="sw"><m>A</m></point>
+      <point p="B" fill="royalblue" alignment="north"><m>B</m></point>
+      <point p="C" fill="royalblue" alignment="ne"><m>C</m></point>
+      <point p="D" fill="royalblue" alignment="ne"><m>D</m></point>
+    </coordinates>
+  </diagram>
+</prefigure>
